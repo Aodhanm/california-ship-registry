@@ -3,7 +3,7 @@
 1. schema/vocab vs the codebook  2. every row >=1 parseable citation
 3. date sanity  4. dedup (same ship+anchorage+overlapping span w/o note) -> warn
 """
-import csv, json, re, sys, os
+import csv, json, re, sys, os, unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FLAGS = {'', 'spain', 'usa', 'russia', 'britain', 'mexico', 'france', 'hawaii', 'chile', 'peru', 'ecuador', 'argentina'}
@@ -208,7 +208,46 @@ def check_citation_drift(rows):
                             % (r['visit_id'], key[0], key[1], c.get('scan'), cat[key]))
     print("  citation-drift: %d ca-record leaves checked against the C-A catalogue "
           "| %d wrong-leaf | %d stale doc id" % (checked, len(errs), len(stale)))
+    stale.extend(check_excerpt_doc(rows))
     return errs, stale
+
+# --- Excerpt-doc guard (added 2026-12-16) ------------------------------------------
+# WHY THIS EXISTS. The leaf check above cannot see a neighbour mix-up: two calendar
+# documents often share one leaf, so citing d403 when the visit was built from d404 lands
+# on the right leaf and passes. An audit on 2026-12-16 found 99 such citations (the visit's
+# own excerpt was the calendar summary of a different document, usually the next one, or
+# of a document whose ID had been renumbered); 90 were corrected. This guard WARNS when a
+# visit's excerpt is another document's summary and no citation in the visit names that
+# document. WARN, not HARD: a hand-written excerpt can legitimately echo a neighbour.
+def _norm(s):
+    s = unicodedata.normalize('NFKD', s or '').encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+', ' ', s).strip()
+
+def check_excerpt_doc(rows):
+    if not os.path.exists(CA_CATALOGUE):
+        return []
+    by_vol = {}
+    for r in json.load(open(CA_CATALOGUE)):
+        s = _norm(r.get('summary'))
+        if len(s) >= 50:
+            by_vol.setdefault(str(r.get('ca_volume')), []).append((str(r.get('doc_id')), s[:50]))
+    out = []
+    for r in rows:
+        exc = _norm(r.get('excerpt'))[:50]
+        if len(exc) < 50:
+            continue
+        try:
+            cites = [c for c in json.loads(r['citations'] or '[]') if c.get('type') == 'ca-record']
+        except Exception:
+            continue
+        cited = {(str(c.get('ca')), str(c.get('doc'))) for c in cites}
+        for vol in {str(c.get('ca')) for c in cites}:
+            src = [d for d, s in by_vol.get(vol, []) if s == exc]
+            if len(src) == 1 and (vol, src[0]) not in cited:
+                out.append("%s: excerpt is the calendar summary of ca%s-d%s, which no citation names "
+                           "(neighbour mix-up?)" % (r['visit_id'], vol, src[0]))
+    print("  excerpt-doc: %d visit(s) whose excerpt belongs to an uncited document" % len(out))
+    return out
 
 # run the Class-8 guard before reporting
 try:
