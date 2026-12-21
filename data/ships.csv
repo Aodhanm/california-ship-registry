@@ -12,14 +12,13 @@ alert,Alerta (3); Alert (2),usa,1837,1842,5,reviewed
 alexander,Alexander (9); ALEXANDER; Alexander (2); ALEXANDER (1),usa,1803,1810,12,reviewed
 amethyst,Amethyst (1),,1812,1812,1,reviewed
 amies,Amies (1),usa,1827,1829,1,reviewed
-amiga,Amiga (1),usa,1827,1827,1,reviewed
 anais,Anais (1),,1847,1847,1,reviewed
 angola,Angola (1),usa,1846,1847,1,reviewed
 anita,Anita (1),usa,1847,1847,1,reviewed
 ann,Ann (4),britain,1823,1841,4,reviewed
 antonio,Antonio (1),britain,1817,1817,1,reviewed
 antonita,Antonita (1),,1847,1847,1,reviewed
-apollon,Apolo (5); Apollo (2),russia,1822,1825,7,reviewed
+apollon,Apolo (5); Apollo (1),russia,1822,1825,6,reviewed
 aquatic,Aquatic (1),britain,1830,1830,1,reviewed
 aquiles,Aquiles (2),,1825,1829,2,reviewed
 aranzazu,Aránzazu (24); Aranzazu (16); Aranzazú (9); Aranzazú; Aránzazu (3),spain,1784,1801,52,reviewed
@@ -60,7 +59,7 @@ california-mex-schr,California (1),mexico,1837,1842,1,reviewed
 california-sanblas,CaAuIFrorniA (7) [flag blanked 2026-10-08: the vessel's own visit records disagree (usax7); nationality not asserted],,1823,1823,7,reviewed
 californio,Californio (2),britain,1785,1800,2,reviewed
 cariotide,Cariótide (1),britain,1841,1841,1,reviewed
-carmen,Carmen (2),,1809,1827,2,reviewed
+carmen,Carmen (1),,1809,1809,1,reviewed
 caroline,Caroline (2),usa,1843,1846,2,reviewed
 catalina,Catalina (12); CATALINA (1),mexico,1825,1844,13,reviewed
 cazadora,Cazadora (2),britain,1817,1817,2,reviewed
@@ -195,7 +194,7 @@ juanita,Juanita (1),mexico,1846,1847,1,reviewed
 juno-rac,Juno (4),russia,1806,1806,4,reviewed
 kamchatka,Kamchatka (1),russia,1818,1818,1,reviewed
 kamehameha,Kamehameha (1),,1827,1827,1,reviewed
-karimoko,Karimoko (1),britain,1828,1828,1,reviewed
+karimoko,Karimoko (1); Carimaer (1),britain,1827,1828,2,reviewed
 karimoku,Karimoku (4),,1828,1828,4,reviewed
 katherine,Katherine (1),,1812,1812,1,reviewed
 kekauonohi,Kekauonohi (1),,1847,1848,1,reviewed
@@ -203,7 +202,7 @@ kiakhta,Riascta (1); Kiakhta (1),russia,1826,1829,2,reviewed
 kitty,Kitty (1),,1833,1833,1,reviewed
 kniaz,Kníaz (1),russia,1824,1824,1,reviewed
 kodiak,Kodiak (2); [Coniach/Goosebfh — Savage garbles] (1); Cadiac (1),russia,1808,1827,4,reviewed
-kreiser,Kreiser (2); Kreyser (1),russia,1823,1824,3,reviewed
+kreiser,Kreiser (2); Kreyser (1); Creiser (1),russia,1823,1825,4,reviewed
 kutusov,Kutusov (4),,1817,1818,4,reviewed
 kutuzov,Kutusoff (2); Kutúzov (1); Cutusoff (1),russia,1817,1822,4,reviewed
 la argentina,La Argentina (1),argentina,1818,1818,1,reviewed
@@ -230,9 +229,10 @@ magnet,Magnet (1),usa,1846,1846,1,reviewed
 magnolia,Magnolia (1),usa,1846,1848,1,reviewed
 marcus,Marcus (1),,1831,1831,1,reviewed
 margarita,Margarita (3),mexico,1831,1834,3,reviewed
-maria,María (3),russia,1814,1845,3,reviewed
+maria,María (2),russia,1814,1834,2,reviewed
 maria ester,María Ester (13); María Esther (3); María Ester; Santa María Ester (1),mexico,1826,1835,17,reviewed
 mariquita,Mariquita (3); Maraquita (2),mexico,1831,1834,5,reviewed
+marta,Marta (1),usa,1845,1845,1,reviewed
 maryland,Maryland (7),,1842,1842,7,reviewed
 massachusetts,Massachusetts (1),usa,1827,1827,1,reviewed
 matador,Matador (1),mexico,1835,1835,1,reviewed
@@ -362,6 +362,7 @@ tamaahmaah,Tamaahmaah (3); Tic-me-mash (1),,1825,1829,4,reviewed
 tamana,Tamana (3),,1806,1807,3,reviewed
 tartaro,Tártaro (3),usa,1825,1825,3,reviewed
 tasso,Tasso (4); Taaso (1),usa,1840,1848,5,reviewed
+tenieya,Tenieya (1),usa,1827,1827,1,reviewed
 thankful,Thankful (1),,1829,1829,1,reviewed
 thomas nowlan,Thomas Nowlan (7); Tomasa Nowlan (1); Tomasa (1),britain,1825,1830,9,reviewed
 thomas perkins,Thomas Perkins (2); Thomas Perkins; Tomás Perkins (1); Tomás Perkins (1),usa,1840,1841,4,reviewed

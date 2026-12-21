@@ -3,7 +3,7 @@
 1. schema/vocab vs the codebook  2. every row >=1 parseable citation
 3. date sanity  4. dedup (same ship+anchorage+overlapping span w/o note) -> warn
 """
-import csv, json, re, sys, os, unicodedata
+import csv, json, re, sys, os, unicodedata, collections
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FLAGS = {'', 'spain', 'usa', 'russia', 'britain', 'mexico', 'france', 'hawaii', 'chile', 'peru', 'ecuador', 'argentina'}
@@ -220,7 +220,11 @@ def check_citation_drift(rows):
 # visit's excerpt is another document's summary and no citation in the visit names that
 # document. WARN, not HARD: a hand-written excerpt can legitimately echo a neighbour.
 def _norm(s):
-    s = unicodedata.normalize('NFKD', s or '').encode('ascii', 'ignore').decode().lower()
+    # 2026-12-21: drop the catalogue's verification stamp ("✓ VERIFIED vs scan n58
+    # (2026-07-06): ...") so a stamped summary still matches the excerpt taken from it.
+    # Without this the guard missed v1790 and v1770, whose source summaries carry the stamp.
+    s = re.sub(r'^\s*✓?\s*VERIFIED vs scans? [^:]*:\s*', '', s or '')
+    s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
     return re.sub(r'[^a-z0-9]+', ' ', s).strip()
 
 def check_excerpt_doc(rows):
@@ -247,7 +251,23 @@ def check_excerpt_doc(rows):
                 out.append("%s: excerpt is the calendar summary of ca%s-d%s, which no citation names "
                            "(neighbour mix-up?)" % (r['visit_id'], vol, src[0]))
     print("  excerpt-doc: %d visit(s) whose excerpt belongs to an uncited document" % len(out))
-    return out
+    # Duplicate-citation guard (added 2026-12-21). Two citations in one visit naming the
+    # same document AND leaf are a symptom of a bad re-alignment: on 2026-10-08 two
+    # different stale IDs in v0738 and v0744 were both "aligned" to the same wrong
+    # document, leaving identical pairs that the leaf check passed.
+    dups = []
+    for r in rows:
+        try:
+            cites = [c for c in json.loads(r['citations'] or '[]') if c.get('type') == 'ca-record' and c.get('doc')]
+        except Exception:
+            continue
+        seen = collections.Counter((str(c.get('ca')), str(c.get('doc')), str(c.get('scan'))) for c in cites)
+        for (vol, doc, scan), n in seen.items():
+            if n > 1:
+                dups.append("%s: cites ca%s-d%s (%s) %d times (duplicate citation; was one meant to be a different document?)"
+                            % (r['visit_id'], vol, doc, scan, n))
+    print("  duplicate-cite: %d visit(s) citing the same document twice" % len(dups))
+    return out + dups
 
 # run the Class-8 guard before reporting
 try:
