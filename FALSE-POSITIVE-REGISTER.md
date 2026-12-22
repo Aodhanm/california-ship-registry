@@ -208,6 +208,27 @@ URLs were spot-tested after the fix: all HTTP 200.
 15 ships carried a `flag_guess` that most of their own visit records contradicted (`eagle` usa/8 russia, `volunteer` usa/8 russia, `louisa`, `convoy`, `lydia`, `courier`, `loriot`, `predpriatie`, `enterprise`, `columbia`, `california-sanblas`, `leonidas`, `leonor`, `morelos-corvette`, `nieves`). Most are Boston hulls on Russian-American Company contract hunts, where the visit flag plausibly records operating affiliation rather than nationality.
 **Decision: do not guess. All 15 ship-level flags BLANKED**, each annotated with the disagreeing counts. Under-claim rather than assert a nationality the records do not agree on. ⚠ CODEBOOK.md still needs to state what `flag` means (hull nationality vs operating affiliation) before these are refilled.
 
+**The disagreeing counts (moved here from `name_variants` on 2026-12-21).** The 10-08 notes had been written into the name field, where `build_ship_pages.py` turned them into page titles and addresses. They now live here:
+
+| ship_id | note |
+|---|---|
+| california-sanblas | flag blanked 2026-10-08: the vessel's own visit records disagree (usax7); nationality not asserted |
+| columbia | North West Company schooner; Capt. Robson/Jennings, Peter Corney 1st officer |
+| columbia | flag blanked 2026-10-08: the vessel's own visit records disagree (britainx3, russiax4, usax1); nationality not asserted |
+| convoy | flag blanked 2026-10-08: the vessel's own visit records disagree (russiax1, usax6); nationality not asserted |
+| courier | flag blanked 2026-10-08: the vessel's own visit records disagree (russiax1, usax2); nationality not asserted |
+| eagle | flag blanked 2026-10-08: the vessel's own visit records disagree (russiax8, usax3); nationality not asserted |
+| enterprise | flag blanked 2026-10-08: the vessel's own visit records disagree (russiax1, spainx3, usax1); nationality not asserted |
+| leonidas | flag blanked 2026-10-08: the vessel's own visit records disagree (mexicox1); nationality not asserted |
+| leonor | flag blanked 2026-10-08: the vessel's own visit records disagree (mexicox1); nationality not asserted |
+| loriot | flag blanked 2026-10-08: the vessel's own visit records disagree (britainx1, usax5); nationality not asserted |
+| louisa | flag blanked 2026-10-08: the vessel's own visit records disagree (russiax1, usax6); nationality not asserted |
+| lydia | flag blanked 2026-10-08: the vessel's own visit records disagree (britainx1, russiax3, usax2); nationality not asserted |
+| morelos-corvette | flag blanked 2026-10-08: the vessel's own visit records disagree (russiax1); nationality not asserted |
+| nieves | flag blanked 2026-10-08: the vessel's own visit records disagree (britainx1, usax1); nationality not asserted |
+| predpriatie | flag blanked 2026-10-08: the vessel's own visit records disagree (britainx2, russiax1); nationality not asserted |
+| volunteer | flag blanked 2026-10-08: the vessel's own visit records disagree (russiax8, usax4); nationality not asserted |
+
 ## Drift guard installed, 2026-10-08 — so this cannot recur silently
 `check_citation_drift()` in `check.py` now cross-checks **every** `ca-record` citation against `~/archives-of-california/ca-catalog-export.json`, which is the authority for where a document sits. It runs on every build and is tiered:
 - **HARD** — the cited leaf falls outside the catalogue's range for that document. This is the failure that sends a reader to the wrong page; the build fails. *Currently 0.*
@@ -227,3 +248,10 @@ The C-A items on the Internet Archive are **Bancroft microfilm whose only image 
 - IIIF (stable, no server discovery): `https://iiif.archive.org/iiif/{item}%24{leaf}/full/pct:50/0/default.jpg` — returns the leaf as a JPEG.
 - BookReader image API (needs `server`/`dir` from `archive.org/metadata/{item}`): `.../BookReader/BookReaderImages.php?id={item}&itemPath={dir}&server={server}&page=n{leaf}&scale=4&rotate=0`.
 **Open:** add one of these as a direct-image fallback beside each evidence link, so a reader always sees the leaf.
+
+
+## Sweep log, 2026-12-21 (leaf reads after the citation audit)
+- **v0614 "Eliza" (1798) is the *Otter* (Class 7).** Its only leaf (C-A 10 n17) is Branciforte's letter of 3 Feb 1798 about the "Loter", captain "Mr Dovr" (Ebenezer Dorr), and the 11 English she abandoned in 1796; it never names an Eliza. Moved to `otter` as `visit_type = mention`.
+- **v1410 "Asia" and v1411 "Constante" (24 Nov 1825) dropped (Class 1/4)** to `data/dropped-visits.csv`. The cited leaf (C-A 46 n360) names no vessel; "los del escuadrón" is a cavalry squadron. The squadron's real surrender at Monterey is in other visits.
+- **Four misidentified names corrected** (see `AUDIT-CITATIONS-2026-12-16.md`): Carmen → Karimoko, Amiga → Tenieya, Apollo → Kreyser, María → Marta. These are Class 5 failures in the other direction: a garble was attached to the wrong real ship.
+- Two `name_variants` used " | " instead of "; " (`nuestra senora del carmen`, `nuestra senora del rosario`); fixed, since the page builder splits on ";".

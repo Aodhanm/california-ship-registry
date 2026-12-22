@@ -63,3 +63,9 @@ The leaf check in `check.py` (citation-drift, 2026-10-08) cannot see this class:
 
 ### A defect found, not fixed
 On 2026-10-08 a flag-review note was written into `name_variants` for 10 vessels, for example "CaAuIFrorniA (7) [flag blanked 2026-10-08: …]". `build_ship_pages.py` turns that text into page titles and addresses, so a full rebuild would rename 10 pages. Those pages were left at their 2026-09-22 version until the note is moved to its own field.
+
+### 2026-12-21, later: the held items ruled
+- v0614 → the *Otter*, as a `mention` (Class 7). v1410 and v1411 → `data/dropped-visits.csv` (phantoms). Details in `FALSE-POSITIVE-REGISTER.md`, sweep log 2026-12-21.
+- The 10-08 flag notes were moved out of `name_variants` into the false-positive register, and two " | " separators became "; ".
+- All ship pages were rebuilt in one pass: 399 vessel pages, plus the register and sitemap. New: columhiw-garble.html. Removed as stale: consecuencia.html (dropped on 2026-10-08), and nuestra-senora-del-carmen.html and nuestra-senora-del-rosario.html (each vessel now has a single page).
+- Guards: HARD 0; excerpt-doc 0; duplicate-cite 0; stale doc id 2 (v2259, v2260, multi-document free-text references).
