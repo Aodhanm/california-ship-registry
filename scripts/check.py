@@ -267,7 +267,19 @@ def check_excerpt_doc(rows):
                 dups.append("%s: cites ca%s-d%s (%s) %d times (duplicate citation; was one meant to be a different document?)"
                             % (r['visit_id'], vol, doc, scan, n))
     print("  duplicate-cite: %d visit(s) citing the same document twice" % len(dups))
-    return out + dups
+    # Missing-link guard (added 2026-12-21): 92 ca-record citations had no url, so a reader
+    # could not reach the cited leaf. The catalogue knows every document's item and leaf.
+    nolink = []
+    for r in rows:
+        try:
+            cites = [c for c in json.loads(r['citations'] or '[]') if c.get('type') == 'ca-record']
+        except Exception:
+            continue
+        for c in cites:
+            if c.get('doc') and not c.get('url'):
+                nolink.append("%s: ca%s-d%s has no link to its leaf (build it from the catalogue's ia_url)" % (r['visit_id'], c.get('ca'), c.get('doc')))
+    print("  missing-link: %d ca-record citation(s) without a url" % len(nolink))
+    return out + dups + nolink
 
 # run the Class-8 guard before reporting
 try:

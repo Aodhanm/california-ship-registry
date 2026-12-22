@@ -1,5 +1,5 @@
 ship_id,name_variants,flag_guess,first_seen,last_seen,n_visits,status
-(unnamed vessel),(unnamed vessel) (548),usa,1772,1849,548,reviewed
+(unnamed vessel),(unnamed vessel) (547),usa,1772,1849,547,reviewed
 activa,Activa (1),spain,1792,1793,1,reviewed
 activo,Activo (24); Actwwo (5); Actwo (3),spain,1793,1807,32,reviewed
 admittance,Admittance (7),,1843,1846,7,reviewed
@@ -118,7 +118,7 @@ el pelao,El Pelao (1),,1781,1781,1,reviewed
 el rey,El Rey (1),,1781,1781,1,reviewed
 el senoriano,El Señoriano (2),,1820,1821,2,reviewed
 elena,Elena (2),russia,1838,1840,2,reviewed
-eliza,Eliza (5); La Elisa (1),usa,1798,1841,6,reviewed
+eliza,Eliza (4); La Elisa (1),usa,1799,1841,5,reviewed
 elizabeth,Elizabeih (1); Elizabeth (1),usa,1846,1848,2,reviewed
 emilia,Emilia (1),usa,1828,1828,1,reviewed
 emily marshall,Emily Marshall (2),britain,1830,1830,2,reviewed
@@ -151,6 +151,7 @@ francesa,Francesa (1),france,1827,1827,1,reviewed
 francia,Francia (1),france,1817,1817,1,reviewed
 franklin,Franklin (16); Franl'Un (1),usa,1825,1830,17,reviewed
 funchal,Funchal (4),britain,1829,1829,4,reviewed
+gallant,El Galan (1),usa,1798,1798,1,reviewed
 gange,Gange (1),,1835,1835,1,reviewed
 garland,Garland (1),usa,1798,1798,1,reviewed
 gen. bravo,Gen. Bravo (2); Bravo (1),,1826,1826,3,reviewed
@@ -221,7 +222,7 @@ leonor,Leonor (6); Lfonor (1),,1828,1836,7,reviewed
 lidia,Lidia (3); LIDIA (1),usa,1816,1826,4,reviewed
 loo choo,Loo Choo (3),usa,1847,1847,3,reviewed
 loretana,Loretana (8),spain,1786,1797,8,reviewed
-loriot,Loriot (6),,1823,1835,6,reviewed
+loriot,Loriot (5),,1833,1835,5,reviewed
 louisa,Louisa (4); Loussa (3),,1831,1846,7,reviewed
 lydia,Lydia (6),,1816,1828,6,reviewed
 magallanes,Magallanes (2),spain,1797,1797,2,reviewed
@@ -364,7 +365,7 @@ tartaro,Tártaro (3),usa,1825,1825,3,reviewed
 tasso,Tasso (4); Taaso (1),usa,1840,1848,5,reviewed
 tenieya,Tenieya (1),usa,1827,1827,1,reviewed
 thankful,Thankful (1),,1829,1829,1,reviewed
-thomas nowlan,Thomas Nowlan (7); Tomasa Nowlan (1); Tomasa (1),britain,1825,1830,9,reviewed
+thomas nowlan,Thomas Nowlan (7); Tomasa Nowlan (1); Tomasa (1); Tomás Nowlan (1),britain,1823,1830,10,reviewed
 thomas perkins,Thomas Perkins (2); Thomas Perkins; Tomás Perkins (1); Tomás Perkins (1),usa,1840,1841,4,reviewed
 times-whaler,Times (1),britain,1828,1828,1,reviewed
 timorelan,Timorelan (1),,1825,1827,1,reviewed
