@@ -72,8 +72,7 @@ clara,Clara (2),,1840,1844,2,reviewed
 clarion,Clarion (1),usa,1818,1818,1,reviewed
 clarita,Clarita (5),mexico,1840,1845,5,reviewed
 claudine,Claudine (1),britain,1822,1822,1,reviewed
-clementina,Clementina (2),,1836,1839,2,reviewed
-clementine,Clementine (2),,1837,1837,2,reviewed
+clementine,Clementine (2); Clementina (2),,1836,1839,4,reviewed
 clio,Clio (1),usa,1828,1828,1,reviewed
 columbia,Columbia (8); Columhiw (1),,1814,1817,8,reviewed
 columbia-mex-1841,Columhiw [garble] (1),mexico,1841,1841,1,reviewed
@@ -105,8 +104,7 @@ descubierta-rus,La Descubierta (1); Descubierta (1),russia,1819,1821,2,reviewed
 dhualle,Dhualle (2),usa,1829,1829,2,reviewed
 diana,Diana (3),,1829,1836,3,reviewed
 discovery,Discovery (8); Descubierta; Discovery (2); La Descubierta (1),britain,1792,1794,11,reviewed
-don quijote,Don Quijote (3),,1834,1845,3,reviewed
-don quixote,Don Quixote (11),,1834,1836,11,reviewed
+don quixote,Don Quixote (11); Don Quijote (3),,1834,1845,14,reviewed
 dos hermanos,Dos Hermanos (1),usa,1829,1829,1,reviewed
 dromo,Dromo (1),usa,1808,1808,1,reviewed
 eagle,Eagle (11),,1807,1825,11,reviewed
@@ -116,7 +114,6 @@ el alcion,El Alción (2),chile,1820,1822,2,reviewed
 el aventurero,El Aventurero (1),spain,1819,1819,1,reviewed
 el pelao,El Pelao (1),,1781,1781,1,reviewed
 el rey,El Rey (1),,1781,1781,1,reviewed
-el senoriano,El Señoriano (2),,1820,1821,2,reviewed
 elena,Elena (2),russia,1838,1840,2,reviewed
 eliza,Eliza (4); La Elisa (1),usa,1799,1841,5,reviewed
 elizabeth,Elizabeih (1); Elizabeth (1),usa,1846,1848,2,reviewed
@@ -173,8 +170,7 @@ heros,Héros (2); Le Héros (1),france,1827,1828,3,reviewed
 honolulu,Honolulu (1),usa,1847,1848,1,reviewed
 hopewell,Hopewell (1); Ilopnoe.ll (1),usa,1841,1845,2,reviewed
 huntress,Huntress (1),usa,1846,1846,1,reviewed
-ilmen,Ilmen (4); Iimen (3),,1815,1820,7,reviewed
-ilmena,Ilmena (5); ILMENA; Ilmena (1),russia,1814,1820,6,reviewed
+ilmena,Ilmena (6); ILMENA; Ilmen (4); Iimen (3),russia,1814,1820,13,reviewed
 index,Index (1),britain,1841,1842,1,reviewed
 iris,Iris (1),usa,1846,1848,1,reviewed
 isaac tarlar,Iron Tarlar (1); Isaac Tarlar (1),britain,1824,1824,2,reviewed
@@ -195,8 +191,7 @@ juanita,Juanita (1),mexico,1846,1847,1,reviewed
 juno-rac,Juno (4),russia,1806,1806,4,reviewed
 kamchatka,Kamchatka (1),russia,1818,1818,1,reviewed
 kamehameha,Kamehameha (1),,1827,1827,1,reviewed
-karimoko,Karimoko (1); Carimaer (1),britain,1827,1828,2,reviewed
-karimoku,Karimoku (4),,1828,1828,4,reviewed
+karimoko,Karimoko (1); Carimaer (1); Karimoku (4),britain,1827,1828,6,reviewed
 katherine,Katherine (1),,1812,1812,1,reviewed
 kekauonohi,Kekauonohi (1),,1847,1848,1,reviewed
 kiakhta,Riascta (1); Kiakhta (1),russia,1826,1829,2,reviewed
@@ -204,8 +199,7 @@ kitty,Kitty (1),,1833,1833,1,reviewed
 kniaz,Kníaz (1),russia,1824,1824,1,reviewed
 kodiak,Kodiak (2); [Coniach/Goosebfh — Savage garbles] (1); Cadiac (1),russia,1808,1827,4,reviewed
 kreiser,Kreiser (2); Kreyser (1); Creiser (1),russia,1823,1825,4,reviewed
-kutusov,Kutusov (4),,1817,1818,4,reviewed
-kutuzov,Kutusoff (2); Kutúzov (1); Cutusoff (1),russia,1817,1822,4,reviewed
+kutuzov,Kutusoff (2); Kutúzov (1); Cutusoff (1); Kutusov (4),russia,1817,1822,8,reviewed
 la argentina,La Argentina (1),argentina,1818,1818,1,reviewed
 la catalina,LA CATALINA (1),usa,1803,1803,1,reviewed
 la fama,La Fama (1),,1797,1797,1,reviewed
@@ -265,14 +259,13 @@ nieves,Nieves (4),,1825,1827,4,reviewed
 nile,Nile (2),usa,1825,1827,2,reviewed
 nilo,Nilo (1); Anglo-Am. Nº 8 (1),usa,1825,1826,2,reviewed
 ninfa,Ninfa (4); Niiifa (1),france,1826,1841,5,reviewed
-nowlan,Nowlan (2),,1829,1829,2,reviewed
 ntra. sra. de guadalupe,Ntra. Sra. de Guadalupe (1),,1803,1803,1,reviewed
 nue,NUe (1),usa,1825,1825,1,reviewed
 nuestra senora del carmen,Ntra. Sra. del Carmen (2); Nuestra Señora del Carmen (1),spain,1797,1801,3,reviewed
 nuestra senora del rosario,Ntra Sra del Rosario (1); Nuestra Señora del Rosario (1),spain,1782,1783,2,reviewed
 nueva reyna de los angeles,Nueva Reyna de los Ángeles (2),spain,1819,1819,2,reviewed
 nye,Nye (1),,1841,1843,1,reviewed
-o'cain,O'Cain (4); O'CAIN; O'Cain (1); O'CAIN (1),usa,1804,1806,6,reviewed
+o'cain,O'Cain (5); O'CAIN; O’Cain (6); O’ Cain (2),usa,1803,1809,14,reviewed
 oaxaca,Oajaca (1),mexico,1841,1845,1,reviewed
 oguahi,Oguahí (1),usa,1824,1824,1,reviewed
 okhotsk,Okhotsk (2),,1818,1825,2,reviewed
@@ -282,7 +275,6 @@ orcasitas,Horcasitas (4); Orcasitas (1),spain,1795,1803,5,reviewed
 orion,Orion (1),usa,1827,1827,1,reviewed
 otter,El otro Boston (1); Otter (El otro Boston) (1); Loter (1),usa,1796,1798,3,reviewed
 owhyhee,Owhyhee (10),,1824,1826,10,reviewed
-o’cain,O’Cain (6); O’ Cain (2),,1803,1809,8,reviewed
 pacifico,Pacífico (5),,1834,1836,5,reviewed
 paladian,Paladian (1),usa,1846,1846,1,reviewed
 pandora,Pandora (1),britain,1846,1846,1,reviewed
@@ -346,7 +338,7 @@ santa-rosa-1818,Santa Rosa (1),argentina,1818,1818,1,reviewed
 santiago,Santiago (12); Santiago (Nueva Galicia) (1),spain,1774,1794,13,reviewed
 sapphire,Sapphire (1),,1841,1841,1,reviewed
 saturnina,Saturnina (16); Santa Saturnina (4),spain,1791,1803,20,reviewed
-senoriano,Señoriano (2),spain,1821,1822,2,reviewed
+senoriano,Señoriano (2); El Señoriano (2),spain,1820,1822,4,reviewed
 sirena,Sirena (1),mexico,1827,1827,1,reviewed
 snipe,Snipe (2),britain,1822,1822,2,reviewed
 soberana guelman,Soberana Guelman (1),,1826,1826,1,reviewed
@@ -365,11 +357,10 @@ tartaro,Tártaro (3),usa,1825,1825,3,reviewed
 tasso,Tasso (4); Taaso (1),usa,1840,1848,5,reviewed
 tenieya,Tenieya (1),usa,1827,1827,1,reviewed
 thankful,Thankful (1),,1829,1829,1,reviewed
-thomas nowlan,Thomas Nowlan (7); Tomasa Nowlan (1); Tomasa (1); Tomás Nowlan (1),britain,1823,1830,10,reviewed
+thomas nowlan,Thomas Nowlan (7); Tomasa Nowlan (1); Tomasa (1); Tomás Nowlan (2); Nowlan (2),britain,1823,1830,13,reviewed
 thomas perkins,Thomas Perkins (2); Thomas Perkins; Tomás Perkins (1); Tomás Perkins (1),usa,1840,1841,4,reviewed
 times-whaler,Times (1),britain,1828,1828,1,reviewed
 timorelan,Timorelan (1),,1825,1827,1,reviewed
-tomas nowlan,Tomás Nowlan (1),,1829,1829,1,reviewed
 tomasa,Tomasa (1),britain,1825,1825,1,reviewed
 tomasa ann,Tomasa Ann (2),russia,1824,1824,2,reviewed
 traveller,Traveller (7),,1816,1816,7,reviewed

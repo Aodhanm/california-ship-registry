@@ -255,3 +255,25 @@ The C-A items on the Internet Archive are **Bancroft microfilm whose only image 
 - **v1410 "Asia" and v1411 "Constante" (24 Nov 1825) dropped (Class 1/4)** to `data/dropped-visits.csv`. The cited leaf (C-A 46 n360) names no vessel; "los del escuadrón" is a cavalry squadron. The squadron's real surrender at Monterey is in other visits.
 - **Four misidentified names corrected** (see `AUDIT-CITATIONS-2026-12-16.md`): Carmen → Karimoko, Amiga → Tenieya, Apollo → Kreyser, María → Marta. These are Class 5 failures in the other direction: a garble was attached to the wrong real ship.
 - Two `name_variants` used " | " instead of "; " (`nuestra senora del carmen`, `nuestra senora del rosario`); fixed, since the page builder splits on ";".
+
+## Sweep log, 2026-12-22 (Class 5 twin merge)
+Nine spelling twins were merged into one record each (401 → 392 vessels, 33 visits moved). Each pair was confirmed on content: the same captain, owner or circumstances, usually an Ogden-itinerary spelling against the C-A spelling.
+- `o’cain` → `o'cain` (typographic apostrophe)
+- `tomas nowlan`, `nowlan` → `thomas nowlan`
+- `el senoriano` → `senoriano`
+- `ilmen` → `ilmena`
+- `clementina` → `clementine`
+- `don quijote` → `don quixote`
+- `karimoku` → `karimoko` (Bancroft's form)
+- `kutusov` → `kutuzov`
+
+Retired page addresses now redirect to the merged page (no-index): the nine twins, plus amiga → tenieya and the two old Carmen and Rosario duplicates.
+
+⚠ **For `merge.py` (vault):** add these to `ALIAS` so a future harvest does not split them again.
+
+**Left separate on purpose:**
+- Era-split homonyms: `washington-140t`, `eagle-frigate`, `morelos-corvette`, `columbia-mex-1841`, `fama-1785`, `santa-rosa-1818`.
+- Different ships: `constante` vs `constantine`, and `princesa` vs `princesa real`.
+- Not yet confirmed by a source, so not merged: `antonio`/`san antonio`, `tomasa`/`tomasa ann`, `joven tartaro`/`tartaro`, `san francisco javier`/`san javier`, `nueva reyna de los angeles`/`reyna`.
+
+Six visit pairs are now flagged as possible duplicates. Each is one port call recorded twice, by Ogden and by C-A (e.g. the O'Cain at Trinidad, 1806). They are left as WARN, as with the other ~150.
