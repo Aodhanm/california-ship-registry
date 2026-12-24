@@ -17,6 +17,8 @@ MERGED_SHIP_IDS = {
     'el senoriano': 'senoriano', 'ilmen': 'ilmena', 'clementina': 'clementine',
     'don quijote': 'don quixote', 'karimoku': 'karimoko', 'kutusov': 'kutuzov',
     'cruiser': 'kreiser',
+    'amies': 'andes', 'caledonia': 'chalcedony', 'cometa': 'comete', 'lidia': 'lydia',
+    'tomasa': 'thomas nowlan',
 }
 
 # Sunk phantoms, non-ships adjudicated out (2026-07-27, see FALSE-POSITIVE-REGISTER.md).

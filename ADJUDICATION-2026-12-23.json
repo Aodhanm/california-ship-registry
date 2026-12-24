@@ -1,0 +1,1035 @@
+[
+ {
+  "item": "A",
+  "visit_ids": [
+   "v1407"
+  ],
+  "action": "keep",
+  "details": {
+   "note": "Keep v1407 in dropped-visits.csv. Its own row (excerpt 'THE ECHEANDÍA TRANSITION begins', cite ca46-d495, originally d115 = 1824 Mentor letter) never described a vessel; do NOT re-purpose a dropped id for a different event (codebook: ids never reused). Add the leaf's real events as new visits (next three proposals)."
+  },
+  "evidence": "C-A 46 n350 (168036065_81_8_regular_n350), read: d495 '1825 = Octbre 18 = Sn Diego. Echeandía al padre Fr. Antº Sarria. Que vaya á tratar con él un asunto interesante. p.13' — no vessel. No visit in visits.csv or dropped-visits.csv cites ca46 d496/d497/d498 or leaves n349–n351 (checked by script over parsed citations).",
+  "confidence": "high"
+ },
+ {
+  "item": "A",
+  "visit_ids": [
+   "NEW (next free id, e.g. v2273)"
+  ],
+  "action": "add",
+  "details": {
+   "ship_id": "triton",
+   "name_as_written": "Triton",
+   "date_from": "1825-10-22",
+   "date_to": "1825-10-22",
+   "date_confidence": "exact",
+   "anchorage": "",
+   "anchorage_note": "off Mission San Luis Rey (letter to its padre, Peyri); no gazetteer entry; place stated in excerpt",
+   "region": "alta",
+   "flag": "",
+   "flag_basis": "",
+   "flag_note": "record states no nationality; the Sept 1825 Triton (v1399) is 'French whaler from Nantes' but Bancroft III list says 'Triton, whaler, 300 tons, 1825-6; Jean Opham, or Ibre Albet (?), masters. Perhaps two vessels' — do not inherit",
+   "purpose": "whaler",
+   "outcome": "refused",
+   "visit_type": "offshore-presence",
+   "n_records": 1,
+   "excerpt": "Echeandía to Fr. Antonio Peyri (San Luis Rey): let the frigate 'Triton' know she may take nothing there; if she wants supplies she must go to San Diego",
+   "citations": [
+    {
+     "type": "ca-record",
+     "ca": "46",
+     "doc": "498",
+     "scan": "n350",
+     "url": "https://archive.org/details/168036065_81_8_regular/page/n350"
+    }
+   ],
+   "status": "draft"
+  },
+  "evidence": "C-A 46 n350, read: '1825 = Octbre 22 = Sn Diego. Echeandía á Fray Antº Peyri. Que haga saber á la fragata \"Triton\" que allí no debe tomar nada; que si quiere auxilºs pase á Sn Diego. p.14'. Bancroft HoC III marine list 1825-30 s.v. Triton (vol3 txt l.8572).",
+  "confidence": "high"
+ },
+ {
+  "item": "A",
+  "visit_ids": [
+   "NEW (e.g. v2274)"
+  ],
+  "action": "add",
+  "details": {
+   "ship_id": "morelos",
+   "name_as_written": "Morelos",
+   "date_from": "1825-10-23",
+   "date_to": "1825-10-28",
+   "date_confidence": "exact",
+   "anchorage": "San Diego",
+   "region": "alta",
+   "flag": "mexico",
+   "flag_basis": "attested/inferred",
+   "purpose": "supply|warship",
+   "outcome": "",
+   "visit_type": "port-call?",
+   "n_records": 2,
+   "excerpt": "Echeandía (San Diego) to Flaminio Agacini, capitán de fragata [commander of the Morelos]: cede one of the boats he brings for port service (23 Oct); Romero and José Farías with family to embark on the brig Morelos (28 Oct)",
+   "citations": [
+    {
+     "type": "ca-record",
+     "ca": "46",
+     "doc": "500",
+     "scan": "n351",
+     "url": "https://archive.org/details/168036065_81_8_regular/page/n351"
+    },
+    {
+     "type": "ca-record",
+     "ca": "46",
+     "doc": "501",
+     "scan": "n351",
+     "url": "https://archive.org/details/168036065_81_8_regular/page/n351"
+    }
+   ],
+   "status": "draft",
+   "sources_disagree": "Bancroft lists the Morelos only 'at Mont. and S. Fran. 1825'; the San Diego call is inferred from the two letters (Agacini present with his boats; embarkation ordered at San Diego)"
+  },
+  "evidence": "C-A 46 n351, read: '1825 Octbre 23 Sn Diego. Echeandía á Flaminio Agacini Capn de fragª. Que no habiendo bote para hacer la visita de reconocimto á los buques ceda uno de los que trae para el servicio del puerto. p.15' / '1825 Octbre 28 Sn Diego. Echeandía á Flaminio Agacini. Romero y José Farias y fª se embarcarán en el bergantín Morelos. p.15-16'. Bancroft HoC III list s.v. Morelos: 'Morelos (formerly S. Cárlos), Mex. transport; Flaminio Agazini, com.; at Mont. and S. Fran. 1825' (vol3 l.8459); Pioneer Register 'Agazini (Flaminio), '25, mr of the transport Morelos' (vol2 l.36045). No existing morelos visit at San Diego in Oct 1825 (v1397, v1404, v2147 are Monterey).",
+  "confidence": "medium"
+ },
+ {
+  "item": "A",
+  "visit_ids": [
+   "NEW (optional, e.g. v2275)"
+  ],
+  "action": "leave_open",
+  "details": {
+   "proposed_if_added": {
+    "ship_id": "(unnamed vessel)",
+    "name_as_written": "",
+    "date_from": "1825-10-22",
+    "date_to": "1825-10-22",
+    "anchorage": "",
+    "region": "alta",
+    "visit_type": "unlocated",
+    "purpose": "supply",
+    "excerpt": "Echeandía to Cabo Machado: 'Aguada de un bergantín' (watering of a brig)",
+    "citations": [
+     {
+      "type": "ca-record",
+      "ca": "46",
+      "doc": "497",
+      "scan": "n350",
+      "url": "https://archive.org/details/168036065_81_8_regular/page/n350"
+     }
+    ],
+    "status": "draft"
+   },
+   "why_open": "Record names neither the brig nor the place (Corporal Machado's post is not stated). I infer it may be the brig Morelos, which was at San Diego 23–28 Oct (n351); adding it as a separate unnamed visit risks double-counting. Recommend: cite d497 in the new Morelos visit's sources_disagree as 'possibly this brig', not as a separate row."
+  },
+  "evidence": "C-A 46 n350, read: '1825 = Octbre 22 = Sn Diego. Echeandía al Cabo Machado. Aguada de un bergantín. p.14'.",
+  "confidence": "low"
+ },
+ {
+  "item": "B",
+  "visit_ids": [
+   "v1500",
+   "v1516"
+  ],
+  "action": "drop",
+  "details": {
+   "drop": "v1500",
+   "drop_reason": "duplicate (2026-12-23 adjudication): the only remaining evidence, ca47-d705 (pase of 14 Nov 1827 issued at Monterey to the American frigate Franklin to load cowhides at Santa Cruz), is the same Monterey call as v1516 (Franklin at Monterey 12–30 Nov 1827: price list 12 Nov, duties 14 Nov). The row's original basis (d580, 1827-08-14 thanks to the padres; earlier d87) never named the Franklin.",
+   "carry_to_v1516": {
+    "add_citation": {
+     "type": "ca-record",
+     "ca": "47",
+     "doc": "705",
+     "scan": "n161",
+     "url": "https://archive.org/details/168036065_81_9_2/page/n161",
+     "note": "pase 14 Nov 1827: 'Pase á Sta Cruz á la frag. americana Franklin pª embarcar cueros de res' (clearance from Monterey for Santa Cruz)"
+    },
+    "sources_disagree_append": "cleared 14 Nov 1827 to go to Santa Cruz to load hides (ca47-d705); arrival at Santa Cruz not attested"
+   }
+  },
+  "evidence": "C-A 47 n161 (168036065_81_9_2_n161), read: '1827 Nov. 14 Monterey. Echeandía. Pase á Sta Cruz á la frag. americana \"Franklin\" pª embarcar cueros de res. p. 319' (catalogue gives p.317 'out of sequence'; the leaf's sequence is 318-9 / 319 / 320-1, so I read p.319 — minor catalogue issue). Catalogue ca18-d247 (duties, Monterey, 14 Nov 1827) and d248 (price list, Monterey, 12 Nov) already back v1516.",
+  "confidence": "high"
+ },
+ {
+  "item": "B",
+  "visit_ids": [
+   "v0277"
+  ],
+  "action": "set_field",
+  "details": {
+   "date_from": "1793-09-19",
+   "date_to": "1793-10-20",
+   "date_confidence": "exact",
+   "anchorage": "",
+   "anchorage_note": "off Isla del Carmen (Gulf of California, opposite Loreto); she could not reach Loreto; not in gazetteer",
+   "region": "baja",
+   "visit_type": "offshore-presence",
+   "outcome": "",
+   "outcome_note": "dismasted, not wrecked — 'rendir los palos' in a gale; three vessels sent to take off the cargo; the Princesa is in service again in 1794-97 (v0299, v0436, v0556…). The outcome vocabulary has no 'damaged'; leave blank and state it in the excerpt",
+   "purpose": "supply",
+   "excerpt": "Ortega (Loreto) to Revilla Gigedo, 20 Oct 1793: Capt. & pilot G. López de Haro reports the frigate Princesa had to strike/lose her masts in a gale off Isla del Carmen on 19 Sept and could not complete her voyage to Loreto; goleta Sta Saturnina, la Loretana and the Javeque sent to her aid, Alférez Ildefonso Bernal to take charge of the cargo",
+   "citations": [
+    {
+     "type": "ca-record",
+     "ca": "6",
+     "doc": "255",
+     "scan": "n323–n324",
+     "url": "https://archive.org/details/168036075_79_8/page/n323",
+     "note": "letter runs onto n324 (p.332); catalogue scan n323 should be n323–n324"
+    }
+   ]
+  },
+  "evidence": "C-A 6 n323–n324 (168036075_79_8_n323/_n324), read: '1793 - Octe 20 - Loreto. Ortega á Revilla Gigedo, sobre averías qe sufrió Fragata \"Princesa\" pr un temporal. Participa qe el día 7 recibió nota del Cap. y Piloto de la Fragata Princesa G. Lopez de Aro, en qe participa le fué preciso rendir los palos pr haberle cogido un temporal el 19 de Setre frente á Isla del Carmen y qe le había sido imposible de llevar á cabo su viaje al Presidio (de Loreto) pr lo muy maltratada qe quedó su embarcación. Dice haber enviado en su ayuda tres buques, la Goleta Sta Saturnina, la Loretana [n324] y Javeque, yendo en la 1ª el Alferez Habilitado D. Ildefonso Bernal, pª encargarse del cargamento, con prevención de avisar al Cap. el riesgo qe este corre pr no haber depósito propio en la Paz y ser tiempo de aguas. p. 332.' The current excerpt (Sgt. López embezzlement) belongs to another document.",
+  "confidence": "high"
+ },
+ {
+  "item": "B",
+  "visit_ids": [
+   "v0609",
+   "v0622"
+  ],
+  "action": "drop",
+  "details": {
+   "drop": "v0609",
+   "drop_reason": "duplicate (2026-12-23 adjudication): both citations concern the frigate Concepción's May 1798 voyage to San Francisco with smallpox among those aboard — Borica's order of 14 May ('Fragata Concepción', ca24-d212 index) and Alberni's SF reply of 31 May (ca10-d72) — the same voyage as v0622 (Concepción transported settlers to SF, May 1798). The row's 'Monterey' and outcome 'seized' come from neighbouring index entries ('Captura de 18 indios prófugos', 2 June), not from the vessel.",
+   "carry_to_v0622": {
+    "add_citations": [
+     {
+      "type": "ca-record",
+      "ca": "24",
+      "doc": "212",
+      "scan": "n122",
+      "url": "https://archive.org/details/168036074_80_6_2/page/n122",
+      "note": "index entry 'Mayo 14. Fragata Concepción' (pp.198–99); leaf n122, not n121"
+     },
+     {
+      "type": "ca-record",
+      "ca": "10",
+      "doc": "72",
+      "scan": "n92–n93",
+      "url": "https://archive.org/details/168036075_79_12/page/n92"
+     }
+    ],
+    "anchorage": "San Francisco",
+    "sources_disagree_append": "Alberni (31 May) did not yet know which SF anchorage, the old one or Yerba Buena, the frigate would use"
+   },
+   "alternative_if_not_merged": {
+    "date_from": "1798-05-14",
+    "date_to": "1798-05-31",
+    "anchorage": "",
+    "outcome": "",
+    "visit_type": "reported?"
+   }
+  },
+  "evidence": "C-A 10 n92, read: '1798 = Mayo 31 = S. Franco. Pedro de Alberni á Borica. Providencia sobre viruelas. Que por su órden de Mayo 14 queda entendido de que tomará sus precauciones con los embarcados en la fragata \"Concepcion\" que estan contagiados de viruelas. Que habiendo dos ancladeros, el antiguo y el de la \"Yerba buena\" y no sabiendo á cual irá dha fragata, no ha dispuesto el acopio de útiles para las barracas;…'. C-A 24 n122, read (index run 'Borica al Comandte de S. Franco', 1798): 'Mayo 14. Fragata Concepcion / Soldado Sentenciado pp. 198-99 (2 doc.)'; 'Junº 2 … Captura de 18 indios profugºs'. n121 holds only April entries (no ship). Catalogue ca14-d350: Concepción transported settlers to SF (v0622).",
+  "confidence": "medium"
+ },
+ {
+  "item": "C",
+  "visit_ids": [
+   "v1606"
+  ],
+  "action": "repoint",
+  "details": {
+   "ship_id": "amies",
+   "ship_id_note": "existing id 'amies' is Bancroft's OCR of 'Andes' (HoC III list: 'Andes, Amer. brig, 122 or 172 tons; Seth Rogers, master; on coast from spring of 1828 (perhaps autumn of 1827) to spring of 1829'); recommend renaming the ship id amies -> andes (Class 5) with redirect",
+   "name_as_written": "Andes",
+   "date_from": "1828-05-22",
+   "date_to": "1828-05-22",
+   "date_confidence": "exact",
+   "anchorage": "",
+   "anchorage_note": "letter from San Diego to the Comandante de Monterey about collecting the brig's tonnage dues; I infer she was at/through Monterey, not stated",
+   "visit_type": "unlocated",
+   "flag": "usa",
+   "flag_basis": "stated",
+   "purpose": "",
+   "outcome": "",
+   "excerpt": "Echeandía (San Diego) to the Comandante of Monterey, 22 May 1828: on collecting tonnage duties from the captain of the American brig 'Andes', Seth Rogers",
+   "citations": [
+    {
+     "type": "ca-record",
+     "ca": "47",
+     "doc": "1601",
+     "scan": "n405",
+     "url": "https://archive.org/details/168036065_81_9_2/page/n405"
+    }
+   ],
+   "remove_note": "drop the 'verified 2026-12-21 against the catalogue' note (it verified the Burke document, which names no vessel)"
+  },
+  "evidence": "C-A 47 n405, read: d1598 'Echeandía á Santiago Burke, de Sta Bárbara. Mayo 22 – Estar mandado qe el individuo qe esté radicado en un punto, no pueda pasar á otro, sin conocimto de la autoridad de su residencia – pp. 849-50' (no vessel); on the same leaf d1601 'A Comte de Mont. Mayo 22 – Sobre cobro de dros. de tonelaje á Capn de Bergantín Américano \"Andes\", Seth Rogers – p. 851'. The row's 'flag usa stated' came from d1601.",
+  "confidence": "high"
+ },
+ {
+  "item": "C",
+  "visit_ids": [
+   "v0647"
+  ],
+  "action": "drop",
+  "details": {
+   "drop_reason": "no hull (2026-12-23 leaf read): ca10-d31 (Alamos, 19 Jan 1799, Eguino to Arrillaga, receipt of a viceregal pliego sent by overland extraordinario) and the other document on the leaf (d32, Borica on paying the extraordinario couriers) name no vessel. Class 1/7 (courier logistics)."
+  },
+  "evidence": "C-A 10 n22, read: '1799 = Enero 19 = Alamos. P. R. de Eguino á J. J. de Arrillaga. Sobre recibo de pliegos. Que por la suya de 11 d/c, vé qe ha recibido en 7 del mismo el pliego qe por extraordinario le despachó su Exmo el Virey…' and '1798 = Mayo 8 = Monterey. Diego de Borica al Comandte de Loreto. Sobre pagos de extraordinarios…'. No ship on the leaf.",
+  "confidence": "high"
+ },
+ {
+  "item": "C",
+  "visit_ids": [
+   "v0698"
+  ],
+  "action": "drop",
+  "details": {
+   "drop_reason": "no hull (2026-12-23 leaf read): ca11-d69 is Viceroy Marquina's secret order of 12 Aug 1801 to arrest ex-Jesuits returned from Italy and send them to Veracruz; it records no vessel at any California anchorage. Class 1 (policy/decree)."
+  },
+  "evidence": "C-A 11 n104, read: '1801 - Agº 12 - México. Marquina á Gob. de Cals. Orden pª prender á los exjesuitas qe hubiere en su jurisdicción, de noche y reservadamte: envíense á Veracruz. Muy reservado = De órden del Rey… qe haga trasportar á España á todos los Jesuitas…'. No ship.",
+  "confidence": "high"
+ },
+ {
+  "item": "C",
+  "visit_ids": [
+   "v0721"
+  ],
+  "action": "drop",
+  "details": {
+   "drop_reason": "no hull (2026-12-23 leaf read): ca11-d188 (Carrillo to Arrillaga, 27 Feb 1802) asks which fund pays for the 'conducción de indios' requested by the mission padres to San Diego or Santa Bárbara — overland conduction, no vessel. Class 1."
+  },
+  "evidence": "C-A 11 n199, read: '1802 - Febº 27 - Mont. Carrillo á Arrillaga. Estracción de indios. Pregunta de cual fondo se deben pagar los gastos de la conducción de indios, en virtud de haber solicitado los PP. de las Misiones, la estracción de algunos destinándolos á Sn Diego ó Sta Bárbara. p. 518'. Other entries on the leaf (Guerra's warehouses) name no ship.",
+  "confidence": "high"
+ },
+ {
+  "item": "C",
+  "visit_ids": [
+   "v1013"
+  ],
+  "action": "drop",
+  "details": {
+   "drop_reason": "no hull (2026-12-23 leaf read): ca12-d468 (Guerra y Noriega & Maitorena to the governor, 14 Oct 1815) cedes their right so a Habilitado General may be named at Guadalajara with $1,000 on his salary and $500 'para su trasporte' — a travel allowance, not a vessel. Class 1. (The same leaf's d470, the 12 cayucos taken from the Russians, is already v1016.)"
+  },
+  "evidence": "C-A 12 n390, read: '1815 = Obre 14 = Sª Bárbª. Jº de la Guerra y Noriega, Jº Joaqn Maitorena al Gobr. Le ceden su dro pª qe nombre en Guadª el Habilitº Gral dándosele $1000 sobre su sueldo y $500 pª su trasporte, si es qe vá de aquí. pp 1326-31.'",
+  "confidence": "high"
+ },
+ {
+  "item": "C",
+  "visit_ids": [
+   "v1015"
+  ],
+  "action": "drop",
+  "details": {
+   "drop_reason": "no hull (2026-12-23 leaf read): ca12-d475 (Guillermo Cota, Los Angeles, 18 Oct 1815) asked Fr. Zalvidea for 50 Indians to carry overland the cayucos [bidarkas] handed to him — the small craft seized from the Russian (Il'men) hunting party, already counted at v1016/ilmena; no vessel call. Class 7."
+  },
+  "evidence": "C-A 12 n392, read: '1815 = Obre 18 = Angs. Guillermo Cota á Guerra. Qe pidió al P. Zalvidea 50 indºs pª la conducción de los cayucos qe le fueron dadas, dejando 2 de estos pª qe hagan á los otros la comida. pp 1347-9.' Preceding entry (Oct 19): the cayucos are not to come overland 'pr los temporales en la mar'.",
+  "confidence": "high"
+ },
+ {
+  "item": "C",
+  "visit_ids": [
+   "v1017"
+  ],
+  "action": "drop",
+  "details": {
+   "drop_reason": "no hull (2026-12-23 leaf read): ca12-d484 (Martínez & Ruiz, San Diego, Oct 1815) is the same Habilitado-General salary/travel-allowance cession as d468; no vessel. The leaf's only ship, the Suvorov (d486), is already v1006. Class 1."
+  },
+  "evidence": "C-A 12 n402, read: '1815 – Obre 29 [catalogue: 27] = S. Diego. Ygnº Martínez, Francº Mª Ruiz al Gobr. Le ceden su dro pª qe nombre en Guadª un Habº Gral con un aumento á su sueldo de $1000 y de $500 pª su trasporte. pp 1400-2.' Same leaf: 1815 Agto 21 'el 20 tocó buque ruso \"Sorraroff\"… Lazareff' (= v1006).",
+  "confidence": "high"
+ },
+ {
+  "item": "C",
+  "visit_ids": [
+   "v1048"
+  ],
+  "action": "drop",
+  "details": {
+   "drop_reason": "no hull (2026-12-23 leaf read): ca55-d338 (Solá to the San José vecinos, Monterey 16 Apr 1816) orders the road Monterey–San Francisco repaired for carts and mule trains, with bridges on the Pájaro, Carnadero and San José rivers; no vessel and nothing at Fort Ross. Class 1. Note: the document is on n290, not n291 as catalogued (n291 holds d339, the 1818 Bouchard warning = v1131)."
+  },
+  "evidence": "C-A 55 n290, read: '1816 = Abril 16 = Mont. Sola á Vecinos Mariano Castro, Ygnacio Ortega y vecindario del Pueblo de Sn José. Sobre composición de Caminos… desde dicho Presº de Mont. hasta el de San Franco pª carruage y recua… puentes necesarios en el Río del Pájaro, el Carnadero y Río de Sn José… Sargto José Dolores Pico… pp 537-38.' C-A 55 n291 holds only '1818 = Octubre 8 = Mont. Sola á Comtes de los Presºs = Sobre buques piratas…'.",
+  "confidence": "high"
+ },
+ {
+  "item": "C",
+  "visit_ids": [
+   "v0008"
+  ],
+  "action": "drop",
+  "details": {
+   "drop_reason": "no hull (2026-12-23 leaf read): ca1-d37 is Serra's memorial of 22 Apr 1773 to Bucareli against abolishing San Blas and the supply ships in favour of mule trains; the excerpt ('300 leagues through gentile territory') is its third point. It argues policy and records no vessel at any anchorage, and the row's 1772 date is not the document's. Class 1."
+  },
+  "evidence": "C-A 1 n100 (scale 4), read: '…El tercer punto no menos digno de consideración… El contínuo tránsito de unas recuas tras de otras, por mas de 300 leguas de gentilidad, y de tantos arrieros, gente (por lo común) desastrada…'. Catalogue d37 = n91–n103, Serra memorial, 1773-04-22.",
+  "confidence": "high"
+ },
+ {
+  "item": "C",
+  "visit_ids": [
+   "v0111"
+  ],
+  "action": "repoint",
+  "details": {
+   "ship_id": "aranzazu",
+   "name_as_written": "Aransasú",
+   "date_from": "1787-08-28",
+   "date_to": "1787",
+   "date_confidence": "inferred",
+   "date_note": "invoice (factura) date at San Blas; arrival at Loreto after that date, not stated",
+   "anchorage": "Loreto",
+   "region": "baja",
+   "flag": "spain",
+   "flag_basis": "attested/inferred",
+   "purpose": "supply",
+   "outcome": "",
+   "visit_type": "port-call?",
+   "excerpt": "Estrada's Loreto habilitación account 1781–89 (Data): 262p 4r written off for the 'demérito' of 700 fanegas of maize which, invoiced 28 Aug 1787, came from San Blas in the paquebot Aránzazu",
+   "citations": [
+    {
+     "type": "ca-record",
+     "ca": "5",
+     "doc": "204",
+     "scan": "n210",
+     "url": "https://archive.org/details/168036075_79_7/page/n210",
+     "note": "entry on n210 of the account d204 (n200–n212; catalogue gives scan n200 only)"
+    }
+   ],
+   "remove": "the d203 citation and its 'verified 2026-12-21 against the catalogue' note; outcome 'deserters'"
+  },
+  "evidence": "C-A 5 read in full n199–n212 (account + covering letter). d203 (n198–n199) is the covering letter, names no ship. d204 n210, read: 'It. son data dos cientos Sesenta y Dos ps cuatro rs que tubieron de Demérito, setecientas fanegas de Maís, que con Factura de 28 de Agosto de 1787, vinieron de San Blas en el Paquebot Aransasú…' (also on n210: Favorita + goleta la Sonora losses of 1781; 800 fanegas from San Blas 'en la Fragata Faborita' invoiced 9 Aug 1788). The account names no Concepción, no Santa Gertrudis and no deserters; the San Blas memoria of 1785 (n202, 4,462p) carries no ship name. The row's ship list and 'deserters' came from the C-A 5 survey's bounded summary (vault 02 Source Material/ca5-prov-state-papers-ix-survey.md l.84).",
+  "confidence": "medium"
+ },
+ {
+  "item": "C",
+  "visit_ids": [
+   "v0112"
+  ],
+  "action": "drop",
+  "details": {
+   "drop_reason": "no hull (2026-12-23 leaf read): no cited or neighbouring record puts the frigate Concepción at Loreto in 1785. The 1781–89 Loreto account (ca5-d203 cover letter, d204 n200–n212, read in full) names only the Favorita, the goleta Sonora, the paquebot Aránzazu and the lancha N.S. del Rosario. The name came from a bounded survey summary ('maize shipments via Aránzazu/Concepción'); I infer that 'Concepción' there is a slip (the 1790 San Blas letter, d236, names 'N.ª S.ª de la Asención alias el Guaymo', not a Concepción). Class 7/phantom."
+  },
+  "evidence": "C-A 5 n199–n212 read (see v0111); C-A 5 n235 read (see v0114).",
+  "confidence": "medium"
+ },
+ {
+  "item": "C",
+  "visit_ids": [
+   "v0114"
+  ],
+  "action": "repoint",
+  "details": {
+   "ship_id": "santa gertrudis",
+   "name_as_written": "Santa Getrudis",
+   "date_from": "1790-05-20",
+   "date_to": "1790-05-20",
+   "date_confidence": "exact",
+   "anchorage": "Loreto",
+   "region": "baja",
+   "flag": "spain",
+   "flag_basis": "attested/inferred",
+   "purpose": "supply",
+   "outcome": "",
+   "visit_type": "port-call?",
+   "visit_type_note": "despatched from San Blas to Loreto to stay in the presidio's service; arrival not attested in this letter",
+   "excerpt": "Hijosa (San Blas) to Fages, 20 May 1790: sends in the goleta Santa Gertrudis (contramaestre Carlos Ortega) the pedreros and war stores for Capt. Arrillaga at Loreto; the schooner and the small N.ª S.ª de la Asención alias el Guaymo [?] are to stay in that presidio's service",
+   "citations": [
+    {
+     "type": "ca-record",
+     "ca": "5",
+     "doc": "236",
+     "scan": "n235",
+     "url": "https://archive.org/details/168036075_79_7/page/n235"
+    }
+   ],
+   "remove": "the d203 citation, its 'verified' note, outcome 'deserters'"
+  },
+  "evidence": "C-A 5 n235, read: '1790 – Mayo 20 – San Blas. Hijosa á Fages: Remisión de unos cañones Pedreros, y Pertrechos de Guerra. En la Goleta Santa Getrudis, á cargo de su contramre. Carlos Ortega, remito á entregar al Capn del Presidio de Loreto Dn José Joaqn de Arrillaga los Pedreros, y Pertrechos, que contiene el adjunto conocimto. Del mismo modo van á quedarse para Servº de aquel Presidio la citada Goleta, y una pequeña embarcación nombrada Nª Sª de la Asención alias el Guayro [Guaymo?]… Contramaestro Carlos Ortega, y el Práctico Santiago de Castro. p. 408.'",
+  "confidence": "medium"
+ },
+ {
+  "item": "D",
+  "visit_ids": [
+   "v1291"
+  ],
+  "action": "assign_ship",
+  "details": {
+   "ship_id": "almira (NEW id; none exists)",
+   "new_ship_row": {
+    "ship_id": "almira",
+    "name_variants": "Almira (1)",
+    "flag_guess": "usa",
+    "first_seen": 1823,
+    "last_seen": 1823
+   },
+   "name_as_written": "Almira",
+   "date_from": "1823-10-12",
+   "date_to": "1823-10-18",
+   "date_confidence": "exact",
+   "anchorage": "San Francisco",
+   "flag": "usa",
+   "flag_basis": "stated",
+   "purpose": "whaler",
+   "outcome": "arrived",
+   "visit_type": "port-call",
+   "excerpt": "Argüello to the SF commandant, 18 Oct 1823: three Anglo-American frigates and a brig anchored at SF on the 12th — the Almira (Capt. Timothy Doggett), the 'Gurdion' (Capt. Ober Clark), the 'Plauboy' (Capt. Cárlos Rey) — whaling, come to refresh crews and take water and wood"
+  },
+  "evidence": "C-A 46 n72–n73, read: '1823 – Octe 18 – Monty. Argüello al Comte del Presº de Sn Franco. Llegada de Buque. Pr el ofº de V. de 14 del presente mes quedo enterado de haber anclado en este Pto. el día 12 del mismo 3 frgts. y un Bergn Anglo-Americanos, la 1ª nombrada \"Almira\", á cargo de su Capn Dn Timotes Doggett, la 2ª \"Gurdion\", y su Capn Dn Ober Clark, [n73] la 3ª \"Plauboy,\" y su Capn Dn Cárlos Rey; y qe andan con fijo á la pezca de Ballenas…'. Bancroft HoC II (vol2 l.25349): 'Almira, Timothy Daggett, or Doggett; Gideon, Obed Clark; Plowboy (and perhaps the Alert, Charles Ray…)… whalers at S.F. in Oct. to refit'.",
+  "confidence": "high"
+ },
+ {
+  "item": "D",
+  "visit_ids": [
+   "NEW (e.g. v2276)",
+   "NEW (e.g. v2277)"
+  ],
+  "action": "add",
+  "details": {
+   "note": "same record names two more whalers the registry lacks for Oct 1823",
+   "visit_1": {
+    "ship_id": "gideon (NEW id)",
+    "name_as_written": "Gurdion",
+    "anchorage": "San Francisco",
+    "date_from": "1823-10-12",
+    "date_to": "1823-10-18",
+    "flag": "usa",
+    "flag_basis": "stated",
+    "purpose": "whaler",
+    "outcome": "arrived",
+    "visit_type": "port-call",
+    "citations": [
+     {
+      "type": "ca-record",
+      "ca": "46",
+      "doc": "97",
+      "scan": "n72–n73",
+      "url": "https://archive.org/details/168036065_81_8_regular/page/n72"
+     }
+    ],
+    "sources_disagree": "leaf 'Gurdion', Capt. Ober Clark; Bancroft 'Gideon, Obed Clark'"
+   },
+   "visit_2": {
+    "ship_id": "plough boy",
+    "name_as_written": "Plauboy",
+    "anchorage": "San Francisco",
+    "date_from": "1823-10-12",
+    "date_to": "1823-10-18",
+    "flag": "usa",
+    "flag_basis": "stated",
+    "purpose": "whaler",
+    "outcome": "arrived",
+    "visit_type": "port-call",
+    "citations": [
+     {
+      "type": "ca-record",
+      "ca": "46",
+      "doc": "97",
+      "scan": "n72–n73",
+      "url": "https://archive.org/details/168036065_81_8_regular/page/n72"
+     }
+    ],
+    "sources_disagree": "leaf master 'Cárlos Rey'; Bancroft gives Chadwick for the Plowboy (1822, 1825) and 'Charles Ray' for the Alert"
+   },
+   "fourth_vessel": "the unnamed brig of the four: leave (Bancroft suggests the Alert or the Massachusetts; not settled)"
+  },
+  "evidence": "C-A 46 n72–n73 as above.",
+  "confidence": "medium"
+ },
+ {
+  "item": "D",
+  "visit_ids": [
+   "v1554"
+  ],
+  "action": "assign_ship",
+  "details": {
+   "ship_id": "karimoko",
+   "name_as_written": "Karaymakú",
+   "anchorage": "San Pedro",
+   "date_from": "1828-04",
+   "date_to": "1828-04",
+   "date_confidence": "month",
+   "date_note": "d1237 (22 Oct) asks whether it is true; d1357 (1 Dec) finds she 'arribó pr Abril á Ensenada de Sn Pedro'",
+   "flag": "hawaii",
+   "flag_basis": "stated",
+   "purpose": "contraband",
+   "outcome": "departed",
+   "visit_type": "port-call",
+   "add_citation": {
+    "type": "ca-record",
+    "ca": "47",
+    "doc": "1357",
+    "scan": "n345",
+    "url": "https://archive.org/details/168036065_81_9_2/page/n345"
+   },
+   "possible_duplicate": "v1526 (Ogden itinerary, Karimoku, San Pedro 1828) — same call, different source family; leave as WARN per register practice"
+  },
+  "evidence": "C-A 47 n315, read: 'A Alcalde de los Angeles. Octe 22 – Informe si es cierto qe Juan Lola (sic), Capn de Bergantín \"Karaymakú\", estuvo en Ensenada de Sn Pedro y se fué sin pagar el tonelaje – pp 510-11.' (written at San Diego; the event is at San Pedro). C-A 47 n345, read: '2º Que arribó pr Abril á Ensenada de Sn Pedro donde comerció sin permiso, y se dió á la vela sin pagar dros.'",
+  "confidence": "high"
+ },
+ {
+  "item": "D",
+  "visit_ids": [
+   "v1560",
+   "v1559"
+  ],
+  "action": "assign_ship",
+  "details": {
+   "ship_id": "karimoko",
+   "name_as_written": "Karimoko",
+   "flag": "hawaii",
+   "flag_basis": "stated",
+   "anchorage": "San Diego",
+   "merge_recommendation": "same San Diego call as v1559 (karimoko, 1828-11-28, ca18-d397 proceedings vs her captain and master); move the d1357 citation to v1559 and drop v1560 as duplicate",
+   "ship_level": "karimoko flag_guess britain -> hawaii (leaf 'el Karimoko de Sandwich'; Bancroft 'Hawaiian brig')",
+   "optional_add": "d1357 point 1 also records her touching Santa Catalina I. (forbidden to foreign ships) and depositing goods and animals there, 1828 — an offshore-presence the registry lacks (date not stated)"
+  },
+  "evidence": "C-A 47 n345, read: '1828 – Sn Diego. Echeandía á Juan Lavla (sic), Capn y Sobrecargo de Bergantín \"Karimoko\". Dicre 1º – Que de averiguaciones mandadas practicar en 28 Octe pr orden del Gobno contra el \"Karimoko\" de Sandwich, pr faltas cometidas en las Costas, ha resultado: 1º Que se le avisó pr el Gobno estar prohibido qe tocasen buques estranjeros en Sta Catarina, y no solo se ha contentado con tocar, sino qe ha depositado en ella efectos y animales… 2º Que arribó pr Abril á Ensenada de Sn Pedro… Que pagará 17$ pr cada tonelada y $1000 pr valor de derechos. pp. 604-6.'",
+  "confidence": "high"
+ },
+ {
+  "item": "D",
+  "visit_ids": [
+   "v1608"
+  ],
+  "action": "assign_ship",
+  "details": {
+   "ship_id": "clio",
+   "name_as_written": "Elio",
+   "flag": "usa",
+   "flag_basis": "stated",
+   "identity_note": "Savage's 'E’lio' = Bancroft's Clio: 'Clio, Amer. brig, 179 tons; Aaron W. Williams, master; came in 1828 to load with tallow for Chili' (HoC III list, vol3 l.8300). Same rig, nationality, year and surname; the leaf's capital could be a C or an E",
+   "fix_note": "replace the dating note: leaf n409 itself is headed '1828 – Sn Diego' (the note wrongly cites n405)",
+   "anchorage_note": "San Diego is the destination of the tobacco shipped from Monterey; keep port-call?"
+  },
+  "evidence": "C-A 47 n409, read: '1828 – Sn Diego. Echeandía á Habº de dicho Pto Domingo Carrillo. Junio 7 – Que Habº de Mont. le remite pr Bergantín Amº \"E’lio\", Capn William Williams, 25 cajones cigarros y 25 tercios tabacos. p. 864.'",
+  "confidence": "medium"
+ },
+ {
+  "item": "D",
+  "visit_ids": [
+   "v1191"
+  ],
+  "action": "assign_ship",
+  "details": {
+   "ship_id": "senoriano",
+   "name_as_written": "Señoriano",
+   "flag": "spain",
+   "flag_basis": "attested/inferred",
+   "anchorage": "",
+   "anchorage_note": "'aquel Pto' is not named; Bancroft has her back at Monterey 25 Sept 1820 and at SF in October — I infer Monterey, not stated",
+   "excerpt": "Solá (Sta Bárbara) to José Medina, 25 Oct 1820: via Juan Malarín, captain of the brig 'Señoriano', who reached that port without incident, he received the gifts Medina sent"
+  },
+  "evidence": "C-A 55 n21, read: '1820 – Octe 25 – Sta Barbª. Gob. Sola á José Medina. Que con Juan Malarín, Capitán del Bergantín \"Señoriano\" qe llegó á aquel Pto sin novedad, recibió los regalos qe le envía – pp. 82-3.' Bancroft HoC II (vol2 l.22607): 'Senoriano, Spanish brig, Capt. Juan Malarin, from San Blas… Arrived at Monterey March 10th, and sailed for San Blas April 17th. Came back to Monterey Sept. 25th, and in October was at San Francisco, where she paid $1,194 duties.'",
+  "confidence": "high"
+ },
+ {
+  "item": "D",
+  "visit_ids": [
+   "v1297",
+   "v1280"
+  ],
+  "action": "assign_ship",
+  "details": {
+   "ship_id": "mentor",
+   "name_as_written": "Mentor",
+   "anchorage": "San Francisco",
+   "flag": "usa",
+   "flag_basis": "stated",
+   "correction_to_review": "the review said 'Apollo'; the row's US flag and 'frigate of American commerce' are the Mentor. The same record also names the Russian Apolo (see next proposal)",
+   "merge_recommendation": "v1297 is the Nov 1823 SF call already held by v1280 (mentor, SF 1823..1823-12, 6-doc bundle): move the ca46-d103 citation to v1280 and drop v1297 as duplicate"
+  },
+  "evidence": "C-A 46 n76–n77, read: '1823 – Novre 12 – Monty. Argüello al Comte del Presº de Sn Franco. Arribada de Buqs. Pr los ofics de V. desde el presente quedo enterado de la arribada á ese Pto. de la Frgta del comercio Americª [n77] nombrada \"Mentor,\" como así mismo de la arribada tambn de la Frgta de Grra Rusa, nombrada \"Apolo,\" qe regresa pª St. Petersburgo, á la qe dará V. los auxilios qe necesite, pagándolos á sus justos precios y en dinero contante. Me dice V… qe arribó á ese Pto. la Frgta \"Mentor\" procedente de Boston…'. Bancroft HoC II 1823: 'Mentor, American; at S.F. in Nov.; paid $624.'",
+  "confidence": "high"
+ },
+ {
+  "item": "D",
+  "visit_ids": [
+   "NEW (e.g. v2278)"
+  ],
+  "action": "add",
+  "details": {
+   "ship_id": "apollon",
+   "name_as_written": "Apolo",
+   "date_from": "1823-11-12",
+   "date_to": "1823-11-12",
+   "date_confidence": "exact",
+   "anchorage": "San Francisco",
+   "flag": "russia",
+   "flag_basis": "stated",
+   "purpose": "warship",
+   "outcome": "arrived",
+   "visit_type": "port-call",
+   "excerpt": "Argüello to the SF commandant, 12 Nov 1823: noted the arrival at SF of the Russian war frigate 'Apolo', homeward to St Petersburg; supply her for cash at fair prices",
+   "citations": [
+    {
+     "type": "ca-record",
+     "ca": "46",
+     "doc": "103",
+     "scan": "n76–n77",
+     "url": "https://archive.org/details/168036065_81_8_regular/page/n76"
+    }
+   ]
+  },
+  "evidence": "C-A 46 n77 (as above). Bancroft HoC II 1823: 'Apollo, Russian frigate; at S. F. from March to May… She came back in November'; 1824: 'Apollo, Creiser, and Ladoga… at S. F. in Jan., having arrived in the autumn of 1823'. No apollon visit for Nov 1823 exists.",
+  "confidence": "high"
+ },
+ {
+  "item": "D",
+  "visit_ids": [
+   "v0282",
+   "v0283",
+   "v0281",
+   "v2260"
+  ],
+  "action": "assign_ship",
+  "details": {
+   "ship_id": "discovery",
+   "name_as_written": "Descubierta",
+   "flag": "britain",
+   "flag_basis": "stated",
+   "date_from": "1793-11-02",
+   "date_to": "1793-11-02",
+   "date_confidence": "exact",
+   "date_note": "Savage's '(debe ser Dicre)' correction is wrong: Vancouver anchored at Monterey 1 Nov 1793 (Bancroft HoC I 518–19; Spanish records a day earlier) and was at San Diego from 27 Nov (Bancroft I, vol1 l.32223), so a letter 'aboard the Descubierta, Monterey Bay' is 2 Nov. The preceding draft by Arrillaga is dated '31 Novre de 93' (impossible date; = 31 Oct)",
+   "merge_recommendation": "v0282 (and v0283, same letter continued, same wrong 1793-12-02 date) belong to the 1–5 Nov 1793 Monterey call (v0281 C-A; v2260 Vancouver's Voyage). Move ca6-d224/d225 citations to v0281 and drop v0282, v0283 as duplicates"
+  },
+  "evidence": "C-A 6 n285, read: '…Dios guarde á V. 31 Novre de 93 – p. 268' then '1793 – Novre (debe ser Dicre) 2 – Bahía de Monterrey. A Bordo del Buque de S. M. Británica Descubierta. Vancouver á … (debe ser á Arrillaga). El borrador de carta en qe dá cuenta minuciosa de objetos de su expedn. Señor = Estoy favorecido con las dos car[tas]…'.",
+  "confidence": "high"
+ },
+ {
+  "item": "D",
+  "visit_ids": [
+   "v1282"
+  ],
+  "action": "rename",
+  "details": {
+   "name_as_written": "Ohagi",
+   "ship_id": "leave '(unnamed vessel)' until identified (do not mint)",
+   "anchorage": "San Francisco",
+   "anchorage_note": "duties account collected there and returned to the SF commandant",
+   "date_from": "1822",
+   "date_to": "1823-01-04",
+   "date_confidence": "inferred",
+   "date_note": "account forwarded by Solá (governor until Nov 1822), so the call was in 1822",
+   "candidates": "I cannot settle the identity. Phonetically close: 'Owhyhee' (id owhyhee, Ogden 1824/1826 only) and Bancroft's 1822 'Hawaii, English brig; at S. F. in Nov.' (the record says American; no 'hawaii' id exists)"
+  },
+  "evidence": "C-A 46 n60, read: '1823 – Enº 4 – Monty. Argüello al Comte del Presº de Sn Franco. Derechos Aduanales. Devuelvo á V. la cta. de dros. cobrads al Bergn Americº \"Ohagi\" qe me remitió el Sr. Corl Dn Pablo Victe de Sola, pr no estar comprovads las cantidads qe se citan, y al mismo tpo. falta el 6% de estraccn…'",
+  "confidence": "low"
+ },
+ {
+  "item": "D",
+  "visit_ids": [
+   "v1466",
+   "v2262"
+  ],
+  "action": "assign_ship",
+  "details": {
+   "ship_id": "blossom",
+   "name_as_written": "Blossom",
+   "flag": "britain",
+   "flag_basis": "stated",
+   "date_from": "1826-11-07",
+   "date_to": "1826-12-01",
+   "duplicate_note": "same SF stay as v2262 (Beechey's Narrative, 6 Nov 1826–5 Jan 1827); merge the ca41-d22 citation into v2262 or leave as a cross-family WARN pair per register practice"
+  },
+  "evidence": "C-A 41 n25, read: '1826 Dic. 1. Sn Franco. Ignacio Martínez – Fragª inglesa de guerra \"Blossom\". En 7 de Nov. ancló en este puerto la fragª inglesa científica nombrada \"Blossom\", del porte de 450 tonˢ, montada con 16 cañones del calibre de á 12, procedente de Lóndres, á cargo de su Comandte y capitán Dn Federico Beechey, con 112 hombres de tripulación…'",
+  "confidence": "high"
+ },
+ {
+  "item": "D",
+  "visit_ids": [
+   "v2108"
+  ],
+  "action": "assign_ship",
+  "details": {
+   "ship_id": "columbus (NEW id; none exists)",
+   "new_ship_row": {
+    "ship_id": "columbus",
+    "name_variants": "Columbus (1)",
+    "flag_guess": "usa",
+    "first_seen": 1847,
+    "last_seen": 1847
+   },
+   "name_as_written": "Columbus",
+   "flag": "usa",
+   "flag_basis": "stated",
+   "purpose": "warship"
+  },
+  "evidence": "C-A 63 n144, read: '1847 July 14 San Francº – (U.S. Ship Columbus) Commodore James Biddle – to Govr Mason – Abt John H. Nash, late Alcalde at Sonoma – & John Ricord… Says Nash is on board his Ship…'. Bancroft HoC V list (vol5 l.33214): 'Columbus, U. S. ship; Commodore Biddle, Capt. T. W. Wyman; at Mont. and S. F. March–July 1847.'",
+  "confidence": "high"
+ },
+ {
+  "item": "D",
+  "visit_ids": [
+   "v2118"
+  ],
+  "action": "assign_ship",
+  "details": {
+   "ship_id": "elizabeth",
+   "name_as_written": "Elisabeth",
+   "flag": "usa",
+   "flag_basis": "stated",
+   "visit_type": "mention",
+   "outcome": "",
+   "visit_type_note": "a July 1848 letter about fines for the theft of a cannon from the brig; Bancroft: the brig was wrecked near Sta Bárbara Feb 1848 — Class 7 retrospective mention, not an arrival",
+   "ship_level_warning": "id 'elizabeth' joins two hulls: v2061 'Elizabeih' = Amer. whaler, Hall, SF Aug–Sept 1846; v2094 = the brig (King, 1847–Feb 1848) but its note '60t Charles Wolters master' is bled from the next Bancroft entry (El Placer). Split v2061 off and fix v2094's note"
+  },
+  "evidence": "C-A 63 n196, read: '1848 – Julio 28 – Sta Barbª. E. Ardisson al Gob. R. B. Mason. Sobre injurias qe le ha hecho el Comte del punto sospechándolo cómplice del robo de un cañón. Que siendo Alcalde le ha parecido muy estraño ver su nombre en la lista de vecinos multados pr el robo de un cañón del Bergantín Amº \"Elisabeth\"…'. Bancroft HoC V list (vol5 l.33264–68): 'Elizabeih, Amer. whaler; Hall; at S. F. Aug.–Sept 1846. Elizabeth, Amer. brig; King; on the coast from Honolulu Jan.–Dec. 1847, and wrecked near Sta B. Feb. 1848. El Placer, brigantine, 60 tons; Charles Wolters, master and owner…'",
+  "confidence": "high"
+ },
+ {
+  "item": "E",
+  "visit_ids": [
+   "v0408",
+   "v0373"
+  ],
+  "action": "merge_ships",
+  "details": {
+   "from": "fenix (v0408 only)",
+   "to": "phoenix",
+   "visit_merge": "v0408 is the same Santa Bárbara call as v0373 (Phoenix, Capt. Moore, from Bengal, Aug–Sept 1795): move v0408's three citations (ca8-d107, ca56-d372, ca23-d142) to v0373 and drop v0408 as duplicate; v0408 also lacks an anchorage (should be Santa Bárbara)",
+   "fenix_after": "fenix keeps only v1781 (1833 'Fénix' interrogatorio) — a different vessel; set fenix flag_guess to '' (its britain flag came from the 1795 row)"
+  },
+  "evidence": "C-A 56 n327, read: 'Setiembre 2 – Que el 28 de agosto, habiendo llegado á Sta Bárbara el buque inglés \"Fenix\" Capitán \"Mor\" (sic), Goycoechea le franqueó agua, leña y algunos víveres; lo que aprobó diciendo á Goycoechea, que si una vez socorrido dicho buque no hacía vela, le intimare con buen modo de verificarlo, á fin de no faltar al pacto hecho con la Corte de Londres en el año de 90.' Bancroft HoC I 537 & 626 (as cited in v0373): English merchant vessel Phoenix, Captain Moore, at Santa Bárbara in August from Bengal.",
+  "confidence": "high"
+ },
+ {
+  "item": "E",
+  "visit_ids": [
+   "v1058",
+   "v1061",
+   "v2185"
+  ],
+  "action": "merge_ships",
+  "details": {
+   "from": "lidia",
+   "to": "lydia",
+   "why": "all three 'lidia' rows are Henry Gyzelaar's schooner Lydia of Jan–Mar 1816",
+   "v1058": {
+    "date_from": "1816-03-15",
+    "date_to": "1816-03-18",
+    "date_confidence": "exact",
+    "anchorage": "Santa Bárbara",
+    "flag": "usa",
+    "flag_basis": "attested/inferred",
+    "note": "catalogue dates ca13-d134 '1816-05-18'; the leaf reads 'Marzo 18'. Bancroft: the Lydia sailed from Monterey 11 Mar and touched Santa Bárbara 15 Mar 1816, where Capt. Smith of the Albatross and two men embarked"
+   },
+   "v1061": {
+    "visit_type": "mention",
+    "note": "Calleja's 28 Jul 1816 acknowledgment from México of the schooner's arrival at Refugio for provisions — retrospective of v1036 (Refugio, Jan 1816)"
+   },
+   "v2185": {
+    "date_from": "1816-02-19",
+    "date_to": "1816-02-19",
+    "date_confidence": "exact",
+    "anchorage": "Monterey",
+    "note": "catalogue dates ca62-d297 '1826-02'; the leaf heads '1816 – Febº 19 – Mont.' and its text says 'del año de 1816'. Same Monterey investigation as v1043 (1816-02-19): move citation to v1043 and drop v2185 as duplicate"
+   },
+   "also": "v1557 (lydia, 1828-11-15, Guerra y Noriega's hoja de servicios) is a retrospective mention of the 1816 capture, not an 1828 visit"
+  },
+  "evidence": "C-A 13 n116, read: '1816 = Marzo 18 = Sta Bárbara. José de la Guerra y N. al Gob. Sola = Llegada de la \"Lidia\" con prisioneros… Que el día 15 llegó la Goleta Lidia conduciendo los prisioneros y la escolta… Que se embarcaron en dha goleta el Cap. de la \"Albatros\" Guillº Smith y dos marineros más…'. C-A 62 n300, read: '1816 – Febº 19 – Mont. (Presº) José Mª Estudillo – Causa seguida á Enrique Garcelay, Capitán de la Goleta Lidia: declaraciones de testigos y del Capitán. En el Rl Presº de Montey á 19 días del mes de Febro del año de 1816… apresados en la ensenada ó rada del Refugio pr el Tente Dn José de la Guerra y Noriega…'. Bancroft HoC II (vol2 l.14285–14340).",
+  "confidence": "high"
+ },
+ {
+  "item": "E",
+  "visit_ids": [
+   "v1583",
+   "v1590",
+   "v1593",
+   "v1596",
+   "v1601",
+   "v1610",
+   "v1612",
+   "v1684",
+   "v1889"
+  ],
+  "action": "split_ship",
+  "details": {
+   "move_to": "brookline",
+   "keep_in_brooklyn": [
+    "v2233 (Bancroft list 1846-8, 450t = the Mormon ship Brooklyn, Capt. Richardson, 1846)"
+   ],
+   "name_as_written": "keep 'Brooklyn' (the copyist's spelling)",
+   "v1889": {
+    "date_from": "1829-05-20",
+    "date_to": "1829-05-20",
+    "note": "leaf heads '1829 = Monterey'; catalogue ca42-d83 (and d84–d86) misdate it 1839"
+   },
+   "why": "every 1829–30 'Brooklyn' record is the Boston ship Brookline (supercargo W. A. Gale): Bancroft knows no Brooklyn before the 1846 Mormon ship, and his Brookline entry matches the C-A details (Gale, arrived Monterey Feb 1829, paid $31,000 at San Diego, wintered on the coast until 1830; d380: 'having paid the duties at San Diego')"
+  },
+  "evidence": "C-A 42 n22, read: '1829 = Monterey. José Estrada al Comte Genl. Mayo 20 – p.323-326 (4 docs). Remitirá las listas de revista – Recibió docs – Enterado concedió licencia á la Fragata \"Brooklyn\" para hacer Comercio en los puertos.' Catalogue ca48-d223 ('the frigate Brooklyn (sobrecargo Wm. Gale)'), d265, d380. Bancroft HoC III list 1825-30 s.v. Brookline (vol3 l.8285): 'Amer. ship, 376 or 417 tons, from Boston; Jas O. Locke, master; Wm A. Gale, sup.; … arr. Mont. Feb. 1829; paid $31,000 at S. Diego; wintered on the coast until 1830.' Bancroft vol5 l.31343: 'the ship Brooklyn of 450 tons, Richardson…' (1846).",
+  "confidence": "high"
+ },
+ {
+  "item": "E",
+  "visit_ids": [
+   "v1772"
+  ],
+  "action": "merge_ships",
+  "details": {
+   "from": "caledonia",
+   "to": "chalcedony",
+   "name_as_written": "Calcedonia",
+   "flag": "usa",
+   "flag_basis": "attested/inferred",
+   "excerpt": "Fr. Narciso Durán (San José) to Figueroa, 2 Mar 1833: by tomorrow's launch he will send for the brig 'Calcedonia' of D. José Steele $200 in seeds (listed)",
+   "note": "the leaf reads 'Calcedonia', not 'Caledonia', and '$200 en semillas', not '200 fanegas' (catalogue ca20-d45 needs both fixes)"
+  },
+  "evidence": "C-A 20 n64, read: '1833 = Mzo 2 = S. José. Fr Narciso Durán á Figueroa. Por la lancha de mañana mandará pª el Bergantín \"Calcedonia\" de D. José Steele $200 en semillas. Enumera estas. p. 50.' Bancroft HoC III list 1831-5 (vol3 l.20662): 'Chalcedony, Amer. brig; Jos Steel, master; on the coast in 1832-3.'",
+  "confidence": "high"
+ },
+ {
+  "item": "E",
+  "visit_ids": [
+   "v1506",
+   "v1512"
+  ],
+  "action": "merge_ships",
+  "details": {
+   "from": "cometa",
+   "to": "comete",
+   "v1506": {
+    "flag": "france",
+    "flag_basis": "stated",
+    "date_from": "1827-10-18",
+    "date_to": "1827-10-18",
+    "date_note": "the register is headed 'Octubre 3' but the entry is 'Día 18. Fondeó…'; the Comète was at Monterey 12 Oct (v1512), so 18 Oct at Santa Bárbara fits; the current usa flag is wrong"
+   }
+  },
+  "evidence": "C-A 27 n198, read: '1827 = Octubre 3 = Santa Barbara. José Joaquín Maitorena = Relación de los buques qe han entrado y salido en la rada del puerto arriba expresado en el mes de la fecha. Día 18. Fondeó la fragata Francesa la \"Cometa\" de 500 toneladas, su capi[tán]…'. Bancroft HoC III list (vol3 l.8303): 'Comète, French ship, 500 tons, 43 men; Antoine Placiat, master; came in 1827 as a rival to the Héros; tonnage at Mazatlan; duties, $1,048 at Sta B.'",
+  "confidence": "high"
+ },
+ {
+  "item": "E",
+  "visit_ids": [
+   "v1414"
+  ],
+  "action": "merge_ships",
+  "details": {
+   "from": "tomasa",
+   "to": "thomas nowlan",
+   "name_as_written": "Tomasa Novvbona",
+   "date_from": "1825-09-01",
+   "date_to": "1825-09-06",
+   "date_confidence": "exact",
+   "anchorage": "San Francisco",
+   "flag": "britain",
+   "flag_basis": "stated",
+   "note": "catalogue ca27-d99 misdates the letter 1825-12-06; the leaf reads 'Setiembre 6'. The SF commandant's letter of the 1st enclosed her sworn manifest. Likely the same SF call as v1398 (Tomasa Nowlan, 1825-09-27). Do not touch 'tomasa ann' (Russian, 1824; unconfirmed)"
+  },
+  "evidence": "C-A 27 n93, read: '1825 Setiembre 6 Monterey. José Mª Herrera á Luis Antº Argüello. Sobre prohibición de desembarque de efectos en otro Puerto. El Comandte de S. Franco con fha 1º del corrte dice que acompaña el manifto jurado del Cargamto de la fragta Inglesa Tomasa Novvbona, y visto que dho puerto no es habilitado para descarga de buques estrangs…'",
+  "confidence": "high"
+ },
+ {
+  "item": "E",
+  "visit_ids": [
+   "v1378"
+  ],
+  "action": "split_ship",
+  "details": {
+   "from": "apollon",
+   "to": "NEW id e.g. 'apolo-whaler-1825'",
+   "flag": "",
+   "flag_basis": "",
+   "purpose": "whaler",
+   "why": "the leaf says 'fragata ballenera' (a whaler), with no nationality; apollon is the Imperial Russian Navy frigate (1822–24, homeward to St Petersburg from late 1823). The current russia flag was inherited"
+  },
+  "evidence": "C-A 56 n254, read: '1825 – Abril 12 – Sta Cruz. Ygnº Peralta á Luis A. Argüello. Participa haber fondeado en aquella rada el día 10 del corriente, la fragata ballenera \"Apolo\" – p. 554-5.'",
+  "confidence": "high"
+ },
+ {
+  "item": "E",
+  "visit_ids": [
+   "v2172"
+  ],
+  "action": "split_ship",
+  "details": {
+   "from": "constante",
+   "to": "NEW id e.g. 'constante-1842'",
+   "flag": "chile",
+   "flag_basis": "stated",
+   "date_from": "1842",
+   "date_to": "1842",
+   "why": "1825 Constante = the Spanish brig that surrendered at Monterey with the Asia; 1842 = the Chilean brig Constante, master Francisco Unamuno. No source links the hulls; 17 years apart, different flags (Class 2)"
+  },
+  "evidence": "C-A 39 n238, read: '(Sin fecha) Admor de Aduana á Franco Unamano, Capn del Bergantín Chileno Constante' (undated entry in the 1842 Monterey customs letterbook, after entries of 7 Jul and 2 Sept 1842).",
+  "confidence": "high"
+ },
+ {
+  "item": "E",
+  "visit_ids": [
+   "v1456",
+   "v2191"
+  ],
+  "action": "split_ship",
+  "details": {
+   "from": "mercury",
+   "to": "NEW id e.g. 'mercury-whaler-1826'",
+   "flag": "usa",
+   "flag_basis": "attested/inferred",
+   "purpose": "whaler",
+   "why": "Eayrs's Mercury (1806–13) was captured by the Flora above Santa Bárbara on 2 June 1813 (Bancroft II, vol2 l.13838); the 1826 Mercury is an American whaler of 340–348 tons under Wm Austin (Bancroft III list), listed among 'whalers' at Santa Bárbara in Oct 1826 (ca41-d18)"
+  },
+  "evidence": "Catalogue ca41-d18 (Santa Bárbara, movement of ships Oct 1826): 'whalers Illeri(?)/Washington/Mercury (348 t)' — leaf not re-read by me. Bancroft HoC III list (vol3 l.8444): 'Mercury, Amer. whaler, 340 tons; Wm Austin, master; at Sta B. Nov. 1826.'",
+  "confidence": "high"
+ },
+ {
+  "item": "E",
+  "visit_ids": [
+   "v2132",
+   "v0707",
+   "v0708",
+   "v0716"
+  ],
+  "action": "keep",
+  "details": {
+   "decision": "same hull — leave joined",
+   "v2132": {
+    "date_from": "1801-07-29",
+    "date_to": "1801-07-29",
+    "date_confidence": "inferred",
+    "date_note": "leaf gives 'Julio 29' without a year; the run (pp.100–113) sits between an 1800 entry and '1801 Setiembre 11' (p.114), so I infer 1801"
+   },
+   "flag_fix": "v0707, v0708, v0716 (Ogden 1801) flag spain -> usa, flag_basis attested/inferred: Bancroft II (vol2 l.656) 'the American ship Enterprise, carrying ten guns and a crew of twenty-one men, touched at San Diego for supplies. She was from New York… Ezekiel Hubbell'; ship-level enterprise flag_guess -> usa",
+   "possible_duplicate": "v2132 and v0707 (San Diego 1801) are likely the same call"
+  },
+  "evidence": "C-A 25 n462, read: 'Julio 29 – p.111. Que llegó la fragata americana \"Enterprise\".' (same leaf: 'Julio 19… balandra \"Horcasitas\"', 'Julio 20 – Llegó el buque \"Nuesª Sªa del Carmen\"', 'Setiembre 10 – Manda despacho de alférez de Francisco María Ruiz').",
+  "confidence": "medium"
+ },
+ {
+  "item": "F",
+  "visit_ids": [
+   "v1876"
+  ],
+  "action": "keep",
+  "details": {
+   "decision": "one hull: the bark Don Quixote was renamed Plymouth for her 1838–39 voyage; leave v1876 in 'don quixote'",
+   "name_as_written": "Plymouth (antes Dn Quijote)",
+   "ships_csv": "add 'Plymouth (1)' to don quixote name_variants; flag_guess stays blank (Amer. bark in the 1830s, Hawaiian bark by 1846)",
+   "date_note": "loose leaf, no date; Bancroft puts the Plymouth's California visit in 1838 (back at Honolulu Nov 1838, to Boston Jan 1839), so 1838 is likelier than 1839 — inferred, keep date_confidence low",
+   "owner_vs_master": "the leaf names the owner (Henry Paty); Bancroft names John Paty as master 1838–48, so the 1843–45 Don Quijote under John Paty is the same bark, not a second hull"
+  },
+  "evidence": "C-A 49 n200, read: '…— La barca que se vió cruzar el puerto pertenece á Henrique Patyr y tiene nombre \"Plymouth\"; que antes se llamaba \"Dn Quijote\". p. (Sin foliación)'. Bancroft HoC IV list 1836-40 (vol4 l.6205–6219): 'Don Quixote, Amer. bark, 223 or 250 tons; John Meek, master; from Oahu 1836… In 1838 she came back under the name of Plymouth; John Paty, master… In Apr. 1840 she was again in Cal.' and l.6382 'Plymouth, see Don Quixote'. Pioneer Register (vol4 l.43353): Henry Paty 'In \\'38-40 he came again on the Don Quixote, owned by his firm'; John Paty 'In \\'38-48 he made one or more trips each year… as master of the Don Quixote'.",
+  "confidence": "medium"
+ },
+ {
+  "item": "side",
+  "visit_ids": [],
+  "action": "leave_open",
+  "details": {
+   "catalogue_errors_to_report_to_C-A": [
+    "ca13-d134 date 1816-05-18 -> 1816-03-18 (leaf 'Marzo 18')",
+    "ca62-d297 date 1826-02 -> 1816-02-19 (leaf '1816 – Febº 19')",
+    "ca42-d83..d86 year 1839 -> 1829 (leaf '1829 = Monterey')",
+    "ca27-d99 date 1825-12-06 -> 1825-09-06; ship 'Tomasa(?)' -> 'Tomasa Novvbona' (= Thomas Nowlan)",
+    "ca20-d45 'Caledonia … 200 fanegas' -> 'Calcedonia … $200 en semillas'",
+    "ca55-d338 scan n291 -> n290",
+    "ca6-d255 scan n323 -> n323–n324",
+    "ca5-d204 scan n200 -> n200–n212 (account ends 'Rl Presidio de Loreto Dicre 31 de 1789. pp. 357-61')",
+    "ca12-d485 '11-presidio Habilitación' -> 'los 4 Presidios' (leaf '4 Presˢ'); ca12-d484 day 27 -> 29 (my reading)",
+    "ca6-d224: Savage's '(debe ser Dicre)' is a wrong editorial correction; the letter is 2 Nov 1793",
+    "ca47-d705 orig page p.317 -> p.319 (my reading)"
+   ],
+   "registry_rows_outside_the_list": [
+    "v0283 (discovery, 1793-12-02) carries the same wrong date as v0282 -> 1793-11-02, duplicate of the 1–5 Nov call",
+    "v1557 (lydia, 1828) is a retrospective mention, not a visit",
+    "elizabeth id joins the 1846 whaler (Hall) and the 1847–48 brig (King); v2094 note '60t Charles Wolters' belongs to El Placer",
+    "karimoko flag_guess britain -> hawaii; amies -> rename andes",
+    "missing visits found while reading: Favorita at Loreto 1788 (maize invoiced 9 Aug 1788) and Favorita + goleta Sonora 1781 (C-A 5 n210); Javeque Dichoso anchored at Loreto 1 Jan 1790 from Álamos (C-A 5 n235); Karimoko at Santa Catalina I. 1828 (C-A 47 n345) — Baja items are incidental to the completeness claim",
+    "the 'verified 2026-12-21 against the catalogue' notes certify catalogue/citation agreement only; on unnamed or bounded rows they should not be read as leaf-verification of a vessel"
+   ]
+  },
+  "evidence": "as cited in each item above",
+  "confidence": "medium"
+ }
+]
