@@ -330,8 +330,9 @@ def main():
         f'<td>{esc(span)}</td><td>{n}</td></tr>'
         for nm, s, sl, n, span, flag in rows)
     agg = sum(len(by_ship.get(a, [])) for a in AGGREGATE_IDS)
+    # 2026-12-23: count only the named vessels' visits here; the unnamed ones follow in the next line
     idesc = (f'Every named vessel recorded in the Californias between 1769 and 1846: {len(rows)} '
-             f'vessels across {len(visits)} recorded visits, each cited to its source.')
+             f'vessels across {len(visits) - agg} recorded visits, each cited to its source.')
     ibody = ('<h1>Vessels of the registry</h1>'
              f'<p class="summ">{esc(idesc)}</p>'
              f'<p class="kicker">A further {agg} visits are recorded for vessels never named in the '

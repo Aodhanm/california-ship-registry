@@ -10,6 +10,15 @@ FLAGS = {'', 'spain', 'usa', 'russia', 'britain', 'mexico', 'france', 'hawaii', 
 VTYPES = {'port-call', 'port-call?', 'offshore-presence', 'resident', 'sighting',
           'reported?', 'mention', 'unlocated'}
 STATUS = {'draft', 'reviewed', 'verified'}
+# Ship ids retired by merging two records of one vessel (2026-12-22/23). A visit carrying
+# one of these would split the vessel again (e.g. after a re-harvest); point it at the new id.
+MERGED_SHIP_IDS = {
+    "o’cain": "o'cain", 'tomas nowlan': 'thomas nowlan', 'nowlan': 'thomas nowlan',
+    'el senoriano': 'senoriano', 'ilmen': 'ilmena', 'clementina': 'clementine',
+    'don quijote': 'don quixote', 'karimoku': 'karimoko', 'kutusov': 'kutuzov',
+    'cruiser': 'kreiser',
+}
+
 # Sunk phantoms, non-ships adjudicated out (2026-07-27, see FALSE-POSITIVE-REGISTER.md).
 # A HARD guard so a re-harvest or stray row can never re-mint them. Read the Bancroft
 # text: each of these is a place / month / demonym / person / policy, not a hull.
@@ -74,6 +83,8 @@ seen_ids = set()
 spans = {}
 for r in rows:
     vid = r['visit_id']
+    if r['ship_id'] in MERGED_SHIP_IDS:
+        hard.append(f"{vid}: ship_id {r['ship_id']!r} was merged into {MERGED_SHIP_IDS[r['ship_id']]!r}")
     if r['ship_id'] in DROPPED_SHIP_IDS:
         hard.append(f"{vid}: sunk-phantom ship_id {r['ship_id']!r}, a non-ship; must not be re-minted")
     if vid in seen_ids: hard.append(f"duplicate visit_id {vid}")
@@ -291,6 +302,31 @@ for _e in check_abbreviation_twins(_ships):
 _drift_hard, _drift_warn = check_citation_drift(rows)
 hard.extend(_drift_hard)
 warn.extend(_drift_warn)
+
+# ships.csv must agree with visits.csv (2026-12-23: four visits were dropped and three
+# ships kept counts and name lists that no longer matched the data)
+import collections as _co, re as _re
+_by = _co.defaultdict(list)
+for _r in rows:
+    _by[_r['ship_id']].append(_r)
+_ids = {s['ship_id'] for s in _ships}
+for _sid in sorted(set(_by) - _ids):
+    hard.append(f"ship_id {_sid!r} has visits but no row in ships.csv")
+for _s in _ships:
+    _vs = _by.get(_s['ship_id'], [])
+    if not _vs:
+        hard.append(f"ships.csv row {_s['ship_id']!r} has no visits")
+        continue
+    if str(len(_vs)) != (_s.get('n_visits') or '').strip():
+        hard.append(f"{_s['ship_id']}: n_visits {_s.get('n_visits')} but {len(_vs)} visits")
+    _ys = sorted(int(m.group(1)) for m in (_re.match(r'(\d{4})', d or '') for v in _vs
+                                           for d in (v['date_from'], v.get('date_to'))) if m)
+    if _ys and (str(_ys[0]) != (_s.get('first_seen') or '').strip() or str(_ys[-1]) != (_s.get('last_seen') or '').strip()):
+        hard.append(f"{_s['ship_id']}: first/last {_s.get('first_seen')}-{_s.get('last_seen')} but visits run {_ys[0]}-{_ys[-1]}")
+    if _s['ship_id'] != '(unnamed vessel)':
+        _tot = sum(int(x) for x in _re.findall(r'\((\d+)\)', _s.get('name_variants') or ''))
+        if _tot != len(_vs):
+            warn.append(f"{_s['ship_id']}: name_variants count {_tot} but {len(_vs)} visits")
 
 print(f"guards: {len(rows)} rows | HARD {len(hard)} | warn {len(warn)}")
 for h in hard[:15]: print("  HARD:", h)

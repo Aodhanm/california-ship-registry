@@ -74,7 +74,7 @@ clarita,Clarita (5),mexico,1840,1845,5,reviewed
 claudine,Claudine (1),britain,1822,1822,1,reviewed
 clementine,Clementine (2); Clementina (2),,1836,1839,4,reviewed
 clio,Clio (1),usa,1828,1828,1,reviewed
-columbia,Columbia (8); Columhiw (1),,1814,1817,8,reviewed
+columbia,Columbia (8),,1814,1817,8,reviewed
 columbia-mex-1841,Columhiw [garble] (1),mexico,1841,1841,1,reviewed
 cometa,Cometa (1),usa,1827,1827,1,reviewed
 comete,Comète (1),france,1827,1827,1,reviewed
@@ -91,7 +91,6 @@ cossack,Cosak (6); Cossack (3); Cosak; Cossack (1),usa,1815,1823,10,reviewed
 courier,Courier (4),,1825,1827,4,reviewed
 covington,Covington (1),usa,1846,1848,1,reviewed
 cowlitz,Cowlitz (1),britain,1841,1841,1,reviewed
-cruiser,Diga (1),russia,1823,1823,1,reviewed
 crusader,Crusader (1); Mcujruder (1),,1831,1832,2,reviewed
 curacoa,Curacoa (1),britain,1841,1841,1,reviewed
 cyrus,Cyrus (1),usa,1830,1830,1,reviewed
@@ -121,7 +120,7 @@ emilia,Emilia (1),usa,1828,1828,1,reviewed
 emily marshall,Emily Marshall (2),britain,1830,1830,2,reviewed
 enrique,Enrique (1),,1800,1800,1,reviewed
 enriqueta,Enriqueta (3),,1830,1831,3,reviewed
-enterprise,Enterprise (5),,1801,1824,5,reviewed
+enterprise,Enterprise (4),,1801,1801,4,reviewed
 envoy,Envoy (1),,1831,1831,1,reviewed
 esmeralda,Esmeralda (2),,1841,1844,2,reviewed
 estrella de occidente,Estrella de Occidente (2),britain,1843,1845,2,reviewed
@@ -213,7 +212,7 @@ lelia byrd,LELIA BIRD; Lelia Bird (1); Lelia Bird (1); Lelia Byrd (1); Lelia Byr
 leon,Leon (1),,1835,1835,1,reviewed
 leonidas,Leonidas (3); Lconidatt (1),,1836,1841,4,reviewed
 leonor,Leonor (6); Lfonor (1),,1828,1836,7,reviewed
-lidia,Lidia (3); LIDIA (1),usa,1816,1826,4,reviewed
+lidia,Lidia (2); LIDIA (1),usa,1816,1826,3,reviewed
 loo choo,Loo Choo (3),usa,1847,1847,3,reviewed
 loretana,Loretana (8),spain,1786,1797,8,reviewed
 loriot,Loriot (5),,1833,1835,5,reviewed
@@ -265,7 +264,7 @@ nuestra senora del carmen,Ntra. Sra. del Carmen (2); Nuestra Señora del Carmen 
 nuestra senora del rosario,Ntra Sra del Rosario (1); Nuestra Señora del Rosario (1),spain,1782,1783,2,reviewed
 nueva reyna de los angeles,Nueva Reyna de los Ángeles (2),spain,1819,1819,2,reviewed
 nye,Nye (1),,1841,1843,1,reviewed
-o'cain,O'Cain (5); O'CAIN; O’Cain (6); O’ Cain (2),usa,1803,1809,14,reviewed
+o'cain,O'Cain (4); O’Cain (6); O’ Cain (2); O'CAIN; O'Cain (1); O'CAIN (1),usa,1803,1809,14,reviewed
 oaxaca,Oajaca (1),mexico,1841,1845,1,reviewed
 oguahi,Oguahí (1),usa,1824,1824,1,reviewed
 okhotsk,Okhotsk (2),,1818,1825,2,reviewed
@@ -296,7 +295,7 @@ plant,Plant (5),usa,1829,1832,5,reviewed
 plough boy,Plowhoij (1); Plough Boy (1),usa,1825,1825,2,reviewed
 pocahontas,Pocahontas (4); Pocahontaa (1),russia,1825,1832,5,reviewed
 portsmouth,Portsmouth (1),,1847,1847,1,reviewed
-predpriatie,Predpriatie (2); Javier Sartar (1),,1824,1824,3,reviewed
+predpriatie,Predpriatie (2),russia,1824,1824,2,reviewed
 primavera,Primavera (1); Prwuivera (1),,1841,1845,2,reviewed
 prince lee boo,Prince Lee Boo (3),,1793,1793,3,reviewed
 princesa,Princesa (71); La Princesa (1),spain,1779,1810,72,reviewed
@@ -322,7 +321,7 @@ sabine,Sabine (1),usa,1848,1848,1,reviewed
 sachem,Sachem (7); Jáchem; Sachem (1),usa,1822,1826,8,reviewed
 sacramento,Sacramento (2),,1841,1844,2,reviewed
 sagadahoc,Sagadahoc (1),usa,1846,1848,1,reviewed
-san antonio,San Antonio (4); San Antonio (El Príncipe) (1),spain,1769,1817,4,reviewed
+san antonio,San Antonio (3); San Antonio (El Príncipe) (1),spain,1769,1817,4,reviewed
 san carlos,San Carlos (53); S. Carlos (4); S. Carlos; San Carlos (2); La Carlos (1); El Carlos (1); San Carlos (Toisón de Oro) (1),spain,1769,1822,62,reviewed
 san francisco de paula,San Francisco de Paula (1),,1786,1786,1,reviewed
 san francisco javier,San Francisco Javier (2),spain,1820,1821,2,reviewed
@@ -331,7 +330,7 @@ san joaquin,San Joaquín (2),,1803,1805,2,reviewed
 san jose,San José (5),spain,1779,1795,5,reviewed
 san jose de filipinas,San José de Filipinas (1),spain,1793,1793,1,reviewed
 santa elena,Santa Elena (1),russia,1825,1825,1,reviewed
-santa gertrudis,Santa Gertrudis (5); Sta Gertrudis (2),spain,1785,1793,6,reviewed
+santa gertrudis,Santa Gertrudis (5); Sta Gertrudis (1),spain,1785,1793,6,reviewed
 santa maria,Santa María (1),,1835,1835,1,reviewed
 santa rosa,Santa Rosa (2),russia,1823,1831,2,reviewed
 santa-rosa-1818,Santa Rosa (1),argentina,1818,1818,1,reviewed
@@ -349,7 +348,7 @@ st. louis,St. Louis (3),,1840,1841,3,reviewed
 sta barbara,Sta Bárbara (1),,1829,1829,1,reviewed
 stonington,Stonington (1),usa,1846,1847,1,reviewed
 sultan,Sultan (1),russia,1816,1816,1,reviewed
-sutil,Sutil (10),spain,1792,1825,9,reviewed
+sutil,Sutil (9),spain,1792,1825,9,reviewed
 suvorov,Suvorov (4); Sowaroff (1),russia,1811,1816,5,reviewed
 tamaahmaah,Tamaahmaah (3); Tic-me-mash (1),,1825,1829,4,reviewed
 tamana,Tamana (3),,1806,1807,3,reviewed

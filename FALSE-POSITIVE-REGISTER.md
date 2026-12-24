@@ -277,3 +277,11 @@ Retired page addresses now redirect to the merged page (no-index): the nine twin
 - Not yet confirmed by a source, so not merged: `antonio`/`san antonio`, `tomasa`/`tomasa ann`, `joven tartaro`/`tartaro`, `san francisco javier`/`san javier`, `nueva reyna de los angeles`/`reyna`.
 
 Six visit pairs are now flagged as possible duplicates. Each is one port call recorded twice, by Ogden and by C-A (e.g. the O'Cain at Trinidad, 1806). They are left as WARN, as with the other ~150.
+
+## Sweep 2026-12-23 (after an independent check of the 12-21/22 commits)
+- **Four duplicate visits dropped** to `data/dropped-visits.csv` (same C-A record, date and event): v1299 (filed as "Diga", ship id `cruiser`) = v1300 Kreyser; v1345 (`enterprise`) = v1346 Predpriatie; v1348 ("Javier Sartar") = v1349 Predpriatie; v2186 = v2185 Lidia. v1345's Bancroft citation was carried over to v1346. Ship id `cruiser` retired into `kreiser` (redirect `ships/diga.html`).
+- **Merged ship ids are now guarded:** `scripts/check.py` `MERGED_SHIP_IDS` (the nine of 2026-12-22 plus `cruiser`) is a HARD failure, so a re-harvest cannot split them again.
+- **Five links re-pinned** to the leaf that opens the cited document: v2108, v2117, v2118, v2122 (the C-A catalogue re-pinned their records after the links were built; v2118's record is itself one leaf early in the catalogue, reported there) and v0610 (n199, «El Galan»).
+- **Flags:** v1300 basis `stated` (the record says "Fragata de guerra Rusa"); v1349 Predpriatie `britain` → `russia`, so both Predpriatie visits are now Russian and the ship-level flag (blanked earlier for 'britainx2, russiax1') is `russia`.
+- **Name lists** regenerated from the visits for eight ships whose counts had drifted (columbia, enterprise, lidia, o'cain, predpriatie, san antonio, santa gertrudis, sutil).
+- **Still open** (vault `independent-review-2026-12-23.md`): the v1407 drop, v1500/v0277/v0609 re-pointings, "verified" rows that name no hull, unnamed visits whose record names the ship, unmerged twins, joined hulls, the "Index" page, Don Quixote/Plymouth.
