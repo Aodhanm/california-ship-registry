@@ -79,7 +79,7 @@ Followed the phantom pass by merging garbled print-list/Ogden names into their r
 - **Renamed id (real ship, no canonical in set):** `liclipse`→**eclipse** (Capt. O'Cain's Boston ship, 1806), `oajaca`→**oaxaca**.
 - **Dropped as unrecoverable (8):** `oivvi`, `panjir`, `xylon`, `suxden`, `suaanita`, `toidon`, `nadednik`, `apoho`, 1-visit Bancroft-list entries whose OCR left no confident reading; asserting a name would be worse than the refusal.
 - All encoded in harvest `ALIAS` (merges/renames) and the `check.py` HARD guard (merged + dropped ids can't re-mint).
-- **Still open (flagged, untouched):** `caauifrornia`/`califorma`, garbles of "California": confirm whether Ogden's itinerary actually lists a real *California* vessel before restoring (else these are place-phantoms like the sunk `california`). `timorelan`, `baihtl` (=*Baikal*?), `william inttle` (=*William Little*?), `dhualle`, need one source-read each.
+- **Still open (flagged, untouched):** `caauifrornia`/`califorma`, garbles of "California": confirm whether Ogden's itinerary actually lists a real *California* vessel before restoring (else these are place-phantoms like the sunk `california`). `timorelan`, `baihtl` (=*Baikal*?), `william inttle` (=*William Little*?), `dhualle`, need one source-read each. ✅ 2026-12-28: read on the page images of Bancroft's lists (BANCROFT-LISTS-2026-12-28.json): `baihtl` is *Baikal* (merged into `baikal`); *Timorelan* (Haw. brig, 160 tons, Sta B. Sept. 1826) is printed so; *Dhaulle (or Dolly?)* is printed so.
 
 ## Corroboration audit, 2026-07-27 (roster vs. the full Bancroft text)
 New capability: all 7 vols of Bancroft's *History of California* are now local plain text (`~/vault/raw/papers/bancroft-history-california/`). Ran a whole-roster reality check: for each of the 398 ships, is its name attested in **any** reliable source, a C-A manuscript citation, a Bancroft marine-list citation, Bancroft's narrative text, or Ogden's itineraries?
@@ -168,7 +168,7 @@ The same hull mints twice because the normaliser folds accents and case but **no
 - `consecuencia` **dropped** — a word lifted from document prose ("en consecuencia de…") in the Bouchard-crew depositions, minted as a hull. Added to `DROPPED_SHIP_IDS`. (Class 1/4)
 - `v0115` **dropped** — the 1785–89 Loreto/Californias Cargo-y-Data fiscal account, minted as a *Sutil* visit. The *Sutil* was not built until c. 1791, so the date alone falsifies it. (Class 1)
 - Two **Class-8 abbreviation twins merged** (Rosario, Carmen) and the guard added.
-- `v2200` **era-split** out of `columbia` → `columbia-mex-1841`: the Bancroft-list garble "Columhiw," a Mexican 55-ton vessel of 1841 with master Manuel Turincio, had been clustered with the North West Company schooner *Columbia* of 1814–17. (Class 2 + Class 5)
+- `v2200` **era-split** out of `columbia` → `columbia-mex-1841`: the Bancroft-list garble "Columhiw," a Mexican 55-ton vessel of 1841 with master Manuel Turincio, had been clustered with the North West Company schooner *Columbia* of 1814–17. (Class 2 + Class 5) ✅ 2026-12-28: read on the page images of Bancroft's lists (BANCROFT-LISTS-2026-12-28.json): Bancroft prints this entry *Columbine*; the id is now `columbine`.
 - `columbia` **flag corrected** `usa` → `britain`: the cluster's own excerpts call her "the NWC schooner" and "the English schooner" (Capt. Robson/Jennings, Peter Corney first officer). The split removed the ambiguity that had previously justified leaving it unfilled.
 
 **Counts after:** 2,070 visits · 399 ship rows (398 named + unnamed) · 2,897 citations. Guards HARD 0.
@@ -176,7 +176,7 @@ The same hull mints twice because the normaliser folds accents and case but **no
 **OPEN, needs Aodhan's decision — the flag-semantics question.**
 15 ships carry a ship-level `flag_guess` that most of their own visits contradict: `eagle` (usa / 8 russia), `volunteer` (usa / 8 russia), `louisa`, `convoy`, `lydia`, `courier`, `loriot`, `predpriatie`, `enterprise`, and others. **Most are Boston hulls on Russian-American Company contract hunts** — so the visit flag may legitimately encode *operating affiliation* while `flag_guess` encodes *nationality*. CODEBOOK.md defines `flag_basis` (how the flag is known) but **never states which of the two `flag` means**. Until it does, a user filtering by flag gets results that look wrong. **Decide the convention, state it in the codebook, then reconcile.**
 
-**Suspects still unadjudicated:** `baihtl` (probable garble of *Baikal*, an RAC vessel) · `copia` · `wa'oe` · `timorelan` (probable print-list garbles) · `san jose de filipinas` (the record is an arsenal-warehouse allocation, not a voyage) · `alabama`/`rambler` (share one identical excerpt) · `emilia` · `portsmouth` (likely a real hull with a mis-attached excerpt). Also open: whether *lanchas built at San Blas for missions* belong in a register of visits **to** California.
+**Suspects still unadjudicated:** `baihtl` (probable garble of *Baikal*, an RAC vessel) · `copia` · `wa'oe` · `timorelan` (probable print-list garbles; ✅ 2026-12-28: read on the page images of Bancroft's lists (BANCROFT-LISTS-2026-12-28.json): `baihtl` = *Baikal*, `wa'oe` = *Wave*, *Copia* and *Timorelan* are printed so) · `san jose de filipinas` (the record is an arsenal-warehouse allocation, not a voyage) · `alabama`/`rambler` (share one identical excerpt) · `emilia` · `portsmouth` (likely a real hull with a mis-attached excerpt). Also open: whether *lanchas built at San Blas for missions* belong in a register of visits **to** California.
 
 ## Citation-integrity pass, 2026-10-08 (two attempts; read the second)
 
@@ -272,7 +272,7 @@ Retired page addresses now redirect to the merged page (no-index): the nine twin
 ⚠ **For `merge.py` (vault):** add these to `ALIAS` so a future harvest does not split them again.
 
 **Left separate on purpose:**
-- Era-split homonyms: `washington-140t`, `eagle-frigate`, `morelos-corvette`, `columbia-mex-1841`, `fama-1785`, `santa-rosa-1818`.
+- Era-split homonyms: `washington-140t`, `eagle-frigate`, `morelos-corvette`, `columbia-mex-1841` (now `columbine`, 2026-12-28), `fama-1785`, `santa-rosa-1818`.
 - Different ships: `constante` vs `constantine`, and `princesa` vs `princesa real`.
 - Not yet confirmed by a source, so not merged: `antonio`/`san antonio`, `tomasa`/`tomasa ann`, `joven tartaro`/`tartaro`, `san francisco javier`/`san javier`, `nueva reyna de los angeles`/`reyna`.
 
@@ -295,4 +295,4 @@ A read-only research pass read about 60 leaves (its 44 proposals, each with the 
 - **Added (5):** the Triton off San Luis Rey and the Morelos at San Diego (Oct 1825, C-A 46 n350–351); the Gideon and Plough Boy with the Almira at San Francisco (Oct 1823); the Russian Apolo at San Francisco (Nov 1823).
 - **Ship records:** merged fenix's 1795 visit into phoenix, lidia → lydia, caledonia → chalcedony ("Calcedonia"), cometa → comete, tomasa → thomas nowlan, amies → andes (Bancroft's OCR of "Andes"); split the 1829–30 Brookline (Gale) from the 1846 Brooklyn, the 1825 whaler Apolo from the Russian frigate, the 1842 Chilean Constante, and the 1826 whaler Mercury from Eayrs's Mercury of 1813. Retired ids are in check.py `MERGED_SHIP_IDS`; old pages redirect.
 - **Flags:** karimoko → hawaii; Comète (Oct 1827) france; Enterprise 1801 rows usa.
-- **Open:** the unnamed brig of C-A 46 d497 (Oct 1825); the identity of "Ohagi"; v2132's year (inferred 1801); the place behind "aquel Pto" (v1191); id `elizabeth` still joins the 1846 whaler (v2061) and the 1847–48 brig.
+- **Open:** the unnamed brig of C-A 46 d497 (Oct 1825); the identity of "Ohagi"; v2132's year (inferred 1801); the place behind "aquel Pto" (v1191); id `elizabeth` still joins the 1846 whaler (v2061) and the 1847–48 brig. ✅ 2026-12-28: the d497 brig (C-A 46 n350, read on the leaf) is noted on the Morelos visit v2274 as possibly the Morelos; the 1846 whaler is now `elizabeth-whaler-1846` (Bancroft V p. 577 prints two Elizabeths); 'Ohagi' stays unnamed (the row's 4 Jan. 1823 is the record's date, per the codebook).

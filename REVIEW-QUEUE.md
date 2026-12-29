@@ -175,7 +175,7 @@ holds 198 vessels parsed from Bancroft's lists; **77 were never merged into
 12 Mexican. Merging them would raise the registry's distinct American hulls from 164 to
 about 195, a 19% increase, concentrated in the 1840s. `data/mexlist-suspects.csv` holds
 63 OCR-garbled names blocking the merge (*Franl'Un* = Franklin, *Catnlina* = Catalina,
-*Washinfjton* = Washington, *Columhiw* = Columbia…); de-garbling them is the gate.
+*Washinfjton* = Washington, *Columhiw* = Columbia…); de-garbling them is the gate. ✅ 2026-12-28: the registry's Bancroft-list rows were read on the page images and corrected (BANCROFT-LISTS-2026-12-28.json); *Columhiw* is printed *Columbine*, not Columbia.
 
 **Order of work.**
 1. De-garble the 63 suspect names against Bancroft's printed lists (page check).

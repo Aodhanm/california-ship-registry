@@ -219,6 +219,10 @@ def main():
     # (U+0027 vs U+2019) and collide; disambiguate deterministically rather than
     # silently overwriting one page with the other.
     slugs, seen = {}, collections.Counter()
+    # 'index' is the vessel register (ships/index.html). Bancroft's bark Index slugified
+    # to the same name, so its page was written and then overwritten by the register
+    # (found 2026-12-28); reserve the name so such a vessel gets 'index-2'.
+    seen['index'] = 1
     for s in sorted(real, key=lambda r: r['ship_id']):
         base = slugify(primary_name(s['name_variants']) or s['ship_id'])
         seen[base] += 1

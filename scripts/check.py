@@ -13,6 +13,14 @@ STATUS = {'draft', 'reviewed', 'verified'}
 # Ship ids retired by merging two records of one vessel (2026-12-22/23). A visit carrying
 # one of these would split the vessel again (e.g. after a re-harvest); point it at the new id.
 MERGED_SHIP_IDS = {
+    # 2026-12-28: ids minted from OCR-garbled names in Bancroft's vessel lists
+    'nue': 'nile',
+    'baihtl': 'baikal',
+    'boxana': 'roxana',
+    'affiance': 'alliance',
+    'columbia-mex-1841': 'columbine',
+    'mona': 'morea',
+    "wa'oe": 'wave',
     "o’cain": "o'cain", 'tomas nowlan': 'thomas nowlan', 'nowlan': 'thomas nowlan',
     'el senoriano': 'senoriano', 'ilmen': 'ilmena', 'clementina': 'clementine',
     'don quijote': 'don quixote', 'karimoku': 'karimoko', 'kutusov': 'kutuzov',
