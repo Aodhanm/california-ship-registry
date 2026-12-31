@@ -43,7 +43,9 @@ DROPPED_SHIP_IDS = {
     'actwo', 'actwwo', 'chirtkov', 'iimen', 'taaso', 'loussa', 'maraquita',
     'fetvorite', 'guadidupc', 'elizabeih', 'vafidalia', 'plowhoij', 'liclipse', 'oajaca',
     # 2026-07-27 unrecoverable print-list garbles (no confident reading, asserted nothing)
-    'oivvi', 'panjir', 'xylon', 'suxden', 'suaanita', 'toidon', 'nadednik', 'apoho',
+    'oivvi', 'panjir', 'suxden', 'suaanita', 'toidon', 'nadednik', 'apoho',
+    # ('xylon' removed 2026-12-30: Bancroft V p. 581 prints Xylon; the vessel is restored. The other seven
+    #  are now restored or attached under their printed names, so these garbled ids stay retired.)
     # 2026-07-27 queue-resolution drops (mis-parses / place-names)
     'net-siut','tester','vinas','san francisco','santa barbara','bruja','reisos','ynez','cadiac','la elisa','tic-me-mash','javier sartar','diga',
     # 2026-08-04 phantom purge: the 1767 Cadiz Juno (never in CA; distinct from the 1806 Russian Juno)

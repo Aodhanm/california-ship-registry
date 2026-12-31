@@ -1,0 +1,513 @@
+{
+ "date": "2026-12-30",
+ "what": "Visit flags taken from another ship named in the same C-A record (error class S11), checked against each record's catalogue summary",
+ "rule": "A 'stated' flag must be stated for this ship by the record. Where the record names this ship's nationality the flag is set to it; where the record is silent the flag is blanked (empty = undetermined). Flags inferred from Ogden's itineraries for vessels on Russian-American Company contracts are NOT changed: whether 'flag' means hull nationality or operating affiliation is undecided. A visit is judged on all its cited records and citation notes, not only the first.",
+ "changes": [
+  {
+   "visit_id": "v0978",
+   "ship_id": "pedler",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "usa",
+   "reason": "the record names this ship's nationality",
+   "record_summary": "C-A 17 d163: Capture of the American brig *Pedler* by the Spanish-chartered frigate *Eagle* in the ensenada de San Luis Obispo (26 Aug 1814). Cavenecia lured the *Pedler* by raising the U.S. flag, then hoisted the Spanish, fired 2 cannon-shots & boarded with 25 men. Papers seized: U.S. govt passport, property register, crew roll, accounts, a Russian passport from Nuevo Arcángel (Sitka) signed by Gen. Baranov, the cargo manifest & a drawing made aboard. Commander = Mr. Wilson P. Hunt (the Astorian / Pacific Fur Co.). Depositions: the *Pedler* came from Bodega, had carried Sandwich Islands goods for the Russian establishment, left some at Bodega, and sought the Russian brig *María* (alias *Lev*); pilot Gilbert Cárdenas[?] had loaded at Columbia [River] goods from 'el Gral. Ruso Granoff' for Bodega. Cargo inventory (Estudillo, 7 Sep): porcelain, glassware, sugar, coffee, beads, Russian wool"
+  },
+  {
+   "visit_id": "v0984",
+   "ship_id": "bordelais",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "france",
+   "reason": "the record names this ship's nationality",
+   "record_summary": "C-A 17 d188: SECOND *borrador* register of Solá's outgoing orders (1815–17) — the volume's richest Russian/foreign-relations stretch. Indigenous/campaign: ⭐⭐ Moraga's 1815 Palomas expedition (Solá orders Comte. Luis Argüello to mount 50 men—35 presidial + 15 inválidos/vecinos—and Gabriel Moraga to direct from Santa Cruz the campaign to the Ranchería de las Palomas); ⭐⭐⭐ Solá's Russian-trade policy query ('cuántas veces los Rusos han entrado… qué se les ha suministrado, cómo lo han pagado,' whether to continue/cut communication 'con otros Rusos, Anglo-Americanos ú otra Nación extranjera'); the Quintana assassins causa remitted to Gómez (Lino, Antonio, Vicente, Julián, Ambrosio, Andrés, Secundino, Fulgencio); the Juan Eliot de Castro chest sequestered (RAC agent, cf. C-A 12); Sgt. Soto's expedition. Russian/foreign maritime (1816–17): ⭐⭐⭐⭐ Kotzebue's *Rurik* at SF (Oct 1816) — 'franquee to"
+  },
+  {
+   "visit_id": "v0986",
+   "ship_id": "columbia",
+   "old_flag": "usa",
+   "old_basis": "stated",
+   "new_flag": "britain",
+   "reason": "the record names this ship's nationality",
+   "record_summary": "C-A 12 d482: Dictamen prohibiting commerce with English ships re the English schooner *Columbia* at Monterey & the North West Company of Canada agents' protest: the Company holds an establishment on the Columbia at 46° — founded by Anglo-Americans ~8 years ago, then seized by the English Company [Astoria → Fort George], garrisoned, corresponding with Asia; agents sought to land European goods (Solá might allow it for lack of memorias); the schooner left 10 deserters; partner [McTavish] stayed at Monterey with a carpenter to provision the post, waiting at Bodega while writing London; suspicion they aim to seize the territory under pretext of the beaver trade; orders to watch Fort George, prevent commerce/contraband, provision only per hospitality. (Asesor 4 Jul; Calleja signs 8 Jul 1815.)"
+  },
+  {
+   "visit_id": "v0995",
+   "ship_id": "reina de los angeles",
+   "old_flag": "usa",
+   "old_basis": "stated",
+   "new_flag": "",
+   "reason": "the record does not state this ship's nationality; the old flag was another ship's in the same record",
+   "record_summary": "C-A 17 d177: Long *borrador* register of Solá's outgoing letters/orders (1815–1822) — a major composite source. 1815–17 highlights: ⭐⭐⭐ the 5 neophyte murderers of Fr. Andrés Quintana (Lino, Antonino, Vicente, Saturnino & Fulgencio[?] of Sta Cruz) sentenced (10 Mar 1816) to 200 azotes + presidio (10 yrs the first two, 7 the others), at Sta Bárbara — resolution of the Quintana murder (cf. Doc 153); ⭐⭐ Solá commissions Gabriel Moraga, 25 men, to reconnoiter the sierra passes (18 Oct 1816); ⭐ a 3-masted brig built at San Juan Capistrano (Capt. Guillermo/William Reynolds); *cimarrón* pursuit & a San Gabriel uprising; SD soldiers Franco/Fermín/Fernando tried for the homicide of the Mayordomo Miguel; Vicente Nevado poisoning his wife; José Antº Tapia raping a neophyte; warship *San Carlos* + corbeta *Paz y Religión*; request for 40 mission Indians. 1819–20 highlights (the post-Bouchard reinfor"
+  },
+  {
+   "visit_id": "v1036",
+   "ship_id": "lydia",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "usa",
+   "reason": "the record names this ship's nationality",
+   "record_summary": "C-A 41 d1: Arrival & detention of the Am. schooner *Lydia*, Capt. Henry Gyzelaar, from Sitka (45-day voyage); capt. came ashore 'muy confiado'; Luis Ortega sent overland; crew seized by Sgt. Carlos Carrillo + Cadet Santiago Argüello + 7 men; Gyzelaar protests, claims right of 'hospitalidad,' 1st visit to these seas, was coasting the 3 Californias for supplies. (Copy; orig. sent to Viceroy by Solá 5 Oct 1816.)"
+  },
+  {
+   "visit_id": "v1154",
+   "ship_id": "reina de los angeles",
+   "old_flag": "usa",
+   "old_basis": "stated",
+   "new_flag": "",
+   "reason": "the record does not state this ship's nationality; the old flag was another ship's in the same record",
+   "record_summary": "C-A 13 d307: Instructions for the relief-expedition ships 'San Carlos' (war-brig) & 'Reina de los Ángeles' (armed merchant frigate) — to relieve Alta Calif. (attacked Nov 1818 by 2 rebel frigates) w/ 100 troops + artillery; ⭐ detailed sailing orders (route via the Socorro Islands, approach San Francisco to avoid falling leeward of Monterey, avoid any encounter with [rebel] ships, anchor at Monterey unless taken); ⭐ the King's order to keep 'toda armonía con el pabellón anglo-americano y el de la Gran Bretaña' — the only maritime enemy being the insurgent colonies; intercept any ship aiding the rebels; before returning, urge the missions to ship hemp (*cáñamo*) for the San Blas Arsenal. Cmdr. Gonzalo Gómez de Ulloa, Capt. José Bandini (cf. Doc 87)"
+  },
+  {
+   "visit_id": "v1230",
+   "ship_id": "europa",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "",
+   "reason": "the record does not state this ship's nationality; the old flag was another ship's in the same record",
+   "record_summary": "C-A 18 d83: Import/export duties paid by ships, 1821: Russian brig 'Cutusoff' [Kutúzov] $2323 + $1842; 'Inferior' (San Martín) $905; 'Sn Francisco' $410; 'Europa' $142; 'Hermanos' $1910; 'Reina de los Ángeles' (J.L. Bandini) $2281. Total $9,813"
+  },
+  {
+   "visit_id": "v1232",
+   "ship_id": "reina de los angeles",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "",
+   "reason": "the record does not state this ship's nationality; the old flag was another ship's in the same record",
+   "record_summary": "C-A 18 d83: Import/export duties paid by ships, 1821: Russian brig 'Cutusoff' [Kutúzov] $2323 + $1842; 'Inferior' (San Martín) $905; 'Sn Francisco' $410; 'Europa' $142; 'Hermanos' $1910; 'Reina de los Ángeles' (J.L. Bandini) $2281. Total $9,813"
+  },
+  {
+   "visit_id": "v1238",
+   "ship_id": "europa",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "",
+   "reason": "the record does not state this ship's nationality; the old flag was another ship's in the same record",
+   "record_summary": "C-A 41 d14: Register of duties owed by ships anchored at SF, Sept 1820–Jan 1822 — incl. the Russian brig *Buldacoff* (5 Sep 1820, $2,143.5), *Señoriano*, *San Fran.co Xavier*, *Europa*, frag. *Reina*, and the RAC ship *Kutusoff* (10 Sep 1821, $4,423.2), *Coronel Young* (31 Jan 1822, $4,207.3). Total $17,989."
+  },
+  {
+   "visit_id": "v1240",
+   "ship_id": "senoriano",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "",
+   "reason": "the record does not state this ship's nationality; the old flag was another ship's in the same record",
+   "record_summary": "C-A 41 d14: Register of duties owed by ships anchored at SF, Sept 1820–Jan 1822 — incl. the Russian brig *Buldacoff* (5 Sep 1820, $2,143.5), *Señoriano*, *San Fran.co Xavier*, *Europa*, frag. *Reina*, and the RAC ship *Kutusoff* (10 Sep 1821, $4,423.2), *Coronel Young* (31 Jan 1822, $4,207.3). Total $17,989."
+  },
+  {
+   "visit_id": "v1262",
+   "ship_id": "eagle",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "usa",
+   "reason": "the record names this ship's nationality",
+   "record_summary": "C-A 18 d88: Customs duties by foreign ships, 1822: Eng. 'Col. Young' $2968+$926; Russian 'Volga' $347; Eng. 'Snipe' $854; 'Lady Blackwood' $110; Amer. 'Sachem' $456; 'Panther' $395; Eng. 'John Begg' $177; 'Cleopatra' $178; 'Sir Francis Baring' $45; Amer. 'Eagle' $72; Russian 'Buldacoff' $1451. Total $9,089"
+  },
+  {
+   "visit_id": "v1263",
+   "ship_id": "john begg",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "britain",
+   "reason": "the record names this ship's nationality",
+   "record_summary": "C-A 18 d88: Customs duties by foreign ships, 1822: Eng. 'Col. Young' $2968+$926; Russian 'Volga' $347; Eng. 'Snipe' $854; 'Lady Blackwood' $110; Amer. 'Sachem' $456; 'Panther' $395; Eng. 'John Begg' $177; 'Cleopatra' $178; 'Sir Francis Baring' $45; Amer. 'Eagle' $72; Russian 'Buldacoff' $1451. Total $9,089"
+  },
+  {
+   "visit_id": "v1264",
+   "ship_id": "panther",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "",
+   "reason": "the record does not state this ship's nationality; the old flag was another ship's in the same record",
+   "record_summary": "C-A 18 d88: Customs duties by foreign ships, 1822: Eng. 'Col. Young' $2968+$926; Russian 'Volga' $347; Eng. 'Snipe' $854; 'Lady Blackwood' $110; Amer. 'Sachem' $456; 'Panther' $395; Eng. 'John Begg' $177; 'Cleopatra' $178; 'Sir Francis Baring' $45; Amer. 'Eagle' $72; Russian 'Buldacoff' $1451. Total $9,089"
+  },
+  {
+   "visit_id": "v1331",
+   "ship_id": "tomasa ann",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "britain",
+   "reason": "the record names this ship's nationality",
+   "record_summary": "C-A 56 d254: SF letterbook extract, items 5–17 (cont. of Doc 253) — ⭐⭐ the Russian-Aleut otter hunt from Fort Ross: the *cayucos* (baidarkas) hunting under the four-month contract («la contrata de los cuatro meses») on the San Pablo coast (11 arrived 5 Feb with 8 more expected; a quoted letter counts 22 on one day and 25 in all) — the writer of that letter says «no tengo en mi poder ni un pelo de nutria»; a hunt by 20 *cayucos*, reported on 17 Dec, found «ni una sola nutria» and went back to Bodega the same day; ⭐⭐ the Russian war-frigates *Apolo* & *Ladoga* + brig *Rurik* sail for St. Petersburg; duties on the Russian brig *Kníaz*[?]; ⭐ SF soldiers mutiny over wages; ⭐⭐ the battle at Mission La Purísima vs. the 1824 Chumash rebels (division cmdr Mariano Estrada); the Sonoma escolta (Antonio Soto); the neophyte prisoner Pomponio of Mission San Francisco, sentenced to death by court-marti"
+  },
+  {
+   "visit_id": "v1398",
+   "ship_id": "thomas nowlan",
+   "old_flag": "france",
+   "old_basis": "stated",
+   "new_flag": "",
+   "reason": "the record does not state this ship's nationality; the old flag was another ship's in the same record",
+   "record_summary": "C-A 56 d283: (2 docs) French whaler *Triton* from Nantes (Capt. Juan Osham[?]); 2º sends, via the frigate *Tomasa Nowlan*, two 'indios criminales' (José Antonio & Silverio[?]), noting the 1st had claimed church sanctuary[?]"
+  },
+  {
+   "visit_id": "v1400",
+   "ship_id": "joven tartaro",
+   "old_flag": "usa",
+   "old_basis": "stated",
+   "new_flag": "britain",
+   "reason": "the record names this ship's nationality",
+   "record_summary": "C-A 56 d289: (2 docs) American whaler *Plough Boy* (Capt. William Chadwick, 20 crew) anchored; English schooner *Joven Sartaro*[?] from Monterey"
+  },
+  {
+   "visit_id": "v1403",
+   "ship_id": "merope",
+   "old_flag": "usa",
+   "old_basis": "stated",
+   "new_flag": "britain",
+   "reason": "the record names this ship's nationality",
+   "record_summary": "C-A 56 d260: American merchant frigate *Sachem* from Monterey (w/ its schooner + goods for sale); English merchant frigate *Merope* from Calcutta via Penang / Singapore / China (75 days last port, 5½ mo. from origin; supercargo Fran.co Xavier Espeleta; 60 crew, Bengalis & English); posted a beach guard to prevent clandestine trade (smuggling)"
+  },
+  {
+   "visit_id": "v1465",
+   "ship_id": "courier",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "usa",
+   "reason": "the records name this ship's nationality: C-A 40 d43: 'Triggered by the Amⁿ ship Courier'; C-A 40 d68 citation note: \"frag. Amⁿ 'Courier'\" (the first-cited record, C-A 41 d25, is silent; the 2026-12-30 first pass read only that one and wrongly blanked this flag)",
+   "record_summary": "C-A 41 d25: Nov movements: *Young Tartar*; Eng. *Inca* (Callao via S. Pedro, sailed for London); Russian brig *Baikal* from Sitka via Santa Catalina I.; Am. *Astingei*(?) (Guaymas); *Courier*; *Waverley* (Sandwich, fur-sealing)."
+  },
+  {
+   "visit_id": "v1497",
+   "ship_id": "morelos",
+   "old_flag": "usa",
+   "old_basis": "stated",
+   "new_flag": "",
+   "reason": "the record does not state this ship's nationality; the old flag was another ship's in the same record",
+   "record_summary": "C-A 19 d171: Secret causa vs. subcomisario José Mª Herrera for malversación de caudales públicos. Echeandía commissioned Zamorano (25 Apr 1827, SB) to secretly investigate Herrera's 'dispersión' of public funds during his management. Witness Capt. José de la Guerra: Herrera received $22,000 cash for 7 months' troop pay, but only ~$3,600/month reached the SB company — implying diversion. (The pre-Solís backstory: Herrera under embezzlement investigation in 1827, before becoming the 1829 revolt's financial mastermind — cf. the Plan's grievance over his suspension.) Filed out of order in this 1831 tomo. Witnesses (de la Guerra, Maitorena, Carlos Antonio Carrillo, Juan Bandini, Romualdo Pacheco) establish the $22,000 was shipped from Acapulco on the berg. *Morelos* then via San Blas on the goleta *Nieves* (toward Loreto); the shortfall traced to Herrera spending part on goods (cigars, effect"
+  },
+  {
+   "visit_id": "v1498",
+   "ship_id": "nieves",
+   "old_flag": "usa",
+   "old_basis": "stated",
+   "new_flag": "",
+   "reason": "the record does not state this ship's nationality; the old flag was another ship's in the same record",
+   "record_summary": "C-A 19 d171: Secret causa vs. subcomisario José Mª Herrera for malversación de caudales públicos. Echeandía commissioned Zamorano (25 Apr 1827, SB) to secretly investigate Herrera's 'dispersión' of public funds during his management. Witness Capt. José de la Guerra: Herrera received $22,000 cash for 7 months' troop pay, but only ~$3,600/month reached the SB company — implying diversion. (The pre-Solís backstory: Herrera under embezzlement investigation in 1827, before becoming the 1829 revolt's financial mastermind — cf. the Plan's grievance over his suspension.) Filed out of order in this 1831 tomo. Witnesses (de la Guerra, Maitorena, Carlos Antonio Carrillo, Juan Bandini, Romualdo Pacheco) establish the $22,000 was shipped from Acapulco on the berg. *Morelos* then via San Blas on the goleta *Nieves* (toward Loreto); the shortfall traced to Herrera spending part on goods (cigars, effect"
+  },
+  {
+   "visit_id": "v1507",
+   "ship_id": "favourite",
+   "old_flag": "usa",
+   "old_basis": "stated",
+   "new_flag": "britain",
+   "reason": "the record names this ship's nationality",
+   "record_summary": "C-A 27 d211: Santa Bárbara foreign-ship register (Oct 1827): the French frigate Cometa (Capt. Antonio Placiat, 43 crew, from Monterey); the English whaler Favourite (Capt. Brian Fort, from London); the American whaler Orion (from Nantucket, 20 mo., last at the Sandwich Islands); the English whaler Ysabela (Capt. Edward David, from London via Monterey, brought passenger Doña Teresa de la Guerra) + an American brig-schooner"
+  },
+  {
+   "visit_id": "v1508",
+   "ship_id": "isabel",
+   "old_flag": "usa",
+   "old_basis": "stated",
+   "new_flag": "britain",
+   "reason": "the record names this ship's nationality",
+   "record_summary": "C-A 27 d211: Santa Bárbara foreign-ship register (Oct 1827): the French frigate Cometa (Capt. Antonio Placiat, 43 crew, from Monterey); the English whaler Favourite (Capt. Brian Fort, from London); the American whaler Orion (from Nantucket, 20 mo., last at the Sandwich Islands); the English whaler Ysabela (Capt. Edward David, from London via Monterey, brought passenger Doña Teresa de la Guerra) + an American brig-schooner"
+  },
+  {
+   "visit_id": "v1551",
+   "ship_id": "emilia",
+   "old_flag": "usa",
+   "old_basis": "stated",
+   "new_flag": "hawaii",
+   "reason": "the record names this ship's nationality",
+   "record_summary": "C-A 19 d252: Deposition re the Spanish corsair *Griego* (bound out of order): the American James Smith, cook of the schooner *Emilia* of the Sandwich Islands, had crewed the Spanish privateer *Griego* which in 1827 captured patriot (Mexican & South American) ships — a sugar brig sent to Manila, a schooner off Acapulco, a sloop off Mazatlán. Smith deposed he was forced aboard at Cádiz, June 1827; taken via interpreter by order of Cmdt. José Estrada. A post-independence privateering datapoint. Orig. pp.1+ (LXXVII, misbound)."
+  },
+  {
+   "visit_id": "v1559",
+   "ship_id": "karimoko",
+   "old_flag": "britain",
+   "old_basis": "stated",
+   "new_flag": "hawaii",
+   "reason": "the record names this ship's nationality",
+   "record_summary": "C-A 18 d397: Actuaciones vs the captain & master of the Hawaiian (Sandwich Islands) brig-schooner 'Karimoko' for touching at Santa Catalina Island, forming an establishment there, and smuggling goods into the rada de San Pedro (April 1828); Capt. 'Juan Sola' deposed via interpreter — cargo from Hawaii (sugar, rice, tea, honey, tobacco, blankets); he had left 5 English sailors + 3 Hawaiian 'canacas' (kanakas) + ~480 hides on Sta Catalina; Echeandía ordered Argüello to inventory the Catalina establishment; fine $300 for the illegal San Pedro trade + embargo, then released"
+  },
+  {
+   "visit_id": "v1726",
+   "ship_id": "convoy",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "usa",
+   "reason": "the record names this ship's nationality",
+   "record_summary": "C-A 19 d166: Register of ship arrivals & departures at Monterey, 28 Dec 1830 – 31 Aug 1831: *Entradas* incl. barca Am. *Volunteer* (Capt. Carter), berg. Am. *Convoy* (from the Sandwich Isl.), frag. Am. *Pocahontas*, frag. *Louisa* (from Sitka — RAC), balandra *Guillermo Chiquito*, berg. ingl. *Ayacucho* (from Callao), berg. Mex. *Catalina* (Capt. Holmes, from San Blas); + the matching *Salidas*. Foreign maritime traffic at Monterey, incl. the Russian Sitka connection. Orig. pp.668–669."
+  },
+  {
+   "visit_id": "v1727",
+   "ship_id": "guillermo chiquito",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "",
+   "reason": "the record does not state this ship's nationality; the old flag was another ship's in the same record",
+   "record_summary": "C-A 19 d166: Register of ship arrivals & departures at Monterey, 28 Dec 1830 – 31 Aug 1831: *Entradas* incl. barca Am. *Volunteer* (Capt. Carter), berg. Am. *Convoy* (from the Sandwich Isl.), frag. Am. *Pocahontas*, frag. *Louisa* (from Sitka — RAC), balandra *Guillermo Chiquito*, berg. ingl. *Ayacucho* (from Callao), berg. Mex. *Catalina* (Capt. Holmes, from San Blas); + the matching *Salidas*. Foreign maritime traffic at Monterey, incl. the Russian Sitka connection. Orig. pp.668–669."
+  },
+  {
+   "visit_id": "v1729",
+   "ship_id": "pocahontas",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "usa",
+   "reason": "the record names this ship's nationality",
+   "record_summary": "C-A 19 d166: Register of ship arrivals & departures at Monterey, 28 Dec 1830 – 31 Aug 1831: *Entradas* incl. barca Am. *Volunteer* (Capt. Carter), berg. Am. *Convoy* (from the Sandwich Isl.), frag. Am. *Pocahontas*, frag. *Louisa* (from Sitka — RAC), balandra *Guillermo Chiquito*, berg. ingl. *Ayacucho* (from Callao), berg. Mex. *Catalina* (Capt. Holmes, from San Blas); + the matching *Salidas*. Foreign maritime traffic at Monterey, incl. the Russian Sitka connection. Orig. pp.668–669."
+  },
+  {
+   "visit_id": "v1730",
+   "ship_id": "volunteer",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "usa",
+   "reason": "the record names this ship's nationality",
+   "record_summary": "C-A 19 d166: Register of ship arrivals & departures at Monterey, 28 Dec 1830 – 31 Aug 1831: *Entradas* incl. barca Am. *Volunteer* (Capt. Carter), berg. Am. *Convoy* (from the Sandwich Isl.), frag. Am. *Pocahontas*, frag. *Louisa* (from Sitka — RAC), balandra *Guillermo Chiquito*, berg. ingl. *Ayacucho* (from Callao), berg. Mex. *Catalina* (Capt. Holmes, from San Blas); + the matching *Salidas*. Foreign maritime traffic at Monterey, incl. the Russian Sitka connection. Orig. pp.668–669."
+  },
+  {
+   "visit_id": "v1775",
+   "ship_id": "morelos",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "",
+   "reason": "the record does not state this ship's nationality; the old flag was another ship's in the same record",
+   "record_summary": "C-A 53 d115: reports founding the strong detachment at Mission San Rafael + another, and the Russian-threat rationale: the hidden agents' 'miras… á apoderarse de esta parte de la República son ya bien conocidas'; cites SF-commander reports (English/Europeans seeking provisions; the Sitka governor waiting at Ross to found a new establishment at Santa Rosa near S. Rafael); presses to 'asegurar el Puerto de Bodega que había querido apropiarse los Rusos' and requests a stationed warship (the corvette *Morelos*) from S. Blas, rotated every 6 months"
+  },
+  {
+   "visit_id": "v1824",
+   "ship_id": "margarita",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "usa",
+   "reason": "the record names this ship's nationality",
+   "record_summary": "C-A 20 d192: Monterey ship-entries register 1834 — Am. ships/whalers *Margarita* (Capt. W. Taylor, from Hawaii), whaler *María* (Capt. J. W. Riddell), whaler *William Lee*, one from Boston (150 bbl); the barque *Bruja* from Sitka; the national brig *Natalia* (Híjar-Padrés ship, Capt. Juan Gómez, 11 Dec)"
+  },
+  {
+   "visit_id": "v1825",
+   "ship_id": "maria",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "usa",
+   "reason": "the record names this ship's nationality",
+   "record_summary": "C-A 20 d192: Monterey ship-entries register 1834 — Am. ships/whalers *Margarita* (Capt. W. Taylor, from Hawaii), whaler *María* (Capt. J. W. Riddell), whaler *William Lee*, one from Boston (150 bbl); the barque *Bruja* from Sitka; the national brig *Natalia* (Híjar-Padrés ship, Capt. Juan Gómez, 11 Dec)"
+  },
+  {
+   "visit_id": "v1827",
+   "ship_id": "natalia",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "mexico",
+   "reason": "the record names this ship's nationality",
+   "record_summary": "C-A 20 d192: Monterey ship-entries register 1834 — Am. ships/whalers *Margarita* (Capt. W. Taylor, from Hawaii), whaler *María* (Capt. J. W. Riddell), whaler *William Lee*, one from Boston (150 bbl); the barque *Bruja* from Sitka; the national brig *Natalia* (Híjar-Padrés ship, Capt. Juan Gómez, 11 Dec)"
+  },
+  {
+   "visit_id": "v1895",
+   "ship_id": "corsario",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "usa",
+   "reason": "the record names this ship's nationality",
+   "record_summary": "C-A 49 d491: customs reports (1839–41) — proposes Guerrero for the SF aduana; ⭐ the American ship *Corsario* smuggled at Santa Bárbara; contraband cases; ⭐ tonnage duties collected from the Russian brig *Bagol*[?] (1841); cabotage"
+  },
+  {
+   "visit_id": "v1909",
+   "ship_id": "ninfa",
+   "old_flag": "france",
+   "old_basis": "stated",
+   "new_flag": "mexico",
+   "reason": "the record names this ship's nationality",
+   "record_summary": "C-A 34 d1272: entry of the Mexican schooner *Ninfa* (86 tons, Captain [H.D.] Fitch, 19 days from Mazatlán, 10 crew, national goods) — passenger Eugène Duflot de Mofras, French; news: peace in the Republic (doc p.385)"
+  },
+  {
+   "visit_id": "v1924",
+   "ship_id": "ninfa",
+   "old_flag": "france",
+   "old_basis": "stated",
+   "new_flag": "",
+   "reason": "the record does not state this ship's nationality; the old flag was another ship's in the same record",
+   "record_summary": "C-A 37 d258: THE MOFRAS PASSPORT, verbatim: the President grants it to 'D. Eugenio DUFLOT DE MOFRAS, adicto á la legación de FRANCIA, pª qe pueda hacer un VIAJE CIENTÍFICO á las Californias, pr Sn Blas, Mazatlán y Guaymas' — civil authorities to give 'la protección qe pueda necesitar' (the French reconnaissance under scientific cover; cf. C-A 34 Doc 1272 the *Ninfa*)"
+  },
+  {
+   "ship_id": "corsario",
+   "old_flag_guess": "russia",
+   "new_flag_guess": "usa",
+   "reason": "ship-level flag no visit carried after the visit fixes"
+  },
+  {
+   "ship_id": "emilia",
+   "old_flag_guess": "usa",
+   "new_flag_guess": "hawaii",
+   "reason": "ship-level flag no visit carried after the visit fixes"
+  },
+  {
+   "ship_id": "europa",
+   "old_flag_guess": "russia",
+   "new_flag_guess": "",
+   "reason": "ship-level flag no visit carried after the visit fixes"
+  },
+  {
+   "ship_id": "favourite",
+   "old_flag_guess": "usa",
+   "new_flag_guess": "britain",
+   "reason": "ship-level flag no visit carried after the visit fixes"
+  },
+  {
+   "ship_id": "guillermo chiquito",
+   "old_flag_guess": "russia",
+   "new_flag_guess": "",
+   "reason": "ship-level flag no visit carried after the visit fixes"
+  },
+  {
+   "ship_id": "john begg",
+   "old_flag_guess": "russia",
+   "new_flag_guess": "britain",
+   "reason": "ship-level flag no visit carried after the visit fixes"
+  },
+  {
+   "ship_id": "merope",
+   "old_flag_guess": "usa",
+   "new_flag_guess": "britain",
+   "reason": "ship-level flag no visit carried after the visit fixes"
+  },
+  {
+   "ship_id": "natalia",
+   "old_flag_guess": "russia",
+   "new_flag_guess": "mexico",
+   "reason": "ship-level flag no visit carried after the visit fixes"
+  },
+  {
+   "ship_id": "ninfa",
+   "old_flag_guess": "france",
+   "new_flag_guess": "mexico",
+   "reason": "ship-level flag no visit carried after the visit fixes"
+  },
+  {
+   "ship_id": "panther",
+   "old_flag_guess": "russia",
+   "new_flag_guess": "",
+   "reason": "ship-level flag no visit carried after the visit fixes"
+  },
+  {
+   "ship_id": "pedler",
+   "old_flag_guess": "russia",
+   "new_flag_guess": "usa",
+   "reason": "ship-level flag no visit carried after the visit fixes"
+  },
+  {
+   "ship_id": "pocahontas",
+   "old_flag_guess": "russia",
+   "new_flag_guess": "usa",
+   "reason": "ship-level flag no visit carried after the visit fixes"
+  },
+  {
+   "ship_id": "tomasa ann",
+   "old_flag_guess": "russia",
+   "new_flag_guess": "britain",
+   "reason": "ship-level flag no visit carried after the visit fixes"
+  },
+  {
+   "visit_id": "v0987",
+   "ship_id": "cossack",
+   "old_flag": "usa",
+   "old_basis": "stated",
+   "new_flag": "",
+   "reason": "the record does not state this ship's nationality; the old flag was another ship's in the same record (added on review)",
+   "record_summary": "C-A 17 d177: Long *borrador* register of Solá's outgoing letters/orders (1815–1822) — a major composite source. 1815–17 highlights: ⭐⭐⭐ the 5 neophyte murderers of Fr. Andrés Quintana (Lino, Antonino, Vicente, Saturnino & Fulgencio[?] of Sta Cruz) sentenced (10 Mar 1816) to 200 azotes + presidio (10 yrs the first two, 7 the others), at Sta Bárbara — resolution of the Quintana murder (cf. Doc 153); ⭐⭐ Solá commissions Gabriel Moraga, 25 men, to reconnoiter the sierra passes (18 Oct 1816); ⭐ a 3-masted brig built at San Juan Capistrano (Capt. Guillermo/William Reynolds); *cimarrón* pursuit & a San Gabriel uprising; SD soldiers Franco/Fermín/Fernando tried for the homicide of the Mayordomo Miguel; Vicente Nevado poisoning his wife; José Antº Tapia raping a neophyte; warship *San Carlos* + corbeta *Paz y Religión*; request for 40 mission Indians. 1819–20 highlights (the post-Bouchard reinfor"
+  },
+  {
+   "visit_id": "v1018",
+   "ship_id": "columbia",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "britain",
+   "reason": "the record names this ship's nationality (added on review)",
+   "record_summary": "C-A 12 d489: FINAL DOC — NWC schooner *Columbia* (2nd visit): Capt. John Jennings, supercargo Agustín Belhune[?]; the same ship that a year before advanced the Habilitado goods for provisions; now reclaiming deserters (7 delivered); Argüello gave the promised provisions, told her not to return without royal permission, freed the English deserters (among the captives 4 Galicians, 2 Portuguese, 2 Maltese); forbade trade between Jennings's ship and 'la gente del Ross,' posted a wharf guard; ordered the reclaimed prisoners delivered on condition they be absolved of any crime committed. — 'FIN DEL TOM. XIX.'"
+  },
+  {
+   "visit_id": "v1046",
+   "ship_id": "lydia",
+   "old_flag": "britain",
+   "old_basis": "stated",
+   "new_flag": "",
+   "reason": "the record does not state this ship's nationality; the old flag was another ship's in the same record (added on review)",
+   "record_summary": "C-A 41 d11: English. Demands the *Lydia* be sent to San Blas to claim justice; protests the 'excesos' aboard & the poor boat given him; cargo taken ashore though hatches were not sealed 'as is customary'; complains he has nothing to eat — lived on fishing 3 weeks & is now barred from fishing, 'tratan de matarle de hambre.'"
+  },
+  {
+   "visit_id": "v1069",
+   "ship_id": "sultan",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "usa",
+   "reason": "the record names this ship's nationality (added on review)",
+   "record_summary": "C-A 13 d23: Approves hospitality given to the American frigate *Sultan*, which arrived at SF bound for the Russian establishment — watered, took provisions + 2 cattle & vegetables; urges compliance with the *arribadas* laws"
+  },
+  {
+   "visit_id": "v1221",
+   "ship_id": "reina de los angeles",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "spain",
+   "reason": "the record names this ship's nationality (added on review)",
+   "record_summary": "C-A 55 d75: Two frigates anchored at Monterey: the Spanish merchantman *Reyna de los Ángeles* and the Russian warship *Kutúzov* (*'Cutussoff'*), from Callao, which brought Intendente Sebastián de Arrieta (to stay some time in the Peninsula)"
+  },
+  {
+   "visit_id": "v1266",
+   "ship_id": "snipe",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "britain",
+   "reason": "the record names this ship's nationality (added on review)",
+   "record_summary": "C-A 18 d88: Customs duties by foreign ships, 1822: Eng. 'Col. Young' $2968+$926; Russian 'Volga' $347; Eng. 'Snipe' $854; 'Lady Blackwood' $110; Amer. 'Sachem' $456; 'Panther' $395; Eng. 'John Begg' $177; 'Cleopatra' $178; 'Sir Francis Baring' $45; Amer. 'Eagle' $72; Russian 'Buldacoff' $1451. Total $9,089"
+  },
+  {
+   "visit_id": "v1395",
+   "ship_id": "morelos",
+   "old_flag": "britain",
+   "old_basis": "stated",
+   "new_flag": "",
+   "reason": "the record does not state this ship's nationality; the old flag was another ship's in the same record (added on review)",
+   "record_summary": "C-A 27 d105: Cargo carried by the brig Morelos & English merchant schooner 'Snow' (leaf: 'la Goleta mercante Ynglesa Snow') to California; sends the *memoria de efectos* (1/5 diverted to Loreto by suspended order)"
+  },
+  {
+   "visit_id": "v1826",
+   "ship_id": "morelos-corvette",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "",
+   "reason": "the record does not state this ship's nationality; the old flag was another ship's in the same record (added on review)",
+   "record_summary": "C-A 20 d193: Monterey ship-departures register 1834 — incl. the war-corvette *Morelos* (to San Blas), the Russian barque *Bruja* (to SF), and ⭐⭐ the wreck of the *Natalia* (the Híjar-Padrés brig ran aground ESE of Monterey 21 Dec 1834, broke up in the swell, men drowned)"
+  },
+  {
+   "visit_id": "v1828",
+   "ship_id": "william lee",
+   "old_flag": "russia",
+   "old_basis": "stated",
+   "new_flag": "usa",
+   "reason": "the record names this ship's nationality (added on review)",
+   "record_summary": "C-A 20 d192: Monterey ship-entries register 1834 — Am. ships/whalers *Margarita* (Capt. W. Taylor, from Hawaii), whaler *María* (Capt. J. W. Riddell), whaler *William Lee*, one from Boston (150 bbl); the barque *Bruja* from Sitka; the national brig *Natalia* (Híjar-Padrés ship, Capt. Juan Gómez, 11 Dec)"
+  },
+  {
+   "ship_id": "sultan",
+   "old_flag_guess": "russia",
+   "new_flag_guess": "usa",
+   "reason": "ship-level flag no visit carried after the visit fixes (added on review)"
+  },
+  {
+   "ship_id": "william lee",
+   "old_flag_guess": "russia",
+   "new_flag_guess": "usa",
+   "reason": "ship-level flag no visit carried after the visit fixes (added on review)"
+  }
+ ],
+ "restorations": {
+  "what": "Eight vessels dropped on 2026-07-27 as 'unrecoverable print-list garbles' were read on the page images of Bancroft's lists: all are real entries.",
+  "changes": [
+   "v2107: restored as xylon (Xylon), V p. 581",
+   "v2104: restored as naslednik (Naslednik), V p. 579",
+   "v2105: restored as toulon (Toulon), V p. 580",
+   "v2113: restored as susanita (Susanita), V p. 580",
+   "v2114: restored as sweden (Sweden), V p. 580",
+   "v1947: restored as oreza (Oreza), IV p. 567",
+   "v1948: restored as pacific-whaler-1845 (Pacific), IV p. 567",
+   "v1378: Bancroft list citation (Apollo, III p. 146) attached; v1356 not restored",
+   "v1530: anchorage Santa Bárbara as printed",
+   "v1697: anchorage San Francisco as printed",
+   "v2061: anchorage San Francisco as printed",
+   "v2080: anchorage San Francisco as printed",
+   "v2191: anchorage Santa Bárbara as printed",
+   "v2212: anchorage San Francisco as printed",
+   "v2191: dropped as duplicate of v1456 (exposed by the filled anchorage); list citation moved"
+  ]
+ }
+}
