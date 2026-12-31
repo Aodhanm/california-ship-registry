@@ -222,7 +222,7 @@ out = {
     "Flag is the flag as attested or inferred in the record, not a vessel's registry. Within this window "
     "56% of rows are 'attested/inferred' rather than plainly stated.",
     "Most visit rows remain at draft status in the registry's own review workflow.",
-    "France is 7 records across three separate occasions, not a trend; two of them are flagged for "
+    "France is 8 records across three separate occasions, not a trend; two of them are flagged for "
     "review (an 1808 decree that is a mention rather than a visit, and a probable duplicate in 1817). "
     "Argentina is Bouchard alone and is shown only as an arrival.",
   ],

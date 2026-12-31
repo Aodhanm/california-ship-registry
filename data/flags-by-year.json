@@ -8,12 +8,12 @@
   1821
  ],
  "generated_from": "data/visits.csv",
- "n_in_scope": 847,
- "n_total": 2072,
+ "n_in_scope": 836,
+ "n_total": 2048,
  "excluded": {
-  "after_1821": 554,
-  "no_date": 9,
-  "no_flag": 662
+  "after_1821": 539,
+  "no_date": 8,
+  "no_flag": 665
  },
  "labels": {
   "spain": "Spain",
@@ -111,23 +111,23 @@
   "1782": 4,
   "1783": 2,
   "1784": 8,
-  "1785": 8,
+  "1785": 4,
   "1786": 16,
-  "1787": 10,
+  "1787": 11,
   "1788": 2,
   "1789": 1,
-  "1790": 5,
+  "1790": 6,
   "1791": 20,
   "1792": 25,
-  "1793": 48,
+  "1793": 46,
   "1794": 57,
-  "1795": 47,
+  "1795": 45,
   "1796": 43,
   "1797": 65,
-  "1798": 33,
-  "1799": 20,
-  "1800": 11,
-  "1801": 18,
+  "1798": 32,
+  "1799": 19,
+  "1800": 10,
+  "1801": 19,
   "1802": 4,
   "1803": 20,
   "1804": 21,
@@ -141,13 +141,13 @@
   "1812": 10,
   "1813": 6,
   "1814": 18,
-  "1815": 30,
-  "1816": 41,
-  "1817": 31,
+  "1815": 27,
+  "1816": 42,
+  "1817": 32,
   "1818": 16,
-  "1819": 22,
-  "1820": 13,
-  "1821": 19
+  "1819": 21,
+  "1820": 14,
+  "1821": 17
  },
  "series": {
   "spain": [
@@ -237,129 +237,129 @@
    },
    {
     "year": 1783,
-    "share": 100.0,
-    "window_n": 22,
-    "window_count": 22
+    "share": null,
+    "window_n": 18,
+    "window_count": 18
    },
    {
     "year": 1784,
-    "share": 94.7,
-    "window_n": 38,
-    "window_count": 36
-   },
-   {
-    "year": 1785,
-    "share": 95.5,
-    "window_n": 44,
-    "window_count": 42
-   },
-   {
-    "year": 1786,
-    "share": 95.5,
-    "window_n": 44,
-    "window_count": 42
-   },
-   {
-    "year": 1787,
-    "share": 94.6,
-    "window_n": 37,
-    "window_count": 35
-   },
-   {
-    "year": 1788,
     "share": 94.1,
     "window_n": 34,
     "window_count": 32
    },
    {
+    "year": 1785,
+    "share": 95.1,
+    "window_n": 41,
+    "window_count": 39
+   },
+   {
+    "year": 1786,
+    "share": 95.1,
+    "window_n": 41,
+    "window_count": 39
+   },
+   {
+    "year": 1787,
+    "share": 94.1,
+    "window_n": 34,
+    "window_count": 32
+   },
+   {
+    "year": 1788,
+    "share": 94.4,
+    "window_n": 36,
+    "window_count": 34
+   },
+   {
     "year": 1789,
     "share": 100.0,
-    "window_n": 38,
-    "window_count": 38
+    "window_n": 40,
+    "window_count": 40
    },
    {
     "year": 1790,
-    "share": 88.7,
-    "window_n": 53,
-    "window_count": 47
-   },
-   {
-    "year": 1791,
-    "share": 74.7,
-    "window_n": 99,
-    "window_count": 74
-   },
-   {
-    "year": 1792,
-    "share": 76.8,
-    "window_n": 155,
-    "window_count": 119
-   },
-   {
-    "year": 1793,
-    "share": 75.6,
-    "window_n": 197,
-    "window_count": 149
-   },
-   {
-    "year": 1794,
-    "share": 75.0,
-    "window_n": 220,
-    "window_count": 165
-   },
-   {
-    "year": 1795,
-    "share": 79.6,
-    "window_n": 260,
-    "window_count": 207
-   },
-   {
-    "year": 1796,
-    "share": 84.5,
-    "window_n": 245,
-    "window_count": 207
-   },
-   {
-    "year": 1797,
-    "share": 83.2,
-    "window_n": 208,
-    "window_count": 173
-   },
-   {
-    "year": 1798,
-    "share": 85.5,
-    "window_n": 172,
-    "window_count": 147
-   },
-   {
-    "year": 1799,
-    "share": 85.7,
-    "window_n": 147,
-    "window_count": 126
-   },
-   {
-    "year": 1800,
-    "share": 77.9,
-    "window_n": 86,
-    "window_count": 67
-   },
-   {
-    "year": 1801,
-    "share": 65.8,
-    "window_n": 73,
+    "share": 88.9,
+    "window_n": 54,
     "window_count": 48
    },
    {
+    "year": 1791,
+    "share": 76.5,
+    "window_n": 98,
+    "window_count": 75
+   },
+   {
+    "year": 1792,
+    "share": 77.9,
+    "window_n": 154,
+    "window_count": 120
+   },
+   {
+    "year": 1793,
+    "share": 76.7,
+    "window_n": 193,
+    "window_count": 148
+   },
+   {
+    "year": 1794,
+    "share": 75.9,
+    "window_n": 216,
+    "window_count": 164
+   },
+   {
+    "year": 1795,
+    "share": 80.5,
+    "window_n": 256,
+    "window_count": 206
+   },
+   {
+    "year": 1796,
+    "share": 84.7,
+    "window_n": 242,
+    "window_count": 205
+   },
+   {
+    "year": 1797,
+    "share": 83.3,
+    "window_n": 204,
+    "window_count": 170
+   },
+   {
+    "year": 1798,
+    "share": 85.8,
+    "window_n": 169,
+    "window_count": 145
+   },
+   {
+    "year": 1799,
+    "share": 83.4,
+    "window_n": 145,
+    "window_count": 121
+   },
+   {
+    "year": 1800,
+    "share": 73.8,
+    "window_n": 84,
+    "window_count": 62
+   },
+   {
+    "year": 1801,
+    "share": 61.1,
+    "window_n": 72,
+    "window_count": 44
+   },
+   {
     "year": 1802,
-    "share": 56.8,
+    "share": 52.7,
     "window_n": 74,
-    "window_count": 42
+    "window_count": 39
    },
    {
     "year": 1803,
-    "share": 56.0,
-    "window_n": 75,
-    "window_count": 42
+    "share": 51.3,
+    "window_n": 76,
+    "window_count": 39
    },
    {
     "year": 1804,
@@ -417,57 +417,57 @@
    },
    {
     "year": 1813,
-    "share": 11.9,
-    "window_n": 67,
+    "share": 12.5,
+    "window_n": 64,
     "window_count": 8
    },
    {
     "year": 1814,
-    "share": 12.4,
-    "window_n": 105,
+    "share": 12.6,
+    "window_n": 103,
     "window_count": 13
    },
    {
     "year": 1815,
-    "share": 14.3,
-    "window_n": 126,
+    "share": 14.4,
+    "window_n": 125,
     "window_count": 18
    },
    {
     "year": 1816,
-    "share": 11.0,
-    "window_n": 136,
+    "share": 11.1,
+    "window_n": 135,
     "window_count": 15
    },
    {
     "year": 1817,
-    "share": 20.0,
-    "window_n": 140,
+    "share": 20.3,
+    "window_n": 138,
     "window_count": 28
    },
    {
     "year": 1818,
-    "share": 23.6,
-    "window_n": 123,
-    "window_count": 29
+    "share": 24.0,
+    "window_n": 125,
+    "window_count": 30
    },
    {
     "year": 1819,
-    "share": 25.7,
-    "window_n": 101,
-    "window_count": 26
+    "share": 28.0,
+    "window_n": 100,
+    "window_count": 28
    },
    {
     "year": 1820,
-    "share": 30.0,
-    "window_n": 70,
-    "window_count": 21
+    "share": 33.8,
+    "window_n": 68,
+    "window_count": 23
    },
    {
     "year": 1821,
-    "share": 38.9,
-    "window_n": 54,
-    "window_count": 21
+    "share": 44.2,
+    "window_n": 52,
+    "window_count": 23
    }
   ],
   "usa": [
@@ -558,128 +558,128 @@
    {
     "year": 1783,
     "share": null,
-    "window_n": 22,
+    "window_n": 18,
     "window_count": 0
    },
    {
     "year": 1784,
     "share": null,
-    "window_n": 38,
+    "window_n": 34,
     "window_count": 0
    },
    {
     "year": 1785,
     "share": null,
-    "window_n": 44,
+    "window_n": 41,
     "window_count": 0
    },
    {
     "year": 1786,
     "share": null,
-    "window_n": 44,
+    "window_n": 41,
     "window_count": 0
    },
    {
     "year": 1787,
     "share": null,
-    "window_n": 37,
+    "window_n": 34,
     "window_count": 0
    },
    {
     "year": 1788,
     "share": null,
-    "window_n": 34,
+    "window_n": 36,
     "window_count": 0
    },
    {
     "year": 1789,
     "share": null,
-    "window_n": 38,
+    "window_n": 40,
     "window_count": 0
    },
    {
     "year": 1790,
     "share": null,
-    "window_n": 53,
+    "window_n": 54,
     "window_count": 0
    },
    {
     "year": 1791,
     "share": null,
-    "window_n": 99,
+    "window_n": 98,
     "window_count": 0
    },
    {
     "year": 1792,
     "share": null,
-    "window_n": 155,
+    "window_n": 154,
     "window_count": 0
    },
    {
     "year": 1793,
     "share": null,
-    "window_n": 197,
+    "window_n": 193,
     "window_count": 0
    },
    {
     "year": 1794,
     "share": null,
-    "window_n": 220,
+    "window_n": 216,
     "window_count": 3
    },
    {
     "year": 1795,
     "share": null,
-    "window_n": 260,
+    "window_n": 256,
     "window_count": 3
    },
    {
     "year": 1796,
     "share": 2.9,
-    "window_n": 245,
+    "window_n": 242,
     "window_count": 7
    },
    {
     "year": 1797,
-    "share": 4.3,
-    "window_n": 208,
+    "share": 4.4,
+    "window_n": 204,
     "window_count": 9
    },
    {
     "year": 1798,
-    "share": 5.8,
-    "window_n": 172,
+    "share": 5.9,
+    "window_n": 169,
     "window_count": 10
    },
    {
     "year": 1799,
-    "share": 6.1,
-    "window_n": 147,
-    "window_count": 9
+    "share": 9.0,
+    "window_n": 145,
+    "window_count": 13
    },
    {
     "year": 1800,
-    "share": 10.5,
-    "window_n": 86,
-    "window_count": 9
+    "share": 15.5,
+    "window_n": 84,
+    "window_count": 13
    },
    {
     "year": 1801,
-    "share": 20.5,
-    "window_n": 73,
-    "window_count": 15
+    "share": 26.4,
+    "window_n": 72,
+    "window_count": 19
    },
    {
     "year": 1802,
-    "share": 35.1,
+    "share": 40.5,
     "window_n": 74,
-    "window_count": 26
+    "window_count": 30
    },
    {
     "year": 1803,
-    "share": 37.3,
-    "window_n": 75,
-    "window_count": 28
+    "share": 42.1,
+    "window_n": 76,
+    "window_count": 32
    },
    {
     "year": 1804,
@@ -731,63 +731,63 @@
    },
    {
     "year": 1812,
-    "share": 44.9,
+    "share": 46.9,
     "window_n": 49,
-    "window_count": 22
+    "window_count": 23
    },
    {
     "year": 1813,
-    "share": 37.3,
-    "window_n": 67,
-    "window_count": 25
+    "share": 35.9,
+    "window_n": 64,
+    "window_count": 23
    },
    {
     "year": 1814,
-    "share": 41.9,
-    "window_n": 105,
-    "window_count": 44
+    "share": 44.7,
+    "window_n": 103,
+    "window_count": 46
    },
    {
     "year": 1815,
-    "share": 34.1,
-    "window_n": 126,
-    "window_count": 43
+    "share": 36.0,
+    "window_n": 125,
+    "window_count": 45
    },
    {
     "year": 1816,
-    "share": 35.3,
-    "window_n": 136,
-    "window_count": 48
+    "share": 37.0,
+    "window_n": 135,
+    "window_count": 50
    },
    {
     "year": 1817,
-    "share": 32.1,
-    "window_n": 140,
+    "share": 32.6,
+    "window_n": 138,
     "window_count": 45
    },
    {
     "year": 1818,
-    "share": 30.9,
-    "window_n": 123,
-    "window_count": 38
+    "share": 32.8,
+    "window_n": 125,
+    "window_count": 41
    },
    {
     "year": 1819,
-    "share": 20.8,
-    "window_n": 101,
-    "window_count": 21
+    "share": 20.0,
+    "window_n": 100,
+    "window_count": 20
    },
    {
     "year": 1820,
-    "share": 24.3,
-    "window_n": 70,
-    "window_count": 17
+    "share": 23.5,
+    "window_n": 68,
+    "window_count": 16
    },
    {
     "year": 1821,
-    "share": 16.7,
-    "window_n": 54,
-    "window_count": 9
+    "share": 15.4,
+    "window_n": 52,
+    "window_count": 8
    }
   ],
   "russia": [
@@ -878,115 +878,115 @@
    {
     "year": 1783,
     "share": null,
-    "window_n": 22,
+    "window_n": 18,
     "window_count": 0
    },
    {
     "year": 1784,
     "share": null,
-    "window_n": 38,
+    "window_n": 34,
     "window_count": 0
    },
    {
     "year": 1785,
     "share": null,
-    "window_n": 44,
+    "window_n": 41,
     "window_count": 0
    },
    {
     "year": 1786,
     "share": null,
-    "window_n": 44,
+    "window_n": 41,
     "window_count": 0
    },
    {
     "year": 1787,
     "share": null,
-    "window_n": 37,
+    "window_n": 34,
     "window_count": 0
    },
    {
     "year": 1788,
     "share": null,
-    "window_n": 34,
+    "window_n": 36,
     "window_count": 0
    },
    {
     "year": 1789,
     "share": null,
-    "window_n": 38,
+    "window_n": 40,
     "window_count": 0
    },
    {
     "year": 1790,
     "share": null,
-    "window_n": 53,
+    "window_n": 54,
     "window_count": 0
    },
    {
     "year": 1791,
     "share": null,
-    "window_n": 99,
+    "window_n": 98,
     "window_count": 0
    },
    {
     "year": 1792,
     "share": null,
-    "window_n": 155,
+    "window_n": 154,
     "window_count": 0
    },
    {
     "year": 1793,
     "share": null,
-    "window_n": 197,
+    "window_n": 193,
     "window_count": 0
    },
    {
     "year": 1794,
     "share": null,
-    "window_n": 220,
+    "window_n": 216,
     "window_count": 0
    },
    {
     "year": 1795,
     "share": null,
-    "window_n": 260,
+    "window_n": 256,
     "window_count": 0
    },
    {
     "year": 1796,
     "share": null,
-    "window_n": 245,
+    "window_n": 242,
     "window_count": 0
    },
    {
     "year": 1797,
     "share": null,
-    "window_n": 208,
+    "window_n": 204,
     "window_count": 0
    },
    {
     "year": 1798,
     "share": null,
-    "window_n": 172,
+    "window_n": 169,
     "window_count": 0
    },
    {
     "year": 1799,
     "share": null,
-    "window_n": 147,
+    "window_n": 145,
     "window_count": 0
    },
    {
     "year": 1800,
     "share": null,
-    "window_n": 86,
+    "window_n": 84,
     "window_count": 0
    },
    {
     "year": 1801,
     "share": null,
-    "window_n": 73,
+    "window_n": 72,
     "window_count": 0
    },
    {
@@ -998,7 +998,7 @@
    {
     "year": 1803,
     "share": null,
-    "window_n": 75,
+    "window_n": 76,
     "window_count": 0
    },
    {
@@ -1051,63 +1051,63 @@
    },
    {
     "year": 1812,
-    "share": 28.6,
+    "share": 26.5,
     "window_n": 49,
-    "window_count": 14
+    "window_count": 13
    },
    {
     "year": 1813,
-    "share": 43.3,
-    "window_n": 67,
-    "window_count": 29
+    "share": 40.6,
+    "window_n": 64,
+    "window_count": 26
    },
    {
     "year": 1814,
-    "share": 39.0,
-    "window_n": 105,
-    "window_count": 41
+    "share": 35.0,
+    "window_n": 103,
+    "window_count": 36
    },
    {
     "year": 1815,
-    "share": 39.7,
-    "window_n": 126,
-    "window_count": 50
+    "share": 36.0,
+    "window_n": 125,
+    "window_count": 45
    },
    {
     "year": 1816,
-    "share": 41.2,
-    "window_n": 136,
-    "window_count": 56
+    "share": 37.8,
+    "window_n": 135,
+    "window_count": 51
    },
    {
     "year": 1817,
-    "share": 38.6,
-    "window_n": 140,
-    "window_count": 54
+    "share": 36.2,
+    "window_n": 138,
+    "window_count": 50
    },
    {
     "year": 1818,
-    "share": 35.0,
-    "window_n": 123,
-    "window_count": 43
+    "share": 32.8,
+    "window_n": 125,
+    "window_count": 41
    },
    {
     "year": 1819,
-    "share": 41.6,
-    "window_n": 101,
-    "window_count": 42
+    "share": 39.0,
+    "window_n": 100,
+    "window_count": 39
    },
    {
     "year": 1820,
-    "share": 40.0,
-    "window_n": 70,
-    "window_count": 28
+    "share": 36.8,
+    "window_n": 68,
+    "window_count": 25
    },
    {
     "year": 1821,
-    "share": 40.7,
-    "window_n": 54,
-    "window_count": 22
+    "share": 36.5,
+    "window_n": 52,
+    "window_count": 19
    }
   ],
   "britain": [
@@ -1198,127 +1198,127 @@
    {
     "year": 1783,
     "share": null,
-    "window_n": 22,
+    "window_n": 18,
     "window_count": 0
    },
    {
     "year": 1784,
     "share": null,
-    "window_n": 38,
+    "window_n": 34,
     "window_count": 0
    },
    {
     "year": 1785,
     "share": null,
-    "window_n": 44,
+    "window_n": 41,
     "window_count": 0
    },
    {
     "year": 1786,
     "share": null,
-    "window_n": 44,
+    "window_n": 41,
     "window_count": 0
    },
    {
     "year": 1787,
     "share": null,
-    "window_n": 37,
+    "window_n": 34,
     "window_count": 0
    },
    {
     "year": 1788,
     "share": null,
-    "window_n": 34,
+    "window_n": 36,
     "window_count": 0
    },
    {
     "year": 1789,
     "share": null,
-    "window_n": 38,
+    "window_n": 40,
     "window_count": 0
    },
    {
     "year": 1790,
     "share": null,
-    "window_n": 53,
+    "window_n": 54,
     "window_count": 6
    },
    {
     "year": 1791,
     "share": null,
-    "window_n": 99,
-    "window_count": 25
+    "window_n": 98,
+    "window_count": 23
    },
    {
     "year": 1792,
-    "share": 23.2,
-    "window_n": 155,
-    "window_count": 36
+    "share": 22.1,
+    "window_n": 154,
+    "window_count": 34
    },
    {
     "year": 1793,
-    "share": 24.4,
-    "window_n": 197,
-    "window_count": 48
+    "share": 23.3,
+    "window_n": 193,
+    "window_count": 45
    },
    {
     "year": 1794,
-    "share": 23.6,
-    "window_n": 220,
-    "window_count": 52
+    "share": 22.7,
+    "window_n": 216,
+    "window_count": 49
    },
    {
     "year": 1795,
-    "share": 19.2,
-    "window_n": 260,
-    "window_count": 50
+    "share": 18.4,
+    "window_n": 256,
+    "window_count": 47
    },
    {
     "year": 1796,
-    "share": 12.7,
-    "window_n": 245,
-    "window_count": 31
+    "share": 12.4,
+    "window_n": 242,
+    "window_count": 30
    },
    {
     "year": 1797,
-    "share": 12.5,
-    "window_n": 208,
-    "window_count": 26
+    "share": 12.3,
+    "window_n": 204,
+    "window_count": 25
    },
    {
     "year": 1798,
-    "share": 8.7,
-    "window_n": 172,
-    "window_count": 15
+    "share": 8.3,
+    "window_n": 169,
+    "window_count": 14
    },
    {
     "year": 1799,
-    "share": 8.2,
-    "window_n": 147,
-    "window_count": 12
+    "share": 7.6,
+    "window_n": 145,
+    "window_count": 11
    },
    {
     "year": 1800,
-    "share": 11.6,
-    "window_n": 86,
-    "window_count": 10
+    "share": 10.7,
+    "window_n": 84,
+    "window_count": 9
    },
    {
     "year": 1801,
-    "share": 13.7,
-    "window_n": 73,
-    "window_count": 10
+    "share": 12.5,
+    "window_n": 72,
+    "window_count": 9
    },
    {
     "year": 1802,
-    "share": 8.1,
+    "share": 6.8,
     "window_n": 74,
-    "window_count": 6
+    "window_count": 5
    },
    {
     "year": 1803,
-    "share": 6.7,
-    "window_n": 75,
+    "share": 6.6,
+    "window_n": 76,
     "window_count": 5
    },
    {
@@ -1377,56 +1377,56 @@
    },
    {
     "year": 1813,
-    "share": 7.5,
-    "window_n": 67,
-    "window_count": 5
+    "share": 10.9,
+    "window_n": 64,
+    "window_count": 7
    },
    {
     "year": 1814,
-    "share": 6.7,
-    "window_n": 105,
-    "window_count": 7
+    "share": 7.8,
+    "window_n": 103,
+    "window_count": 8
    },
    {
     "year": 1815,
-    "share": 8.7,
-    "window_n": 126,
-    "window_count": 11
+    "share": 9.6,
+    "window_n": 125,
+    "window_count": 12
    },
    {
     "year": 1816,
-    "share": 8.1,
-    "window_n": 136,
-    "window_count": 11
+    "share": 8.9,
+    "window_n": 135,
+    "window_count": 12
    },
    {
     "year": 1817,
-    "share": 5.0,
-    "window_n": 140,
-    "window_count": 7
+    "share": 5.8,
+    "window_n": 138,
+    "window_count": 8
    },
    {
     "year": 1818,
-    "share": 5.7,
-    "window_n": 123,
-    "window_count": 7
+    "share": 4.8,
+    "window_n": 125,
+    "window_count": 6
    },
    {
     "year": 1819,
-    "share": 5.9,
-    "window_n": 101,
+    "share": 6.0,
+    "window_n": 100,
     "window_count": 6
    },
    {
     "year": 1820,
     "share": 2.9,
-    "window_n": 70,
+    "window_n": 68,
     "window_count": 2
    },
    {
     "year": 1821,
-    "share": 3.7,
-    "window_n": 54,
+    "share": 3.8,
+    "window_n": 52,
     "window_count": 2
    }
   ],
@@ -1518,115 +1518,115 @@
    {
     "year": 1783,
     "share": null,
-    "window_n": 22,
+    "window_n": 18,
     "window_count": 0
    },
    {
     "year": 1784,
     "share": null,
-    "window_n": 38,
+    "window_n": 34,
     "window_count": 2
    },
    {
     "year": 1785,
     "share": null,
-    "window_n": 44,
+    "window_n": 41,
     "window_count": 2
    },
    {
     "year": 1786,
-    "share": 4.5,
-    "window_n": 44,
+    "share": 4.9,
+    "window_n": 41,
     "window_count": 2
    },
    {
     "year": 1787,
-    "share": 5.4,
-    "window_n": 37,
-    "window_count": 2
-   },
-   {
-    "year": 1788,
     "share": 5.9,
     "window_n": 34,
     "window_count": 2
    },
    {
+    "year": 1788,
+    "share": 5.6,
+    "window_n": 36,
+    "window_count": 2
+   },
+   {
     "year": 1789,
     "share": null,
-    "window_n": 38,
+    "window_n": 40,
     "window_count": 0
    },
    {
     "year": 1790,
     "share": null,
-    "window_n": 53,
+    "window_n": 54,
     "window_count": 0
    },
    {
     "year": 1791,
     "share": null,
-    "window_n": 99,
+    "window_n": 98,
     "window_count": 0
    },
    {
     "year": 1792,
     "share": null,
-    "window_n": 155,
+    "window_n": 154,
     "window_count": 0
    },
    {
     "year": 1793,
     "share": null,
-    "window_n": 197,
+    "window_n": 193,
     "window_count": 0
    },
    {
     "year": 1794,
     "share": null,
-    "window_n": 220,
+    "window_n": 216,
     "window_count": 0
    },
    {
     "year": 1795,
     "share": null,
-    "window_n": 260,
+    "window_n": 256,
     "window_count": 0
    },
    {
     "year": 1796,
     "share": null,
-    "window_n": 245,
+    "window_n": 242,
     "window_count": 0
    },
    {
     "year": 1797,
     "share": null,
-    "window_n": 208,
+    "window_n": 204,
     "window_count": 0
    },
    {
     "year": 1798,
     "share": null,
-    "window_n": 172,
+    "window_n": 169,
     "window_count": 0
    },
    {
     "year": 1799,
     "share": null,
-    "window_n": 147,
+    "window_n": 145,
     "window_count": 0
    },
    {
     "year": 1800,
     "share": null,
-    "window_n": 86,
+    "window_n": 84,
     "window_count": 0
    },
    {
     "year": 1801,
     "share": null,
-    "window_n": 73,
+    "window_n": 72,
     "window_count": 0
    },
    {
@@ -1638,7 +1638,7 @@
    {
     "year": 1803,
     "share": null,
-    "window_n": 75,
+    "window_n": 76,
     "window_count": 0
    },
    {
@@ -1698,55 +1698,55 @@
    {
     "year": 1813,
     "share": null,
-    "window_n": 67,
+    "window_n": 64,
     "window_count": 0
    },
    {
     "year": 1814,
     "share": null,
-    "window_n": 105,
+    "window_n": 103,
     "window_count": 0
    },
    {
     "year": 1815,
-    "share": 3.2,
-    "window_n": 126,
-    "window_count": 4
+    "share": 4.0,
+    "window_n": 125,
+    "window_count": 5
    },
    {
     "year": 1816,
-    "share": 2.9,
-    "window_n": 136,
-    "window_count": 4
+    "share": 3.7,
+    "window_n": 135,
+    "window_count": 5
    },
    {
     "year": 1817,
-    "share": 2.9,
-    "window_n": 140,
-    "window_count": 4
+    "share": 3.6,
+    "window_n": 138,
+    "window_count": 5
    },
    {
     "year": 1818,
-    "share": 3.3,
-    "window_n": 123,
-    "window_count": 4
+    "share": 4.0,
+    "window_n": 125,
+    "window_count": 5
    },
    {
     "year": 1819,
-    "share": 4.0,
-    "window_n": 101,
-    "window_count": 4
+    "share": 5.0,
+    "window_n": 100,
+    "window_count": 5
    },
    {
     "year": 1820,
     "share": null,
-    "window_n": 70,
+    "window_n": 68,
     "window_count": 0
    },
    {
     "year": 1821,
     "share": null,
-    "window_n": 54,
+    "window_n": 52,
     "window_count": 0
    }
   ],
@@ -1838,115 +1838,115 @@
    {
     "year": 1783,
     "share": null,
-    "window_n": 22,
+    "window_n": 18,
     "window_count": 0
    },
    {
     "year": 1784,
     "share": null,
-    "window_n": 38,
+    "window_n": 34,
     "window_count": 0
    },
    {
     "year": 1785,
     "share": null,
-    "window_n": 44,
+    "window_n": 41,
     "window_count": 0
    },
    {
     "year": 1786,
     "share": null,
-    "window_n": 44,
+    "window_n": 41,
     "window_count": 0
    },
    {
     "year": 1787,
     "share": null,
-    "window_n": 37,
+    "window_n": 34,
     "window_count": 0
    },
    {
     "year": 1788,
     "share": null,
-    "window_n": 34,
+    "window_n": 36,
     "window_count": 0
    },
    {
     "year": 1789,
     "share": null,
-    "window_n": 38,
+    "window_n": 40,
     "window_count": 0
    },
    {
     "year": 1790,
     "share": null,
-    "window_n": 53,
+    "window_n": 54,
     "window_count": 0
    },
    {
     "year": 1791,
     "share": null,
-    "window_n": 99,
+    "window_n": 98,
     "window_count": 0
    },
    {
     "year": 1792,
     "share": null,
-    "window_n": 155,
+    "window_n": 154,
     "window_count": 0
    },
    {
     "year": 1793,
     "share": null,
-    "window_n": 197,
+    "window_n": 193,
     "window_count": 0
    },
    {
     "year": 1794,
     "share": null,
-    "window_n": 220,
+    "window_n": 216,
     "window_count": 0
    },
    {
     "year": 1795,
     "share": null,
-    "window_n": 260,
+    "window_n": 256,
     "window_count": 0
    },
    {
     "year": 1796,
     "share": null,
-    "window_n": 245,
+    "window_n": 242,
     "window_count": 0
    },
    {
     "year": 1797,
     "share": null,
-    "window_n": 208,
+    "window_n": 204,
     "window_count": 0
    },
    {
     "year": 1798,
     "share": null,
-    "window_n": 172,
+    "window_n": 169,
     "window_count": 0
    },
    {
     "year": 1799,
     "share": null,
-    "window_n": 147,
+    "window_n": 145,
     "window_count": 0
    },
    {
     "year": 1800,
     "share": null,
-    "window_n": 86,
+    "window_n": 84,
     "window_count": 0
    },
    {
     "year": 1801,
     "share": null,
-    "window_n": 73,
+    "window_n": 72,
     "window_count": 0
    },
    {
@@ -1958,7 +1958,7 @@
    {
     "year": 1803,
     "share": null,
-    "window_n": 75,
+    "window_n": 76,
     "window_count": 0
    },
    {
@@ -2018,55 +2018,55 @@
    {
     "year": 1813,
     "share": null,
-    "window_n": 67,
+    "window_n": 64,
     "window_count": 0
    },
    {
     "year": 1814,
     "share": null,
-    "window_n": 105,
+    "window_n": 103,
     "window_count": 0
    },
    {
     "year": 1815,
     "share": null,
-    "window_n": 126,
+    "window_n": 125,
     "window_count": 0
    },
    {
     "year": 1816,
     "share": null,
-    "window_n": 136,
+    "window_n": 135,
     "window_count": 2
    },
    {
     "year": 1817,
     "share": null,
-    "window_n": 140,
+    "window_n": 138,
     "window_count": 2
    },
    {
     "year": 1818,
     "share": 1.6,
-    "window_n": 123,
+    "window_n": 125,
     "window_count": 2
    },
    {
     "year": 1819,
     "share": 2.0,
-    "window_n": 101,
+    "window_n": 100,
     "window_count": 2
    },
    {
     "year": 1820,
     "share": 2.9,
-    "window_n": 70,
+    "window_n": 68,
     "window_count": 2
    },
    {
     "year": 1821,
     "share": 0.0,
-    "window_n": 54,
+    "window_n": 52,
     "window_count": 0
    }
   ]
@@ -2171,8 +2171,8 @@
    },
    {
     "year": 1785,
-    "n": 8,
-    "count": 8,
+    "n": 4,
+    "count": 4,
     "share": 100.0
    },
    {
@@ -2183,8 +2183,8 @@
    },
    {
     "year": 1787,
-    "n": 10,
-    "count": 10,
+    "n": 11,
+    "count": 11,
     "share": 100.0
    },
    {
@@ -2201,8 +2201,8 @@
    },
    {
     "year": 1790,
-    "n": 5,
-    "count": 5,
+    "n": 6,
+    "count": 6,
     "share": 100.0
    },
    {
@@ -2219,9 +2219,9 @@
    },
    {
     "year": 1793,
-    "n": 48,
+    "n": 46,
     "count": 29,
-    "share": 60.4
+    "share": 63.0
    },
    {
     "year": 1794,
@@ -2231,9 +2231,9 @@
    },
    {
     "year": 1795,
-    "n": 47,
-    "count": 35,
-    "share": 74.5
+    "n": 45,
+    "count": 34,
+    "share": 75.6
    },
    {
     "year": 1796,
@@ -2249,27 +2249,27 @@
    },
    {
     "year": 1798,
-    "n": 33,
-    "count": 29,
-    "share": 87.9
+    "n": 32,
+    "count": 28,
+    "share": 87.5
    },
    {
     "year": 1799,
-    "n": 20,
-    "count": 12,
-    "share": 60.0
+    "n": 19,
+    "count": 11,
+    "share": 57.9
    },
    {
     "year": 1800,
-    "n": 11,
+    "n": 10,
     "count": 9,
-    "share": 81.8
+    "share": 90.0
    },
    {
     "year": 1801,
-    "n": 18,
-    "count": 15,
-    "share": 83.3
+    "n": 19,
+    "count": 12,
+    "share": 63.2
    },
    {
     "year": 1802,
@@ -2351,21 +2351,21 @@
    },
    {
     "year": 1815,
-    "n": 30,
+    "n": 27,
     "count": 3,
-    "share": 10.0
+    "share": 11.1
    },
    {
     "year": 1816,
-    "n": 41,
+    "n": 42,
     "count": 5,
-    "share": 12.2
+    "share": 11.9
    },
    {
     "year": 1817,
-    "n": 31,
+    "n": 32,
     "count": 5,
-    "share": 16.1
+    "share": 15.6
    },
    {
     "year": 1818,
@@ -2375,21 +2375,21 @@
    },
    {
     "year": 1819,
-    "n": 22,
+    "n": 21,
     "count": 15,
-    "share": 68.2
+    "share": 71.4
    },
    {
     "year": 1820,
-    "n": 13,
-    "count": 4,
-    "share": 30.8
+    "n": 14,
+    "count": 5,
+    "share": 35.7
    },
    {
     "year": 1821,
-    "n": 19,
-    "count": 2,
-    "share": 10.5
+    "n": 17,
+    "count": 3,
+    "share": 17.6
    }
   ],
   "usa": [
@@ -2491,7 +2491,7 @@
    },
    {
     "year": 1785,
-    "n": 8,
+    "n": 4,
     "count": 0,
     "share": null
    },
@@ -2503,7 +2503,7 @@
    },
    {
     "year": 1787,
-    "n": 10,
+    "n": 11,
     "count": 0,
     "share": null
    },
@@ -2521,7 +2521,7 @@
    },
    {
     "year": 1790,
-    "n": 5,
+    "n": 6,
     "count": 0,
     "share": null
    },
@@ -2539,7 +2539,7 @@
    },
    {
     "year": 1793,
-    "n": 48,
+    "n": 46,
     "count": 0,
     "share": null
    },
@@ -2551,7 +2551,7 @@
    },
    {
     "year": 1795,
-    "n": 47,
+    "n": 45,
     "count": 0,
     "share": null
    },
@@ -2569,27 +2569,27 @@
    },
    {
     "year": 1798,
-    "n": 33,
+    "n": 32,
     "count": 4,
-    "share": 12.1
+    "share": 12.5
    },
    {
     "year": 1799,
-    "n": 20,
+    "n": 19,
     "count": 2,
-    "share": 10.0
+    "share": 10.5
    },
    {
     "year": 1800,
-    "n": 11,
+    "n": 10,
     "count": 1,
-    "share": 9.1
+    "share": 10.0
    },
    {
     "year": 1801,
-    "n": 18,
-    "count": 2,
-    "share": 11.1
+    "n": 19,
+    "count": 6,
+    "share": 31.6
    },
    {
     "year": 1802,
@@ -2666,26 +2666,26 @@
    {
     "year": 1814,
     "n": 18,
-    "count": 8,
-    "share": 44.4
+    "count": 9,
+    "share": 50.0
    },
    {
     "year": 1815,
-    "n": 30,
-    "count": 9,
-    "share": 30.0
+    "n": 27,
+    "count": 6,
+    "share": 22.2
    },
    {
     "year": 1816,
-    "n": 41,
-    "count": 19,
-    "share": 46.3
+    "n": 42,
+    "count": 23,
+    "share": 54.8
    },
    {
     "year": 1817,
-    "n": 31,
+    "n": 32,
     "count": 4,
-    "share": 12.9
+    "share": 12.5
    },
    {
     "year": 1818,
@@ -2695,21 +2695,21 @@
    },
    {
     "year": 1819,
-    "n": 22,
-    "count": 5,
-    "share": 22.7
+    "n": 21,
+    "count": 4,
+    "share": 19.0
    },
    {
     "year": 1820,
-    "n": 13,
+    "n": 14,
     "count": 2,
-    "share": 15.4
+    "share": 14.3
    },
    {
     "year": 1821,
-    "n": 19,
+    "n": 17,
     "count": 2,
-    "share": 10.5
+    "share": 11.8
    }
   ],
   "russia": [
@@ -2811,7 +2811,7 @@
    },
    {
     "year": 1785,
-    "n": 8,
+    "n": 4,
     "count": 0,
     "share": null
    },
@@ -2823,7 +2823,7 @@
    },
    {
     "year": 1787,
-    "n": 10,
+    "n": 11,
     "count": 0,
     "share": null
    },
@@ -2841,7 +2841,7 @@
    },
    {
     "year": 1790,
-    "n": 5,
+    "n": 6,
     "count": 0,
     "share": null
    },
@@ -2859,7 +2859,7 @@
    },
    {
     "year": 1793,
-    "n": 48,
+    "n": 46,
     "count": 0,
     "share": null
    },
@@ -2871,7 +2871,7 @@
    },
    {
     "year": 1795,
-    "n": 47,
+    "n": 45,
     "count": 0,
     "share": null
    },
@@ -2889,25 +2889,25 @@
    },
    {
     "year": 1798,
-    "n": 33,
+    "n": 32,
     "count": 0,
     "share": null
    },
    {
     "year": 1799,
-    "n": 20,
+    "n": 19,
     "count": 0,
     "share": null
    },
    {
     "year": 1800,
-    "n": 11,
+    "n": 10,
     "count": 0,
     "share": null
    },
    {
     "year": 1801,
-    "n": 18,
+    "n": 19,
     "count": 0,
     "share": null
    },
@@ -2986,26 +2986,26 @@
    {
     "year": 1814,
     "n": 18,
-    "count": 4,
-    "share": 22.2
+    "count": 3,
+    "share": 16.7
    },
    {
     "year": 1815,
-    "n": 30,
-    "count": 17,
-    "share": 56.7
+    "n": 27,
+    "count": 15,
+    "share": 55.6
    },
    {
     "year": 1816,
-    "n": 41,
-    "count": 15,
-    "share": 36.6
+    "n": 42,
+    "count": 13,
+    "share": 31.0
    },
    {
     "year": 1817,
-    "n": 31,
+    "n": 32,
     "count": 14,
-    "share": 45.2
+    "share": 43.8
    },
    {
     "year": 1818,
@@ -3015,21 +3015,21 @@
    },
    {
     "year": 1819,
-    "n": 22,
+    "n": 21,
     "count": 2,
-    "share": 9.1
+    "share": 9.5
    },
    {
     "year": 1820,
-    "n": 13,
+    "n": 14,
     "count": 6,
-    "share": 46.2
+    "share": 42.9
    },
    {
     "year": 1821,
-    "n": 19,
-    "count": 14,
-    "share": 73.7
+    "n": 17,
+    "count": 11,
+    "share": 64.7
    }
   ],
   "britain": [
@@ -3131,7 +3131,7 @@
    },
    {
     "year": 1785,
-    "n": 8,
+    "n": 4,
     "count": 0,
     "share": null
    },
@@ -3143,7 +3143,7 @@
    },
    {
     "year": 1787,
-    "n": 10,
+    "n": 11,
     "count": 0,
     "share": null
    },
@@ -3161,7 +3161,7 @@
    },
    {
     "year": 1790,
-    "n": 5,
+    "n": 6,
     "count": 0,
     "share": null
    },
@@ -3179,9 +3179,9 @@
    },
    {
     "year": 1793,
-    "n": 48,
-    "count": 19,
-    "share": 39.6
+    "n": 46,
+    "count": 17,
+    "share": 37.0
    },
    {
     "year": 1794,
@@ -3191,9 +3191,9 @@
    },
    {
     "year": 1795,
-    "n": 47,
-    "count": 12,
-    "share": 25.5
+    "n": 45,
+    "count": 11,
+    "share": 24.4
    },
    {
     "year": 1796,
@@ -3209,27 +3209,27 @@
    },
    {
     "year": 1798,
-    "n": 33,
+    "n": 32,
     "count": 0,
     "share": 0.0
    },
    {
     "year": 1799,
-    "n": 20,
+    "n": 19,
     "count": 6,
-    "share": 30.0
+    "share": 31.6
    },
    {
     "year": 1800,
-    "n": 11,
-    "count": 1,
-    "share": 9.1
+    "n": 10,
+    "count": 0,
+    "share": 0.0
    },
    {
     "year": 1801,
-    "n": 18,
+    "n": 19,
     "count": 1,
-    "share": 5.6
+    "share": 5.3
    },
    {
     "year": 1802,
@@ -3311,21 +3311,21 @@
    },
    {
     "year": 1815,
-    "n": 30,
-    "count": 1,
-    "share": 3.3
+    "n": 27,
+    "count": 3,
+    "share": 11.1
    },
    {
     "year": 1816,
-    "n": 41,
-    "count": 2,
-    "share": 4.9
+    "n": 42,
+    "count": 1,
+    "share": 2.4
    },
    {
     "year": 1817,
-    "n": 31,
+    "n": 32,
     "count": 4,
-    "share": 12.9
+    "share": 12.5
    },
    {
     "year": 1818,
@@ -3335,21 +3335,21 @@
    },
    {
     "year": 1819,
-    "n": 22,
+    "n": 21,
     "count": 0,
     "share": 0.0
    },
    {
     "year": 1820,
-    "n": 13,
+    "n": 14,
     "count": 1,
-    "share": 7.7
+    "share": 7.1
    },
    {
     "year": 1821,
-    "n": 19,
+    "n": 17,
     "count": 1,
-    "share": 5.3
+    "share": 5.9
    }
   ],
   "france": [
@@ -3451,7 +3451,7 @@
    },
    {
     "year": 1785,
-    "n": 8,
+    "n": 4,
     "count": 0,
     "share": null
    },
@@ -3463,7 +3463,7 @@
    },
    {
     "year": 1787,
-    "n": 10,
+    "n": 11,
     "count": 0,
     "share": 0.0
    },
@@ -3481,7 +3481,7 @@
    },
    {
     "year": 1790,
-    "n": 5,
+    "n": 6,
     "count": 0,
     "share": 0.0
    },
@@ -3499,7 +3499,7 @@
    },
    {
     "year": 1793,
-    "n": 48,
+    "n": 46,
     "count": 0,
     "share": 0.0
    },
@@ -3511,7 +3511,7 @@
    },
    {
     "year": 1795,
-    "n": 47,
+    "n": 45,
     "count": 0,
     "share": 0.0
    },
@@ -3529,25 +3529,25 @@
    },
    {
     "year": 1798,
-    "n": 33,
+    "n": 32,
     "count": 0,
     "share": 0.0
    },
    {
     "year": 1799,
-    "n": 20,
+    "n": 19,
     "count": 0,
     "share": 0.0
    },
    {
     "year": 1800,
-    "n": 11,
+    "n": 10,
     "count": 0,
     "share": 0.0
    },
    {
     "year": 1801,
-    "n": 18,
+    "n": 19,
     "count": 0,
     "share": 0.0
    },
@@ -3631,21 +3631,21 @@
    },
    {
     "year": 1815,
-    "n": 30,
+    "n": 27,
     "count": 0,
     "share": 0.0
    },
    {
     "year": 1816,
-    "n": 41,
+    "n": 42,
     "count": 0,
     "share": 0.0
    },
    {
     "year": 1817,
-    "n": 31,
-    "count": 4,
-    "share": 12.9
+    "n": 32,
+    "count": 5,
+    "share": 15.6
    },
    {
     "year": 1818,
@@ -3655,19 +3655,19 @@
    },
    {
     "year": 1819,
-    "n": 22,
+    "n": 21,
     "count": 0,
     "share": 0.0
    },
    {
     "year": 1820,
-    "n": 13,
+    "n": 14,
     "count": 0,
     "share": 0.0
    },
    {
     "year": 1821,
-    "n": 19,
+    "n": 17,
     "count": 0,
     "share": 0.0
    }
@@ -3771,7 +3771,7 @@
    },
    {
     "year": 1785,
-    "n": 8,
+    "n": 4,
     "count": 0,
     "share": null
    },
@@ -3783,7 +3783,7 @@
    },
    {
     "year": 1787,
-    "n": 10,
+    "n": 11,
     "count": 0,
     "share": null
    },
@@ -3801,7 +3801,7 @@
    },
    {
     "year": 1790,
-    "n": 5,
+    "n": 6,
     "count": 0,
     "share": null
    },
@@ -3819,7 +3819,7 @@
    },
    {
     "year": 1793,
-    "n": 48,
+    "n": 46,
     "count": 0,
     "share": null
    },
@@ -3831,7 +3831,7 @@
    },
    {
     "year": 1795,
-    "n": 47,
+    "n": 45,
     "count": 0,
     "share": null
    },
@@ -3849,25 +3849,25 @@
    },
    {
     "year": 1798,
-    "n": 33,
+    "n": 32,
     "count": 0,
     "share": null
    },
    {
     "year": 1799,
-    "n": 20,
+    "n": 19,
     "count": 0,
     "share": null
    },
    {
     "year": 1800,
-    "n": 11,
+    "n": 10,
     "count": 0,
     "share": null
    },
    {
     "year": 1801,
-    "n": 18,
+    "n": 19,
     "count": 0,
     "share": null
    },
@@ -3951,19 +3951,19 @@
    },
    {
     "year": 1815,
-    "n": 30,
+    "n": 27,
     "count": 0,
     "share": null
    },
    {
     "year": 1816,
-    "n": 41,
+    "n": 42,
     "count": 0,
     "share": null
    },
    {
     "year": 1817,
-    "n": 31,
+    "n": 32,
     "count": 0,
     "share": null
    },
@@ -3975,26 +3975,26 @@
    },
    {
     "year": 1819,
-    "n": 22,
+    "n": 21,
     "count": 0,
     "share": 0.0
    },
    {
     "year": 1820,
-    "n": 13,
+    "n": 14,
     "count": 0,
     "share": 0.0
    },
    {
     "year": 1821,
-    "n": 19,
+    "n": 17,
     "count": 0,
     "share": 0.0
    }
   ]
  },
  "flag_integrity": {
-  "conflicted_names": 35,
+  "conflicted_names": 20,
   "examples": [
    "columbia",
    "cossack",
@@ -4117,6 +4117,6 @@
   "A line is drawn only where that flag was actually present. It begins at the flag's first recorded arrival, and it stops again wherever the flag is absent for two years or more: a flat line along the axis reads as 'here, at nil' rather than 'not here', which is why France appears as three separate episodes rather than one long line at zero. A single isolated zero inside a continuous presence is kept, because there it really is a measurement. The line is a 5-year centred rolling share, also blank wherever its window holds fewer than 20 records. Faint points behind it are the unsmoothed annual values; the strip beneath gives each year's n.",
   "Flag is the flag as attested or inferred in the record, not a vessel's registry. Within this window 56% of rows are 'attested/inferred' rather than plainly stated.",
   "Most visit rows remain at draft status in the registry's own review workflow.",
-  "France is 7 records across three separate occasions, not a trend; two of them are flagged for review (an 1808 decree that is a mention rather than a visit, and a probable duplicate in 1817). Argentina is Bouchard alone and is shown only as an arrival."
+  "France is 8 records across three separate occasions, not a trend; two of them are flagged for review (an 1808 decree that is a mention rather than a visit, and a probable duplicate in 1817). Argentina is Bouchard alone and is shown only as an arrival."
  ]
 }

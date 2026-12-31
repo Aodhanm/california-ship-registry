@@ -488,6 +488,21 @@
    "old_flag_guess": "russia",
    "new_flag_guess": "usa",
    "reason": "ship-level flag no visit carried after the visit fixes (added on review)"
+  },
+  {
+   "visit_id": "v0679",
+   "ship_id": "californio",
+   "old_flag": "britain",
+   "old_basis": "stated",
+   "new_flag": "",
+   "reason": "the record does not state this ship's nationality; the old flag was another ship's in the same record (the three English frigates) (added on review)",
+   "record_summary": "C-A 14 d25: 3 English frigates at Ensenada de Palmas. Goleta *Californio* held in port. Scorched-earth order: 'quemar antes que entregarla'"
+  },
+  {
+   "ship_id": "californio",
+   "old_flag_guess": "britain",
+   "new_flag_guess": "",
+   "reason": "ship-level flag no visit carried after the visit fixes (added on review)"
   }
  ],
  "restorations": {
@@ -508,6 +523,32 @@
    "v2191: anchorage Santa Bárbara as printed",
    "v2212: anchorage San Francisco as printed",
    "v2191: dropped as duplicate of v1456 (exposed by the filled anchorage); list citation moved"
+  ]
+ },
+ "hulls_and_phantoms": {
+  "what": "Second 2026-12-30 pass: records that are places, not ships, dropped; ids that joined two or more hulls split where the records distinguish them (type, builder, owner, flag or a decades-long gap with a different description); v1396 named as its leaf reads.",
+  "not_split": "Left as one vessel: sutil (its 1825 record calls the abandoned brig 'the 1792 exploration schooner'), mexicana, avon, kodiak, fanny, ninfa (gap without distinguishing evidence). Also not split, on review: warren and ann.",
+  "changes": [
+   "v0154: dropped. not a vessel: the record congratulates Fages on the progress of the pueblo 'Reina de los Ángeles' (Los Angeles), C-A 4 d49; the place name was matched to the frigate Reina de los Ángeles (place-as-ship, 2026-12-30).",
+   "v1706: dropped. not a vessel: 'Santa Rosa' here is the land grant Echeandía planned as a barrier settlement between Mission San Rafael and the Russians at Bodega (C-A 19 d70; C-A 49 d226) (place-as-ship, 2026-12-30).",
+   "v2154: dropped. not a vessel: the record (C-A 29 d18) is the confidential account of the sumaria against the 1835 Los Angeles 'sediciosos' and mentions 'una inquietud Sonora', the unrest of the Sonorans, not a ship (place-as-ship, 2026-12-30).",
+   "v1100,v1106: san antonio -> san antonio-1817",
+   "v1699,v1731: guadalupe -> guadalupe-1831",
+   "v2170: guadalupe -> guadalupe-lancha-1844",
+   "v2236: providence -> providence-1847",
+   "v2201: eliza -> eliza-whaler-1841",
+   "v2234: europa -> europa-whaler-1846",
+   "v2204: louisa -> louisa-1848",
+   "v1825: maria -> maria-whaler-1834",
+   "v1396: name_as_written Nieves -> Snow (the leaf's reading); id kept",
+   "san antonio-1817: flag_guess spain (its visits' flag)",
+   "v2040 and v1963: warren and ann splits withdrawn on review (Bancroft IV p. 569 also prints a whaler Warren in 1845; the 1823 Ogden Ann has no type, flag or master to tell her from the 1841 English barque)",
+   "v0984: date 1815 -> 1817-08 (the record's entry: 'the French corvette Bordelais (Roquefeuil) ... Aug 1817'; 1815 was the first year of the letter register that holds it)",
+   "v1449: eliza -> eliza-brig-1826",
+   "v1396: excerpt taken from the corrected catalogue summary (C-A 27 d105), which names the Snow",
+   "v0413: dropped. not a vessel: the record forwards Cabo Juan María Olivera's reconnaissance of 'a fine valley Joaquín that Fr. Mariner named San José' (C-A 50 d154); the place name was matched to the ship San José (place-as-ship, 2026-12-30).",
+   "v2174: dropped. not a vessel: the record is the 1785 padrón of the Santa Bárbara presidio population, and 'Californio' is a person in it ('Hilario Californio 22', among the indios) (C-A 50 d2) (person-as-ship, 2026-12-30).",
+   "santa rosa: flag_guess russia -> '' (it came from the dropped land-grant row v1706)"
   ]
  }
 }
